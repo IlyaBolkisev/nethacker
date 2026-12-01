@@ -3269,12 +3269,20 @@ class Agent:
         if len(targets) != 1:
             yield False
             return
-        ration = next((item for item in self.inventory.items
-                       if item.is_unambiguous() and item.object.name == 'food ration' and
-                       item.status != Item.CURSED and item.shop_status == Item.NOT_SHOP), None)
-        if ration is None:
+        rations = [item for item in self.inventory.items
+                   if item.is_unambiguous() and item.object.name == 'food ration' and
+                   item.status != Item.CURSED and item.shop_status == Item.NOT_SHOP]
+        if not rations:
             yield False
             return
+        ration = rations[0]
+        if sum(item.count for item in rations) == 1:
+            # Keep the hero's last ration unless a replacement is within two walking steps.
+            distance = self.bfs()
+            nearby = (distance >= 0) & (distance <= 2) & ~self.current_level().shop
+            if not np.any(nearby & np.isin(self.glyphs, ration.glyphs)):
+                yield False
+                return
 
         yield True
         direction = self.calc_direction(bl.y, bl.x, *targets[0])
