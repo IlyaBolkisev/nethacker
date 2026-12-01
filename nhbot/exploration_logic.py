@@ -18,6 +18,7 @@ from .strategy import Strategy
 class ExplorationLogic:
     def __init__(self, agent):
         self.agent = agent
+        self._paused_search = None
         self._trap_resort_turn = {}   # level key -> last turn TRAP_LAST_RESORT opened the traps there
 
     def _trap_last_resort(self, to_visit):
@@ -443,6 +444,12 @@ class ExplorationLogic:
             prio[(stones == 0) & (walls == 0)] = -np.inf
 
             prio[~level.walkable | (dis == -1)] = -np.inf
+            if self._paused_search is not None:
+                key, y, x, until = self._paused_search
+                if key == level.key() and self.agent.blstats.time <= until:
+                    prio[y, x] = -np.inf
+                else:
+                    self._paused_search = None
 
             if return_prio:
                 return prio
@@ -525,6 +532,12 @@ class ExplorationLogic:
                                255, 255 * bool(to_search[target_y, target_x])),
                         is_path=True))
                     if to_search[target_y, target_x] and not to_visit[target_y, target_x]:
+                        if self.agent.search_contact_here():
+                            bl = self.agent.blstats
+                            self._paused_search = (self.agent.current_level().key(), bl.y, bl.x,
+                                                   self.agent._last_search_contact[2] + 1)
+                            self.agent.log('SEARCH interrupted after melee damage; reselecting exploration target')
+                            continue
                         self.agent.search(5)
 
             assert search_prio_limit is not None

@@ -1,4 +1,7 @@
-# Dwarven Valkyrie pet ration
+# Dwarven Valkyrie with interrupted exploration search
+
+This experiment starts from [the ration-reserve submission](https://github.com/IlyaBolkisev/nethacker/tree/baf1b1ca9ea4f5f0ef8187c19024d5d635c08738).
+On dungeon depths 1 through 5, a lawful dwarven Valkyrie defers a five-turn exploration search after losing HP to a melee hit on that level when a monster or pet is still beside her. The planner selects another target until the turn after the hit has passed. NetHack itself already stops an active search when an attacker interrupts it.
 
 A NetHack 3.6.6 bot for [NetHackers](https://nethackers.dunnolab.ai/).
 

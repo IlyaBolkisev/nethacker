@@ -58,6 +58,7 @@ class Agent:
         self._last_pet_seen = 0
         self._last_pet_where = None    # (level key, turn, [(y, x), ...]) where the pet was last on screen
         self._pet_starving_until = -1  # PET_HUNGER_FIX: turn until which corpses on the floor are left to the pet
+        self._last_search_contact = None
         self._pet_ration_turn = -2
         self._pet_ration_species = None
         self._corpse_debug_pos = None
@@ -630,8 +631,13 @@ class Agent:
             self._previous_glyphs = self.last_observation['glyphs']
             self.last_observation = observation
 
+        previous = getattr(self, 'blstats', None)
         self.blstats = BLStats(*self.last_observation['blstats'])
         self.glyphs = self.last_observation['glyphs']
+        bl = self.blstats
+        if previous is not None and bl.depth <= 5 and bl.hitpoints < previous.hitpoints and \
+                self._SEARCH_MELEE_HIT.search(self.message or ''):
+            self._last_search_contact = (bl.dungeon_number, bl.level_number, bl.time)
 
         if self._prayer_model_active():
             try:
@@ -2009,6 +2015,21 @@ class Agent:
                     self._no_kick_until = self.blstats.time + 100
                     raise AgentPanic('legs too wounded to kick')
                 self.direction(self.calc_direction(self.blstats.y, self.blstats.x, y, x))
+
+    _SEARCH_MELEE_HIT = re.compile(r"\b(?:(?:hits|bites|kicks|stings|butts|claws)(?: you)?|"
+                                   r"(?:touches|engulfs|hugs|crushes) you)!")
+
+    def search_contact_here(self):
+        hit = self._last_search_contact
+        if hit is None:
+            return False
+        bl = self.blstats
+        ch = self.character
+        if hit[:2] != (bl.dungeon_number, bl.level_number) or bl.time - hit[2] not in (0, 1) or \
+                (ch.role, ch.race, ch.alignment, ch.gender) != (ch.VALKYRIE, ch.DWARF, ch.LAWFUL, ch.FEMALE):
+            return False
+        return any(MON.is_monster(self.glyphs[y, x]) or MON.is_pet(self.glyphs[y, x])
+                   for y, x in self.neighbors(bl.y, bl.x, shuffle=False))
 
     def search(self, max_count=1):
         assert max_count >= 1
