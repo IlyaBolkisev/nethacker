@@ -130,26 +130,30 @@ def _simulate_wand_path(agent, wand, monsters, y, x, dy, dx, range_left, hit_tar
         return
 
     for y, x, dy, dx, next_prob, range_penalty in get_next_states(agent, wand, y, x, dy, dx):
-        range_left -= range_penalty
+        remaining = range_left - range_penalty
+        chance = probability * next_prob
         monster = [m for m in monsters if m[1] == y and m[2] == x]
         if monster:
             assert len(monster) == 1
             monster = monster[0]
             # For each monster hit, range decreases by 2.
-            range_left -= 2
+            remaining -= 2
         elif inside(agent, y, x) and agent.glyphs[y, x] in G.PETS:
             monster = 'pet'
             # For each monster hit, range decreases by 2.
-            range_left -= 2
+            remaining -= 2
+        elif inside(agent, y, x) and agent.monster_tracker.peaceful_monster_mask[y, x]:
+            monster = 'peaceful'
+            remaining -= 2
         elif agent.blstats.y == y and agent.blstats.x == x:
             monster = 'self'
-            range_left -= 2
+            remaining -= 2
         else:
             monster = None
 
-        hit_targets[(y, x, monster)] += probability * next_prob
+        hit_targets[(y, x, monster)] += chance
 
-        _simulate_wand_path(agent, wand, monsters, y, x, dy, dx, range_left - 1, hit_targets, 1.0)
+        _simulate_wand_path(agent, wand, monsters, y, x, dy, dx, remaining - 1, hit_targets, chance)
 
 
 def simulate_wand_path(agent, wand, monsters, dy, dx):
@@ -176,6 +180,10 @@ def get_potential_wand_usages(agent, monsters, dy, dx):
         # print('--------------', dy, dx)
         for y, x, monster, p in simulate_wand_path(agent, item, monsters, dy, dx):
             # print(y, x, monster, p)
+            if monster == 'peaceful':
+                # A line or ricochet through a peaceful monster can anger the Mines.
+                targeted_monsters.clear()
+                break
             if monster == 'pet':
                 priority -= p * 20
             elif monster == 'self':
