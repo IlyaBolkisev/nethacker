@@ -774,6 +774,36 @@ def decide_what_to_pickup(agent):
     return to_pickup
 
 
+def minotaur_retreat(agent, my, mx):
+    """Use a free step that increases the gap before an unsupported melee approach."""
+    bl = agent.blstats
+    ch = agent.character
+    if (ch.role, ch.race, ch.alignment, ch.gender) != (ch.VALKYRIE, ch.DWARF, ch.LAWFUL, ch.FEMALE) or ch.prop.hallu:
+        return None
+
+    def separation(y, x):
+        dy, dx = abs(y - my), abs(x - mx)
+        return max(dy, dx), dy * dy + dx * dx
+
+    best = separation(bl.y, bl.x)
+    if not 2 <= best[0] <= 3:
+        return None
+    distance = agent.bfs()
+    level = agent.current_level()
+    move = None
+    for y, x in agent.neighbors(bl.y, bl.x, shuffle=False):
+        if distance[y, x] != 1 or agent.monster_tracker.monster_mask[y, x] or agent.glyphs[y, x] in G.PETS:
+            continue
+        terrain = level.objects[y, x]
+        if terrain in G.TRAPS or terrain in agent._wet_glyphs:
+            continue
+        gap = separation(y, x)
+        if gap > best:
+            best = gap
+            move = ('move', y - bl.y, x - bl.x)
+    return move
+
+
 def goto_action(agent, priority, monsters):
     values = []
     walkable = agent.current_level().walkable
@@ -790,6 +820,10 @@ def goto_action(agent, priority, monsters):
     for monster in monsters:
         _, my, mx, mon, _ = monster
         if not adjacent((agent.blstats.y, agent.blstats.x), (my, mx)):
+            if len(monsters) == 1 and mon.mname == 'minotaur':
+                retreat = minotaur_retreat(agent, my, mx)
+                if retreat is not None:
+                    return [(1, retreat)]
             # and not mon.mname in ONLY_RANGED_SLOW_MONSTERS:
             return [(1, ('go_to', my, mx))]
     # every monster adjacent and nothing to do (e.g. no weapon known): fight2 falls back to moving/waiting

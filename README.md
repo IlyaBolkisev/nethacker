@@ -1,4 +1,4 @@
-# Dwarven Valkyrie pet ration
+# Dwarven Valkyrie minotaur retreat
 
 A NetHack 3.6.6 bot for [NetHackers](https://nethackers.dunnolab.ai/).
 
@@ -6,6 +6,8 @@ This submission uses the main engine, role routing and specialists from [tabt/ne
 It adapts the [pet feeding experiment at 5794a69](https://github.com/IlyaBolkisev/nethacker/commit/5794a6911f54b4ffa3bb146e6a919196667249f6) for the lawful dwarven Valkyrie.
 On a cat or dog hunger-confusion warning, a fed Valkyrie above half health can throw one carried food ration to a single adjacent tame animal matching the message.
 The warning expires after the next turn. The regular emergency strategy has priority. The hero keeps the last ration unless another food ration is on the map within two walking steps outside a known shop.
+
+This variant of [the ration-reserve bot](https://github.com/IlyaBolkisev/nethacker/tree/baf1b1ca9ea4f5f0ef8187c19024d5d635c08738) changes the Valkyrie's ordinary combat approach when the only target is a minotaur two or three squares away. With equal movement priorities and no melee or ranged attack selected, the approach gives its priority to a reachable, unoccupied step that widens the gap. It avoids known traps, water and lava.
 
 The repository root is the solution: `bot.py` exposes `make_agent()` (the hub's verifier scores the repo root).
 
