@@ -46,6 +46,7 @@ class Agent:
         self._message_history = []
         self.cursor_pos = (0, 0)
         self.last_observation = None
+        self.last_melee_damage = 0
 
         self._last_pet_seen = 0
 
@@ -442,7 +443,19 @@ class Agent:
             self._previous_glyphs = self.last_observation['glyphs']
             self.last_observation = observation
 
+        previous = getattr(self, 'blstats', None)
         self.blstats = BLStats(*self.last_observation['blstats'])
+        if previous is not None and previous.time != self.blstats.time:
+            # Keep the last exchange across inventory and other zero-turn actions.
+            self.last_melee_damage = 0
+            if (self.blstats.time == previous.time + 1
+                    and self.blstats.dungeon_number == previous.dungeon_number
+                    and self.blstats.level_number == previous.level_number
+                    and self.blstats.max_hitpoints == previous.max_hitpoints
+                    and self.blstats.hitpoints < previous.hitpoints
+                    and 'turns to flee' not in self.message
+                    and re.search(r'\b(?:hits|bites|stings|kicks|claws|butts)(?: you)?!', self.message)):
+                self.last_melee_damage = previous.hitpoints - self.blstats.hitpoints
         self.glyphs = self.last_observation['glyphs']
 
         self.stats_logger.log_cumulative_value('max_turns_on_position',

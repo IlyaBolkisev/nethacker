@@ -1,11 +1,9 @@
 {
   "schema": "nethackers.solution/v1",
-  "name": "combo-departure-xl5-pick-dive-wand-trajectories-507612808c51",
+  "name": "valkyrie-melee-damage-ward",
   "root": "autoascend",
   "parents": [
-    "sha256:9c9be25407516c644251213ccd1f0d457920f8fb1ca089ad9158642f6949d541",
-    "sha256:48a7a12d8751062286c5ba5d392b32551b8d2f752ced4ef592c52fd826b649fe",
-    "sha256:fc9d0c3f56e0b8acc094445d5fb7b54f5f6792ccc2f3a74cbc218e9f2bf04061"
+    "sha256:c03df6fac5a85fb01955ee6d49a7070fc5b5f6e135d01587cc6611478abc6924"
   ],
   "influences": [
     "github.com/Atlantic83/nethacker@e896a8822591427851b6e15323ef2688be5d210e"

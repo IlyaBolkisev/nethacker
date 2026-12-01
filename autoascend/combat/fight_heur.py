@@ -4,7 +4,8 @@ from itertools import product
 import numpy as np
 from scipy import signal
 
-from ..glyph import G
+from ..glyph import G, MON
+from ..level import Level
 from ..utils import adjacent
 from .monster_utils import is_monster_faster, is_dangerous_monster, \
     ONLY_RANGED_SLOW_MONSTERS, EXPLODING_MONSTERS, WEAK_MONSTERS, consider_melee_only_ranged_if_hp_full
@@ -211,6 +212,15 @@ def elbereth_action(agent, monsters):
         return []
     if not agent.can_engrave():
         return []
+    stats = agent.blstats
+    if (0 < stats.hitpoints <= 2 * agent.last_melee_damage
+            and stats.dungeon_number in (Level.DUNGEONS_OF_DOOM, Level.GNOMISH_MINES, Level.SOKOBAN)):
+        adjacent_enemies = [mon for _, y, x, mon, _ in monsters
+                            if adjacent((y, x), (stats.y, stats.x))]
+        ward_targets = (MON.S_ANT, MON.S_DOG, MON.S_FELINE, MON.S_QUADRUPED,
+                        MON.S_BAT, MON.S_TROLL, MON.S_ZRUTY)
+        if adjacent_enemies and all(ord(mon.mlet) in ward_targets for mon in adjacent_enemies):
+            return [(22, ('elbereth',))]
     adj_monsters_count = 0
     for monster in monsters:
         _, my, mx, mon, _ = monster
