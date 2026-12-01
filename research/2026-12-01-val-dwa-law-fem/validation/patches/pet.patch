@@ -1,0 +1,79 @@
+diff --git a/autoascend/agent.py b/autoascend/agent.py
+index 07a7c738acf2016a01e6c51ff0fd2e94c6ba2717..572ae1dbd6fc3a9a7adf46e91fce8fb3fcb4a009 100644
+--- a/autoascend/agent.py
++++ b/autoascend/agent.py
+@@ -48,6 +48,7 @@ class Agent:
+         self.last_observation = None
+ 
+         self._last_pet_seen = 0
++        self._hungry_pet_warning = None
+ 
+         self.inventory = Inventory(self)
+         self.character = Character(self)
+@@ -385,6 +386,9 @@ class Agent:
+     def update(self, observation, additional_action_iterator=None):
+         self._observation = observation
+         done = self.update_message_and_popup(observation)
++        if ' is confused from hunger' in self.single_message:
++            # A --More-- screen may carry the warning before a normal input is possible.
++            self._hungry_pet_warning = (observation['blstats'][nh.NLE_BL_TIME], self.single_message.lower())
+ 
+         self._is_reading_message_or_popup = True
+         if additional_action_iterator is not None:
+@@ -1453,6 +1457,33 @@ class Agent:
+ 
+         yield False
+ 
++    @Strategy.wrap
++    def feed_hungry_pet(self):
++        if self._hungry_pet_warning is None:
++            yield False
++        turn, message = self._hungry_pet_warning
++        bl = self.blstats
++        if bl.time > turn + 1 or bl.hunger_state > Hunger.NOT_HUNGRY or self.character.prop.polymorph or \
++                any(self.last_observation['misc']):
++            yield False
++
++        for y, x in self.neighbors(bl.y, bl.x, shuffle=False):
++            glyph = self.glyphs[y, x]
++            if MON.is_pet(glyph) and f'{MON.permonst(glyph).mname} is confused from hunger' in message:
++                break
++        else:
++            yield False
++        ration = next((item for item in self.inventory.items
++                       if item.is_unambiguous() and item.object.name == 'food ration'
++                       and item.status != Item.CURSED and item.shop_status == Item.NOT_SHOP), None)
++        if ration is None:
++            yield False
++
++        yield True
++        self._hungry_pet_warning = None
++        self.stats_logger.log_event('feed_hungry_pet')
++        self.fire(ration, self.calc_direction(bl.y, bl.x, y, x))
++
+     @utils.debug_log('eat_from_inventory')
+     @Strategy.wrap
+     def eat_from_inventory(self):
+diff --git a/autoascend/global_logic.py b/autoascend/global_logic.py
+index d5ca99887c146c98a2c1cd184cc5502a80f0b7f5..66bb3fc00396862482f58ed5fe930ddd76bbdcb5 100644
+--- a/autoascend/global_logic.py
++++ b/autoascend/global_logic.py
+@@ -651,5 +651,6 @@ class GlobalLogic:
+             ])
+             .preempt(self.agent, [
+                 self.agent.emergency_strategy(),
++                self.agent.feed_hungry_pet(),
+             ])
+         )
+diff --git a/autoascend/stats_logger.py b/autoascend/stats_logger.py
+index 14113b5300c450b161da710734c2ee516e7b65f5..a695e85f24523aa0f4131ef8fb74ae239efd633e 100644
+--- a/autoascend/stats_logger.py
++++ b/autoascend/stats_logger.py
+@@ -9,6 +9,7 @@ class StatsLogger:
+     def __init__(self):
+         self._values = {
+             "agent_panic": 0,
++            "feed_hungry_pet": 0,
+             "elbereth_write": 0,
+             "container_untrap_success": 0,
+             "container_untrap_fail": 0,

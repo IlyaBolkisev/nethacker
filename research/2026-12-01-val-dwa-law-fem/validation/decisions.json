@@ -1,0 +1,1533 @@
+[
+  {
+    "seed": 0,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 0,
+      "control": {
+        "i": 9918,
+        "obs": "64647cc84356b63b85b996b7",
+        "t": 7465,
+        "xy": [
+          33,
+          9
+        ],
+        "hp": [
+          73,
+          73
+        ],
+        "dl": 5,
+        "xl": 7,
+        "hunger": 3,
+        "branch": [
+          2,
+          1
+        ],
+        "msg": "",
+        "enum": "LOOK",
+        "key": 58
+      },
+      "candidate": {
+        "enum": "E",
+        "key": 108
+      },
+      "inventory": [
+        "$ 106 gold pieces",
+        "a a +1 long sword (weapon in hand)",
+        "e a scroll labeled GARVEN DEH",
+        "f a wooden ring",
+        "g a stethoscope",
+        "h a scroll labeled READ ME",
+        "k a spiked wand",
+        "m 3 scrolls labeled READ ME",
+        "n a dagger",
+        "p a blindfold",
+        "s a scroll labeled ABRA KA DABRA",
+        "t a wand of striking",
+        "u a scroll labeled TEMOV",
+        "v a wand of light",
+        "x a +0 dwarvish iron helm (being worn)",
+        "y a -2 pair of iron shoes (being worn)",
+        "z a +1 dwarvish cloak (being worn)",
+        "A a scroll labeled HAPAX LEGOMENON",
+        "B 2 purple-red potions",
+        "D a knife",
+        "E a knife",
+        "G a scroll labeled MAPIRO MAHAMA DIROMAT",
+        "H a scroll labeled EIRIS SAZUN IDISI",
+        "I a scroll labeled GARVEN DEH",
+        "J a +0 splint mail (being worn)",
+        "K a wand of speed monster",
+        "L a dark potion",
+        "M a +0 orcish shield (being worn)",
+        "N an empty bag named #0",
+        "O a dart",
+        "P a dart",
+        "Q a poisoned dart",
+        "R a pick-axe"
+      ],
+      "tty": [
+        "",
+        "",
+        "                                      |..--",
+        "                                   .---...|     --.                      ----",
+        "                                  ........--    |...--                   |..--",
+        "                                  ..^......---  |.....-                  |...--",
+        "                                  -...   ....----......            ---   --...|",
+        "                                   -..    ............--          --.--  --...|",
+        "                                 ---..      ...... ....|          |)..|  |...--",
+        "                                --....        ....  ...---        |-).----.*.--",
+        "                                -@.|..      .....*. .....--      --....|......|",
+        "                                ..--        ..............|    ---.....|.--..--",
+        "                                ---         ..............--  --.........|----",
+        "                                            .........|.....|  |.......--.|",
+        "                                            -........|----.-----.....--|.|",
+        "                                            --.|.--.--   |...| ---...--|.|---",
+        "                                             --------    --..----.....--.|..|",
+        "                                                          --......--........|",
+        "                                                           |....------^..----",
+        "                                                           --<---    |...|",
+        "                                                            ---      |..--",
+        "                                                                     ----",
+        "Agent the Fighter              St:16 Dx:13 Co:20 In:8 Wi:7 Ch:10 Lawful S:2892",
+        "Dlvl:5 $:106 HP:73(73) Pw:10(10) AC:0 Xp:7/644 T:7465 Weak"
+      ],
+      "misc": [
+        0,
+        0,
+        0
+      ],
+      "before": [
+        {
+          "i": 9912,
+          "obs": "612c6675ed2be2c43acc4a63",
+          "t": 7465,
+          "xy": [
+            33,
+            9
+          ],
+          "hp": [
+            73,
+            73
+          ],
+          "dl": 5,
+          "xl": 7,
+          "hunger": 3,
+          "branch": [
+            2,
+            1
+          ],
+          "msg": "You see here a pick-axe.",
+          "enum": "PICKUP",
+          "key": 44
+        },
+        {
+          "i": 9913,
+          "obs": "b1b67bb41f34b5294f7aee04",
+          "t": 7465,
+          "xy": [
+            33,
+            9
+          ],
+          "hp": [
+            73,
+            73
+          ],
+          "dl": 5,
+          "xl": 7,
+          "hunger": 3,
+          "branch": [
+            2,
+            1
+          ],
+          "msg": "R - a pick-axe.",
+          "enum": "APPLY",
+          "key": 97,
+          "inv": [
+            "$ 106 gold pieces",
+            "a a +1 long sword (weapon in hand)",
+            "e a scroll labeled GARVEN DEH",
+            "f a wooden ring",
+            "g a stethoscope",
+            "h a scroll labeled READ ME",
+            "k a spiked wand",
+            "m 3 scrolls labeled READ ME",
+            "n a dagger",
+            "p a blindfold",
+            "s a scroll labeled ABRA KA DABRA",
+            "t a wand of striking",
+            "u a scroll labeled TEMOV",
+            "v a wand of light",
+            "x a +0 dwarvish iron helm (being worn)",
+            "y a -2 pair of iron shoes (being worn)",
+            "z a +1 dwarvish cloak (being worn)",
+            "A a scroll labeled HAPAX LEGOMENON",
+            "B 2 purple-red potions",
+            "D a knife",
+            "E a knife",
+            "G a scroll labeled MAPIRO MAHAMA DIROMAT",
+            "H a scroll labeled EIRIS SAZUN IDISI",
+            "I a scroll labeled GARVEN DEH",
+            "J a +0 splint mail (being worn)",
+            "K a wand of speed monster",
+            "L a dark potion",
+            "M a +0 orcish shield (being worn)",
+            "N an empty bag named #0",
+            "O a dart",
+            "P a dart",
+            "Q a poisoned dart",
+            "R a pick-axe"
+          ]
+        },
+        {
+          "i": 9914,
+          "obs": "194dfcc93bc2d422ebc37af0",
+          "t": 7465,
+          "xy": [
+            33,
+            9
+          ],
+          "hp": [
+            73,
+            73
+          ],
+          "dl": 5,
+          "xl": 7,
+          "hunger": 3,
+          "branch": [
+            2,
+            1
+          ],
+          "msg": "What do you want to use or apply? [gkptvKNR or ?*]",
+          "enum": "SE",
+          "key": 78
+        },
+        {
+          "i": 9915,
+          "obs": "94d909dcba20b751fd841c64",
+          "t": 7465,
+          "xy": [
+            33,
+            9
+          ],
+          "hp": [
+            73,
+            73
+          ],
+          "dl": 5,
+          "xl": 7,
+          "hunger": 3,
+          "branch": [
+            2,
+            1
+          ],
+          "msg": "",
+          "enum": "LOOK",
+          "key": 58
+        },
+        {
+          "i": 9916,
+          "obs": "cabf8466dc2755ba920bab30",
+          "t": 7465,
+          "xy": [
+            33,
+            9
+          ],
+          "hp": [
+            73,
+            73
+          ],
+          "dl": 5,
+          "xl": 7,
+          "hunger": 3,
+          "branch": [
+            2,
+            1
+          ],
+          "msg": "The bag is empty.",
+          "enum": "SPACE",
+          "key": 32
+        },
+        {
+          "i": 9917,
+          "obs": "94d909dcba20b751fd841c64",
+          "t": 7465,
+          "xy": [
+            33,
+            9
+          ],
+          "hp": [
+            73,
+            73
+          ],
+          "dl": 5,
+          "xl": 7,
+          "hunger": 3,
+          "branch": [
+            2,
+            1
+          ],
+          "msg": "",
+          "enum": "SPACE",
+          "key": 32
+        }
+      ]
+    }
+  },
+  {
+    "seed": 0,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 0,
+      "identical_actions": 21228
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 21228,
+      "event": null
+    }
+  },
+  {
+    "seed": 0,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 0,
+      "identical_actions": 21228
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 21228,
+      "event": null
+    }
+  },
+  {
+    "seed": 1,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 1,
+      "identical_actions": 33934
+    }
+  },
+  {
+    "seed": 1,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 1,
+      "identical_actions": 33934
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 33934,
+      "event": null
+    }
+  },
+  {
+    "seed": 1,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 1,
+      "identical_actions": 33934
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 33934,
+      "event": null
+    }
+  },
+  {
+    "seed": 2,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 2,
+      "identical_actions": 8379
+    }
+  },
+  {
+    "seed": 2,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 2,
+      "identical_actions": 8379
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 8379,
+      "event": null
+    }
+  },
+  {
+    "seed": 2,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 2,
+      "identical_actions": 8379
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 8379,
+      "event": null
+    }
+  },
+  {
+    "seed": 3,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 3,
+      "identical_actions": 38621
+    }
+  },
+  {
+    "seed": 3,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 3,
+      "identical_actions": 38621
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 38621,
+      "event": null
+    }
+  },
+  {
+    "seed": 3,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 3,
+      "identical_actions": 38621
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": 3889,
+      "compared": 38621,
+      "event": null
+    }
+  },
+  {
+    "seed": 4,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 4,
+      "identical_actions": 40241
+    }
+  },
+  {
+    "seed": 4,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 4,
+      "identical_actions": 40241
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": 4402,
+      "compared": 40241,
+      "event": null
+    }
+  },
+  {
+    "seed": 4,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 4,
+      "identical_actions": 40241
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": 4376,
+      "compared": 40241,
+      "event": null
+    }
+  },
+  {
+    "seed": 5,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 5,
+      "identical_actions": 8323
+    }
+  },
+  {
+    "seed": 5,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 5,
+      "identical_actions": 8323
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 8323,
+      "event": null
+    }
+  },
+  {
+    "seed": 5,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 5,
+      "identical_actions": 8323
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 8323,
+      "event": null
+    }
+  },
+  {
+    "seed": 6,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 6,
+      "identical_actions": 21338
+    }
+  },
+  {
+    "seed": 6,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 6,
+      "identical_actions": 21338
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 21338,
+      "event": null
+    }
+  },
+  {
+    "seed": 6,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 6,
+      "identical_actions": 21338
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 21338,
+      "event": null
+    }
+  },
+  {
+    "seed": 7,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 7,
+      "control": {
+        "i": 17872,
+        "obs": "48093b3dec7842d601180bfe",
+        "t": 9736,
+        "xy": [
+          15,
+          17
+        ],
+        "hp": [
+          67,
+          71
+        ],
+        "dl": 7,
+        "xl": 8,
+        "hunger": 1,
+        "branch": [
+          2,
+          3
+        ],
+        "msg": "",
+        "enum": "LOOK",
+        "key": 58
+      },
+      "candidate": {
+        "enum": "DROPTYPE",
+        "key": 68
+      },
+      "inventory": [
+        "$ 326 gold pieces",
+        "a a +1 long sword",
+        "b an orcish dagger",
+        "c an uncursed +3 small shield (being worn)",
+        "d a tripe ration",
+        "e a scroll labeled MAPIRO MAHAMA DIROMAT",
+        "f a +0 orcish helm (being worn)",
+        "g a scroll of teleportation",
+        "h a scroll labeled READ ME",
+        "i a fizzy potion",
+        "l a scroll labeled READ ME",
+        "o a war hammer named Mjollnir (weapon in hand)",
+        "q a scroll labeled READ ME",
+        "r a wand of digging",
+        "t a scroll of teleportation",
+        "u an opal ring",
+        "v a scroll labeled KIRJE",
+        "w a +0 mummy wrapping (being worn)",
+        "x a bag of tricks",
+        "y a scroll labeled ELAM EBOW",
+        "z a hexagonal wand",
+        "D a scroll labeled PHOL ENDE WODAN",
+        "H a uranium wand",
+        "J a wand of striking",
+        "K a -1 splint mail (being worn)",
+        "L a dark green potion",
+        "M a looking glass",
+        "N a tin opener",
+        "P a cyan potion",
+        "Q a harp",
+        "T a looking glass",
+        "U a blindfold",
+        "V a banana",
+        "W a +0 pair of iron shoes (being worn)",
+        "X a tin",
+        "Y a knife (at the ready)",
+        "Z a scroll labeled TEMOV"
+      ],
+      "tty": [
+        "",
+        "",
+        "",
+        "    ` #    #*`*#*#    ####################################         *#*### *##*",
+        "   #`#`#    ####*     # -----------------------  --------#         ### %*.....",
+        "  # ###*###* *#**###### |.|..|..|..-.......|..|  |..|...|#        **#####|....",
+        "  -........--- #*###    |.-..|..|  |.....?.|..|  |..-...|#     ---.-#####.....",
+        "  ...........-##########|.-----|----......)--|--+----...-######.....#####.<...",
+        "  ..>.........#  ### #%#|...............)[..............|#     |)..|#####.....",
+        "  ............# ###`#  #|.--|----+--.......-|-----|--...|#     |...|# # #.....",
+        "  ............`##``#   #|.|..|..|  |......{|....|...|...|#     |...|# ####`##*",
+        "  ..........-.####     #|.|..|..|  |.......|....|.%(|...|#     ---..# # ##**##",
+        "  ##**#*` **##*        #|.-----|----.......|.._.|%%%|...|################ *#**",
+        "  `*#**##`##*##  #     #|.............{....|....|(%.|...-######  #*`#`#####*##",
+        "  #*######   ## # # `  #|.--------+------.----------|.%.|#      ## ######`*#*#",
+        "  ###  ##`#** ##` #### #..|.*?!|   |()(.|.+    |....|...|########### # ##*#*`#",
+        "  #*``#`*###*  #*#######[.|.%!.|   |(((.-.|    |....|...|#      ..-....#######",
+        "  `####*####    #`###*#[..-..?)|...|((..|.|    |....-....#      .......#*`*##*",
+        "  ###`***#`#  #@#%######..---------------.-----------...|       .......## *###",
+        "  `#####**#    ######**#................................|       .......##*#*##",
+        "  #*#```#       ###* #*#..-.----.------------------------       .......#### `#",
+        "",
+        "Agent the Fighter              St:18 Dx:15 Co:18 In:10 Wi:10 Ch:8 Lawful S:9336",
+        "Dlvl:7 $:326 HP:67(71) Pw:15(15) AC:-2 Xp:8/2175 T:9736"
+      ],
+      "misc": [
+        0,
+        0,
+        0
+      ],
+      "before": [
+        {
+          "i": 17866,
+          "obs": "b785387316d3ed8d73dd59d5",
+          "t": 9734,
+          "xy": [
+            17,
+            17
+          ],
+          "hp": [
+            66,
+            71
+          ],
+          "dl": 7,
+          "xl": 8,
+          "hunger": 1,
+          "branch": [
+            2,
+            3
+          ],
+          "msg": "",
+          "enum": "SW",
+          "key": 98
+        },
+        {
+          "i": 17867,
+          "obs": "341ffb25a3438445c7135b7e",
+          "t": 9735,
+          "xy": [
+            16,
+            18
+          ],
+          "hp": [
+            67,
+            71
+          ],
+          "dl": 7,
+          "xl": 8,
+          "hunger": 1,
+          "branch": [
+            2,
+            3
+          ],
+          "msg": "",
+          "enum": "NW",
+          "key": 121
+        },
+        {
+          "i": 17868,
+          "obs": "9a67a3032b12fa53b932ab27",
+          "t": 9736,
+          "xy": [
+            15,
+            17
+          ],
+          "hp": [
+            67,
+            71
+          ],
+          "dl": 7,
+          "xl": 8,
+          "hunger": 1,
+          "branch": [
+            2,
+            3
+          ],
+          "msg": "There are several objects here.",
+          "enum": "LOOK",
+          "key": 58
+        },
+        {
+          "i": 17869,
+          "obs": "d7074a94363b9f85f5b91930",
+          "t": 9736,
+          "xy": [
+            15,
+            17
+          ],
+          "hp": [
+            67,
+            71
+          ],
+          "dl": 7,
+          "xl": 8,
+          "hunger": 1,
+          "branch": [
+            2,
+            3
+          ],
+          "msg": "",
+          "enum": "SPACE",
+          "key": 32
+        },
+        {
+          "i": 17870,
+          "obs": "48093b3dec7842d601180bfe",
+          "t": 9736,
+          "xy": [
+            15,
+            17
+          ],
+          "hp": [
+            67,
+            71
+          ],
+          "dl": 7,
+          "xl": 8,
+          "hunger": 1,
+          "branch": [
+            2,
+            3
+          ],
+          "msg": "",
+          "enum": "PICKUP",
+          "key": 44
+        },
+        {
+          "i": 17871,
+          "obs": "00ed825571995a2b70bd1c98",
+          "t": 9736,
+          "xy": [
+            15,
+            17
+          ],
+          "hp": [
+            67,
+            71
+          ],
+          "dl": 7,
+          "xl": 8,
+          "hunger": 1,
+          "branch": [
+            2,
+            3
+          ],
+          "msg": "",
+          "enum": "SPACE",
+          "key": 32
+        }
+      ]
+    }
+  },
+  {
+    "seed": 7,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 7,
+      "identical_actions": 26162
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 26162,
+      "event": null
+    }
+  },
+  {
+    "seed": 7,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 7,
+      "identical_actions": 26162
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 26162,
+      "event": null
+    }
+  },
+  {
+    "seed": 8,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 8,
+      "identical_actions": 23607
+    }
+  },
+  {
+    "seed": 8,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 8,
+      "identical_actions": 23607
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": 18192,
+      "compared": 23607,
+      "event": null
+    }
+  },
+  {
+    "seed": 8,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 8,
+      "identical_actions": 23607
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": 18192,
+      "compared": 23607,
+      "event": null
+    }
+  },
+  {
+    "seed": 9,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 9,
+      "control": {
+        "i": 71183,
+        "obs": "346813e2b16a5bc9aec98779",
+        "t": 28341,
+        "xy": [
+          48,
+          18
+        ],
+        "hp": [
+          101,
+          101
+        ],
+        "dl": 9,
+        "xl": 10,
+        "hunger": 2,
+        "branch": [
+          0,
+          9
+        ],
+        "msg": "You see no objects here.",
+        "enum": "NE",
+        "key": 117
+      },
+      "candidate": {
+        "enum": "ESC",
+        "key": 27
+      },
+      "inventory": [
+        "a the blessed rustproof +1 Excalibur (weapon in hand)",
+        "c an uncursed +3 small shield (being worn)",
+        "h a cursed rusty -1 orcish helm (being worn)",
+        "k an orcish helm",
+        "E a +0 faded pall (being worn)",
+        "I a cursed +0 pair of low boots (being worn)",
+        "N a bubbly potion",
+        "P a scroll labeled PHOL ENDE WODAN",
+        "R a pair of iron shoes",
+        "T a looking glass",
+        "W a pick-axe",
+        "Y a +0 splint mail (being worn)"
+      ],
+      "tty": [
+        "You see no objects here.",
+        "",
+        "          ----------------                         -|----------",
+        "          |........<....{|                        #-..........|",
+        "          |.......^......|            --------    #|..........|",
+        "          |..............|            ......(.)%)##|..........%#",
+        "          ----------------            |.......|    |..........|#   -------",
+        "                                      |))))))%[### ...........|#  #......|",
+        "                                      ---- ----    ------------####|.....|",
+        "                                                            `###   |.....|",
+        "                                                               ####|.....|",
+        "                                                                  #......|",
+        "                                                                   -------",
+        "             -----.----",
+        "             |......$.|           |",
+        "             |.......>.#     ..(..|",
+        "             |........|           +        -------+-+----",
+        "             |........|                    |.........*..|",
+        "             |........|                    |...<........|",
+        "             |........|                    +....@.......|",
+        "             ----------                    --------------",
+        "",
+        "Agent the Woman-at-arms        St:17 Dx:14 Co:18 In:8 Wi:9 Ch:10 Lawful S:39008",
+        "Dlvl:9 $:0 HP:101(101) Pw:18(18) AC:-1 Xp:10/9647 T:28341 Hungry"
+      ],
+      "misc": [
+        0,
+        0,
+        0
+      ],
+      "before": [
+        {
+          "i": 71177,
+          "obs": "a9b528def2f1b9f8e27e72e9",
+          "t": 28338,
+          "xy": [
+            49,
+            17
+          ],
+          "hp": [
+            101,
+            101
+          ],
+          "dl": 9,
+          "xl": 10,
+          "hunger": 2,
+          "branch": [
+            0,
+            9
+          ],
+          "msg": "",
+          "enum": "SEARCH",
+          "key": 115
+        },
+        {
+          "i": 71178,
+          "obs": "940f8fed4c904cbeabf456d3",
+          "t": 28339,
+          "xy": [
+            49,
+            17
+          ],
+          "hp": [
+            101,
+            101
+          ],
+          "dl": 9,
+          "xl": 10,
+          "hunger": 2,
+          "branch": [
+            0,
+            9
+          ],
+          "msg": "",
+          "enum": "SW",
+          "key": 98
+        },
+        {
+          "i": 71179,
+          "obs": "cca2af37475b0e175e591457",
+          "t": 28339,
+          "xy": [
+            48,
+            18
+          ],
+          "hp": [
+            101,
+            101
+          ],
+          "dl": 9,
+          "xl": 10,
+          "hunger": 2,
+          "branch": [
+            0,
+            9
+          ],
+          "msg": "You see here a pick-axe.",
+          "enum": "SEARCH",
+          "key": 115
+        },
+        {
+          "i": 71180,
+          "obs": "f204b4fd40ff01de2c48170a",
+          "t": 28340,
+          "xy": [
+            48,
+            18
+          ],
+          "hp": [
+            101,
+            101
+          ],
+          "dl": 9,
+          "xl": 10,
+          "hunger": 2,
+          "branch": [
+            0,
+            9
+          ],
+          "msg": "",
+          "enum": "LOOK",
+          "key": 58
+        },
+        {
+          "i": 71181,
+          "obs": "7486c398ccb47317ec1d3b0d",
+          "t": 28340,
+          "xy": [
+            48,
+            18
+          ],
+          "hp": [
+            101,
+            101
+          ],
+          "dl": 9,
+          "xl": 10,
+          "hunger": 2,
+          "branch": [
+            0,
+            9
+          ],
+          "msg": "You see here a pick-axe.",
+          "enum": "PICKUP",
+          "key": 44
+        },
+        {
+          "i": 71182,
+          "obs": "1ef05250b6d78c62cd360a2b",
+          "t": 28341,
+          "xy": [
+            48,
+            18
+          ],
+          "hp": [
+            101,
+            101
+          ],
+          "dl": 9,
+          "xl": 10,
+          "hunger": 2,
+          "branch": [
+            0,
+            9
+          ],
+          "msg": "W - a pick-axe.",
+          "enum": "LOOK",
+          "key": 58,
+          "inv": [
+            "a the blessed rustproof +1 Excalibur (weapon in hand)",
+            "c an uncursed +3 small shield (being worn)",
+            "h a cursed rusty -1 orcish helm (being worn)",
+            "k an orcish helm",
+            "E a +0 faded pall (being worn)",
+            "I a cursed +0 pair of low boots (being worn)",
+            "N a bubbly potion",
+            "P a scroll labeled PHOL ENDE WODAN",
+            "R a pair of iron shoes",
+            "T a looking glass",
+            "W a pick-axe",
+            "Y a +0 splint mail (being worn)"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "seed": 9,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 9,
+      "identical_actions": 74548
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 74548,
+      "event": null
+    }
+  },
+  {
+    "seed": 9,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 9,
+      "identical_actions": 74548
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": 12101,
+      "compared": 74548,
+      "event": null
+    }
+  },
+  {
+    "seed": 10,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 10,
+      "identical_actions": 14740
+    }
+  },
+  {
+    "seed": 10,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 10,
+      "identical_actions": 14740
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 14740,
+      "event": null
+    }
+  },
+  {
+    "seed": 10,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 10,
+      "identical_actions": 14740
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 14740,
+      "event": null
+    }
+  },
+  {
+    "seed": 11,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 11,
+      "identical_actions": 10824
+    }
+  },
+  {
+    "seed": 11,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 11,
+      "identical_actions": 10824
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 10824,
+      "event": null
+    }
+  },
+  {
+    "seed": 11,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 11,
+      "identical_actions": 10824
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 10824,
+      "event": null
+    }
+  },
+  {
+    "seed": 12,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 12,
+      "identical_actions": 22644
+    }
+  },
+  {
+    "seed": 12,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 12,
+      "identical_actions": 22644
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 22644,
+      "event": null
+    }
+  },
+  {
+    "seed": 12,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 12,
+      "identical_actions": 22644
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 22644,
+      "event": null
+    }
+  },
+  {
+    "seed": 13,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 13,
+      "identical_actions": 31567
+    }
+  },
+  {
+    "seed": 13,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 13,
+      "identical_actions": 31567
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": 17856,
+      "compared": 31567,
+      "event": null
+    }
+  },
+  {
+    "seed": 13,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 13,
+      "identical_actions": 31567
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 31567,
+      "event": null
+    }
+  },
+  {
+    "seed": 14,
+    "variant": "pick",
+    "same_input_replay": {
+      "seed": 14,
+      "identical_actions": 5352
+    }
+  },
+  {
+    "seed": 14,
+    "variant": "pet",
+    "same_input_replay": {
+      "seed": 14,
+      "identical_actions": 5352
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": null,
+      "first_different_observation_through_split": null,
+      "compared": 5352,
+      "event": null
+    }
+  },
+  {
+    "seed": 14,
+    "variant": "tin",
+    "same_input_replay": {
+      "seed": 14,
+      "control": {
+        "i": 4491,
+        "obs": "cd020bd7dd0458f4338789a4",
+        "t": 4285,
+        "xy": [
+          7,
+          10
+        ],
+        "hp": [
+          8,
+          8
+        ],
+        "dl": 2,
+        "xl": 4,
+        "hunger": 2,
+        "branch": [
+          0,
+          2
+        ],
+        "msg": "",
+        "enum": "EAT",
+        "key": 101
+      },
+      "candidate": {
+        "enum": "WAIT",
+        "key": 46
+      },
+      "inventory": [
+        "$ 3 gold pieces",
+        "b a +0 dagger",
+        "e 2 scrolls labeled VELOX NEB",
+        "f a lamp",
+        "g a bag of tricks",
+        "h an unlabeled scroll",
+        "i a key",
+        "j a blindfold",
+        "l a scroll labeled PRATYAVAYAH",
+        "m an orcish dagger",
+        "o a dagger (at the ready)",
+        "q a yellow potion",
+        "r a dagger",
+        "s an elven dagger",
+        "t a tin",
+        "u a scroll labeled ABRA KA DABRA",
+        "v a black potion"
+      ],
+      "tty": [
+        "",
+        "",
+        "",
+        "",
+        "          |",
+        "         .|        ---------",
+        "         |        #.<......|",
+        "                  #|.......|",
+        "       ##        ##|.......|",
+        "       [#        # -.-------",
+        "      f[#       ##  #####",
+        "      #d[[#     #       #####",
+        "      |   #)########        ##",
+        "     >.      #     #####     #",
+        "   |...     ##         #########",
+        "   |...                      # ###",
+        "   ----                      ###",
+        "                               .",
+        "                              ...",
+        "                              ..|",
+        "                             ----",
+        "",
+        "Agent the Werejackal           St:18/04 Dx:10 Co:20 In:8 Wi:14 Ch:6 Lawful S:54",
+        "Dlvl:2 $:3 HP:8(8) Pw:10(10) AC:7 HD:2 T:4285 Hungry"
+      ],
+      "misc": [
+        0,
+        0,
+        0
+      ],
+      "before": [
+        {
+          "i": 4485,
+          "obs": "bdcb36ebd6068268eb8b4a68",
+          "t": 4283,
+          "xy": [
+            7,
+            10
+          ],
+          "hp": [
+            8,
+            8
+          ],
+          "dl": 2,
+          "xl": 4,
+          "hunger": 2,
+          "branch": [
+            0,
+            2
+          ],
+          "msg": "What do you want to eat? [t or ?*]",
+          "enum": "THROW",
+          "key": 116
+        },
+        {
+          "i": 4486,
+          "obs": "6533cbe5822cec0e215c3d2b",
+          "t": 4284,
+          "xy": [
+            7,
+            10
+          ],
+          "hp": [
+            8,
+            8
+          ],
+          "dl": 2,
+          "xl": 4,
+          "hunger": 2,
+          "branch": [
+            0,
+            2
+          ],
+          "msg": "You cannot handle the tin properly to open it.",
+          "enum": "KNOWN",
+          "key": 92
+        },
+        {
+          "i": 4487,
+          "obs": "cea64869b95db9b8e8f1177a",
+          "t": 4284,
+          "xy": [
+            7,
+            10
+          ],
+          "hp": [
+            8,
+            8
+          ],
+          "dl": 2,
+          "xl": 4,
+          "hunger": 2,
+          "branch": [
+            0,
+            2
+          ],
+          "msg": "",
+          "enum": "SPACE",
+          "key": 32
+        },
+        {
+          "i": 4488,
+          "obs": "f5bb905f5efbd07785cf553f",
+          "t": 4284,
+          "xy": [
+            7,
+            10
+          ],
+          "hp": [
+            8,
+            8
+          ],
+          "dl": 2,
+          "xl": 4,
+          "hunger": 2,
+          "branch": [
+            0,
+            2
+          ],
+          "msg": "",
+          "enum": "SPACE",
+          "key": 32
+        },
+        {
+          "i": 4489,
+          "obs": "cbb05861cfaa64db728ad9dc",
+          "t": 4284,
+          "xy": [
+            7,
+            10
+          ],
+          "hp": [
+            8,
+            8
+          ],
+          "dl": 2,
+          "xl": 4,
+          "hunger": 2,
+          "branch": [
+            0,
+            2
+          ],
+          "msg": "",
+          "enum": "SPACE",
+          "key": 32
+        },
+        {
+          "i": 4490,
+          "obs": "7ba016744f6a1ef44d264de8",
+          "t": 4284,
+          "xy": [
+            7,
+            10
+          ],
+          "hp": [
+            8,
+            8
+          ],
+          "dl": 2,
+          "xl": 4,
+          "hunger": 2,
+          "branch": [
+            0,
+            2
+          ],
+          "msg": "",
+          "enum": "WAIT",
+          "key": 46
+        }
+      ]
+    },
+    "independent_rollout_comparison": {
+      "first_different_key": 4491,
+      "first_different_observation_through_split": null,
+      "compared": 4491,
+      "event": {
+        "original": {
+          "i": 4491,
+          "obs": "cd020bd7dd0458f4338789a4",
+          "t": 4285,
+          "xy": [
+            7,
+            10
+          ],
+          "hp": [
+            8,
+            8
+          ],
+          "dl": 2,
+          "xl": 4,
+          "hunger": 2,
+          "branch": [
+            0,
+            2
+          ],
+          "msg": "",
+          "enum": "EAT",
+          "key": 101
+        },
+        "candidate": {
+          "i": 4491,
+          "obs": "cd020bd7dd0458f4338789a4",
+          "t": 4285,
+          "xy": [
+            7,
+            10
+          ],
+          "hp": [
+            8,
+            8
+          ],
+          "dl": 2,
+          "xl": 4,
+          "hunger": 2,
+          "branch": [
+            0,
+            2
+          ],
+          "msg": "",
+          "enum": "WAIT",
+          "key": 46
+        }
+      }
+    }
+  }
+]

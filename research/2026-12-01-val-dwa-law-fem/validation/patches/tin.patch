@@ -1,0 +1,70 @@
+diff --git a/autoascend/agent.py b/autoascend/agent.py
+index 07a7c738acf2016a01e6c51ff0fd2e94c6ba2717..fc284e7abdf97a52f5dc69603309c3acb6affa80 100644
+--- a/autoascend/agent.py
++++ b/autoascend/agent.py
+@@ -1459,6 +1459,10 @@ class Agent:
+         if self.blstats.hunger_state < Hunger.HUNGRY:
+             yield False
+         for item in flatten_items(self.inventory.items):
++            if (self.inventory.refused_tin_letters and item.objs[0].name == 'tin' and
++                    item in self.inventory.items.all_items and
++                    self.inventory.items.get_letter(item) in self.inventory.refused_tin_letters):
++                continue
+             if item.category == nh.FOOD_CLASS and \
+                     item.objs[0].name != 'sprig of wolfsbane' and \
+                     (not item.is_corpse() or
+diff --git a/autoascend/global_logic.py b/autoascend/global_logic.py
+index d5ca99887c146c98a2c1cd184cc5502a80f0b7f5..4aaf95628ecd89ac920011fb7474e6220613dad3 100644
+--- a/autoascend/global_logic.py
++++ b/autoascend/global_logic.py
+@@ -327,6 +327,11 @@ class GlobalLogic:
+                 yield True
+                 yielded = True
+ 
++            if (self.agent.inventory.refused_tin_letters and
++                    self.agent.blstats.hunger_state >= Hunger.HUNGRY):
++                if (self.agent.eat_from_inventory().run(return_condition=True) or
++                        self.agent.eat_corpses_from_ground().run(return_condition=True)):
++                    continue
+             self.agent.direction('.')
+ 
+         if not yielded:
+diff --git a/autoascend/item/inventory.py b/autoascend/item/inventory.py
+index 2fe6f062690693cd0655818b2d365ffd3c58f4be..1886ccd5f749f74dcd9bb48e13f367ee9266e64b 100644
+--- a/autoascend/item/inventory.py
++++ b/autoascend/item/inventory.py
+@@ -46,6 +46,8 @@ class Inventory:
+         self.letters_below_me = None
+         self.engraving_below_me = None
+ 
++        self.refused_tin_letters = set()
++        self._refused_tin_form = None
+         self.skip_engrave_counter = 0
+ 
+     def on_panic(self):
+@@ -58,6 +60,10 @@ class Inventory:
+         self.items.on_panic()
+ 
+     def update(self):
++        if self.refused_tin_letters:
++            bl = self.agent.blstats
++            if self.agent.glyphs[bl.y, bl.x] != self._refused_tin_form:
++                self.refused_tin_letters.clear()
+         self.item_manager.update()
+         self.items.update()
+ 
+@@ -693,7 +699,14 @@ class Inventory:
+             if item in self.items.all_items:
+                 while re.search('There (is|are)[a-zA-Z0-9- ]* here; eat (it|one)\?', self.agent.message):
+                     self.agent.type_text('n')
++                bl = self.agent.blstats
++                form = self.agent.glyphs[bl.y, bl.x]
+                 self.agent.type_text(letter)
++                if (not quaff and item.objs[0].name == 'tin' and
++                        'You cannot handle the tin properly to open it.' in self.agent.message):
++                    self._refused_tin_form = form
++                    self.refused_tin_letters.add(letter)
++                    return False
+                 return True
+ 
+             elif item in self.items_below_me:
