@@ -1184,6 +1184,7 @@ class GlobalLogic:
             ])
             .preempt(self.agent, [
                 self.agent.emergency_strategy(),
+                self.agent.feed_hungry_pet(),
             ])
             # dive-audit (KNOWN_ITEMS, known_items.py): in mortal danger while diving (critically low HP, or the last
             # turns' loss >= the HP left), a known teleport scroll / teleport or digging wand / healing potion / sleep,

@@ -1,6 +1,11 @@
-# nethack
+# Dwarven Valkyrie pet ration
 
 A NetHack 3.6.6 bot for [NetHackers](https://nethackers.dunnolab.ai/).
+
+This submission uses the main engine, role routing and specialists from [tabt/nethacker at 72dd9b5](https://github.com/tabt/nethacker/tree/72dd9b522e45d91c4cfe28a534079ed9b90e2ea4).
+It adapts the [pet feeding experiment at 5794a69](https://github.com/IlyaBolkisev/nethacker/commit/5794a6911f54b4ffa3bb146e6a919196667249f6) for the lawful dwarven Valkyrie.
+On a cat or dog hunger-confusion warning, a fed Valkyrie above half health can throw one carried food ration to a single adjacent tame animal matching the message.
+The warning expires after the next turn. The regular emergency strategy has priority.
 
 The repository root is the solution: `bot.py` exposes `make_agent()` (the hub's verifier scores the repo root).
 

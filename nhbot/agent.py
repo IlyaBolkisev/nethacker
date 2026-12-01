@@ -58,6 +58,8 @@ class Agent:
         self._last_pet_seen = 0
         self._last_pet_where = None    # (level key, turn, [(y, x), ...]) where the pet was last on screen
         self._pet_starving_until = -1  # PET_HUNGER_FIX: turn until which corpses on the floor are left to the pet
+        self._pet_ration_turn = -2
+        self._pet_ration_species = None
         self._corpse_debug_pos = None
         self._faint_msg_turn = None    # FAINT_MEASURE_FIX: turn of the screen that first showed a faint
         self._paralysis_end_turn = -10 ** 9   # STARVE_UNMEASURED_GAP: turn of the last 'You can move again'
@@ -3226,6 +3228,8 @@ class Agent:
         return weight + 2 * MON.permonst(monster_id + nh.GLYPH_MON_OFF).cwt <= self.character.carrying_capacity
 
     _PET_EATS = re.compile(r"\b(?:kitten|housecat|large cat|little dog|dog|large dog|pony|horse|warhorse) eats ")
+    _PET_RATION_WARNING = re.compile(
+        r"\b(kitten|housecat|large cat|little dog|large dog|dog) is confused from hunger\b", re.I)
 
     def _note_pet_hunger(self):
         """PET_HUNGER_FIX: dogmove.c dog_hunger prints '<pet> is confused from hunger.' (only for a tame monster) once
@@ -3234,12 +3238,49 @@ class Agent:
         if bl is None:
             return
         msg = self.message or ''
+        if ' is confused from hunger' in self.single_message:
+            # A --More-- screen can carry the warning before we can act. Its turn is in the new observation.
+            turn = int(self._observation['blstats'][nh.NLE_BL_TIME])
+            warning = self._PET_RATION_WARNING.search(self.single_message)
+            if warning and turn != self._pet_ration_turn:
+                self._pet_ration_turn = turn
+                self._pet_ration_species = warning.group(1).lower()
         if 'is confused from hunger' in msg:
             if self._pet_starving_until < bl.time:
                 self.log('PET starving (confused from hunger): leaving the corpses to it')
             self._pet_starving_until = bl.time + jf_config.PET_HUNGER_TURNS
         elif self._pet_starving_until >= bl.time and self._PET_EATS.search(msg):
             self._pet_starving_until = -1
+
+    @Strategy.wrap
+    def feed_hungry_pet(self):
+        bl = self.blstats
+        if self._pet_ration_species is None or bl.time - self._pet_ration_turn not in (0, 1):
+            yield False
+            return
+        ch = self.character
+        if (ch.role, ch.race, ch.alignment, ch.gender) != (ch.VALKYRIE, ch.DWARF, ch.LAWFUL, ch.FEMALE) or \
+                ch.prop.blind or ch.prop.hallu or ch.prop.polymorph or any(self.last_observation['misc']) or \
+                bl.hunger_state > Hunger.NOT_HUNGRY or bl.hitpoints * 2 <= bl.max_hitpoints:
+            yield False
+            return
+        targets = [(y, x) for y, x in self.neighbors(bl.y, bl.x, shuffle=False)
+                   if MON.is_pet(self.glyphs[y, x]) and MON.permonst(self.glyphs[y, x]).mname == self._pet_ration_species]
+        if len(targets) != 1:
+            yield False
+            return
+        ration = next((item for item in self.inventory.items
+                       if item.is_unambiguous() and item.object.name == 'food ration' and
+                       item.status != Item.CURSED and item.shop_status == Item.NOT_SHOP), None)
+        if ration is None:
+            yield False
+            return
+
+        yield True
+        direction = self.calc_direction(bl.y, bl.x, *targets[0])
+        self.log(f'PET feeding {self._pet_ration_species} a food ration {direction}')
+        self._pet_ration_species = None  # one throw even if --More-- repeats this turn's warning
+        self.fire(ration, direction)
 
     @utils.debug_log('eat_corpses_from_ground')
     @Strategy.wrap
