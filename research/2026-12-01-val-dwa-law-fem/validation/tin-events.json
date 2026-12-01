@@ -1,0 +1,1669 @@
+{
+  "base": "23037e2ad9d1b7762185ddadd8565adc68043d6f",
+  "tin": "d413f97a4a334d091a12fa1c83abe96bab0f5ae2",
+  "maps": {
+    "base": [
+      14
+    ],
+    "tin": [
+      14
+    ]
+  },
+  "seed": 14,
+  "commands": {
+    "base": {
+      "n_tin_selections": 154,
+      "n_verified_refusals": 150,
+      "n_frames_with_refusal": 150,
+      "n_distinct_game_turns_with_refusal": 150,
+      "n_distinct_refusal_texts": 4,
+      "non_refused_attempts": [
+        {
+          "eat_i": 4708,
+          "select_i": 4709,
+          "t": 4401,
+          "letter": "t",
+          "selected": "a tin",
+          "hunger": 3,
+          "hp": [
+            24,
+            46
+          ],
+          "result_i": 4710,
+          "next_message": "Using your elven dagger you try to open the tin.",
+          "refusal_i": null,
+          "refusal_t": null
+        },
+        {
+          "eat_i": 4773,
+          "select_i": 4774,
+          "t": 4438,
+          "letter": "t",
+          "selected": "a tin",
+          "hunger": 4,
+          "hp": [
+            20,
+            46
+          ],
+          "result_i": 4775,
+          "next_message": "It is not so easy to open this tin.  You stop opening the tin.",
+          "refusal_i": null,
+          "refusal_t": null
+        },
+        {
+          "eat_i": 5094,
+          "select_i": 5095,
+          "t": 5006,
+          "letter": "t",
+          "selected": "a tin",
+          "hunger": 4,
+          "hp": [
+            10,
+            46
+          ],
+          "result_i": 5096,
+          "next_message": "It is not so easy to open this tin.  You stop opening the tin.",
+          "refusal_i": null,
+          "refusal_t": null
+        },
+        {
+          "eat_i": 5185,
+          "select_i": 5186,
+          "t": 5254,
+          "letter": "t",
+          "selected": "a tin",
+          "hunger": 4,
+          "hp": [
+            17,
+            46
+          ],
+          "result_i": 5187,
+          "next_message": "It is not so easy to open this tin.  You stop opening the tin.",
+          "refusal_i": null,
+          "refusal_t": null
+        }
+      ],
+      "verified_refusals": [
+        {
+          "eat_i": 4484,
+          "select_i": 4485,
+          "refusal_i": 4486,
+          "refusal_t": 4284,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4491,
+          "select_i": 4492,
+          "refusal_i": 4493,
+          "refusal_t": 4286,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4494,
+          "select_i": 4495,
+          "refusal_i": 4496,
+          "refusal_t": 4288,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4497,
+          "select_i": 4498,
+          "refusal_i": 4499,
+          "refusal_t": 4290,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4500,
+          "select_i": 4501,
+          "refusal_i": 4502,
+          "refusal_t": 4292,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4503,
+          "select_i": 4504,
+          "refusal_i": 4505,
+          "refusal_t": 4294,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4506,
+          "select_i": 4507,
+          "refusal_i": 4508,
+          "refusal_t": 4296,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4509,
+          "select_i": 4510,
+          "refusal_i": 4511,
+          "refusal_t": 4298,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4512,
+          "select_i": 4513,
+          "refusal_i": 4514,
+          "refusal_t": 4300,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4521,
+          "select_i": 4522,
+          "refusal_i": 4523,
+          "refusal_t": 4302,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4524,
+          "select_i": 4525,
+          "refusal_i": 4526,
+          "refusal_t": 4303,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4528,
+          "select_i": 4529,
+          "refusal_i": 4530,
+          "refusal_t": 4306,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4532,
+          "select_i": 4533,
+          "refusal_i": 4534,
+          "refusal_t": 4307,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4536,
+          "select_i": 4537,
+          "refusal_i": 4538,
+          "refusal_t": 4310,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4539,
+          "select_i": 4540,
+          "refusal_i": 4541,
+          "refusal_t": 4312,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4542,
+          "select_i": 4543,
+          "refusal_i": 4544,
+          "refusal_t": 4314,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4545,
+          "select_i": 4546,
+          "refusal_i": 4547,
+          "refusal_t": 4316,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4548,
+          "select_i": 4549,
+          "refusal_i": 4550,
+          "refusal_t": 4318,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4551,
+          "select_i": 4552,
+          "refusal_i": 4553,
+          "refusal_t": 4320,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4554,
+          "select_i": 4555,
+          "refusal_i": 4556,
+          "refusal_t": 4322,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4557,
+          "select_i": 4558,
+          "refusal_i": 4559,
+          "refusal_t": 4323,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4561,
+          "select_i": 4562,
+          "refusal_i": 4563,
+          "refusal_t": 4325,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4565,
+          "select_i": 4566,
+          "refusal_i": 4567,
+          "refusal_t": 4328,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4568,
+          "select_i": 4569,
+          "refusal_i": 4570,
+          "refusal_t": 4330,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4571,
+          "select_i": 4572,
+          "refusal_i": 4573,
+          "refusal_t": 4332,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4574,
+          "select_i": 4575,
+          "refusal_i": 4576,
+          "refusal_t": 4334,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4577,
+          "select_i": 4578,
+          "refusal_i": 4579,
+          "refusal_t": 4336,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4580,
+          "select_i": 4581,
+          "refusal_i": 4582,
+          "refusal_t": 4338,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4583,
+          "select_i": 4584,
+          "refusal_i": 4585,
+          "refusal_t": 4340,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4586,
+          "select_i": 4587,
+          "refusal_i": 4588,
+          "refusal_t": 4342,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4589,
+          "select_i": 4590,
+          "refusal_i": 4591,
+          "refusal_t": 4343,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4593,
+          "select_i": 4594,
+          "refusal_i": 4595,
+          "refusal_t": 4345,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4597,
+          "select_i": 4598,
+          "refusal_i": 4599,
+          "refusal_t": 4348,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4600,
+          "select_i": 4601,
+          "refusal_i": 4602,
+          "refusal_t": 4349,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4611,
+          "select_i": 4612,
+          "refusal_i": 4613,
+          "refusal_t": 4352,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4614,
+          "select_i": 4615,
+          "refusal_i": 4616,
+          "refusal_t": 4353,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4618,
+          "select_i": 4619,
+          "refusal_i": 4620,
+          "refusal_t": 4356,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4621,
+          "select_i": 4622,
+          "refusal_i": 4623,
+          "refusal_t": 4358,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4624,
+          "select_i": 4625,
+          "refusal_i": 4626,
+          "refusal_t": 4360,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4627,
+          "select_i": 4628,
+          "refusal_i": 4629,
+          "refusal_t": 4362,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4630,
+          "select_i": 4631,
+          "refusal_i": 4632,
+          "refusal_t": 4364,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4633,
+          "select_i": 4634,
+          "refusal_i": 4635,
+          "refusal_t": 4366,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4636,
+          "select_i": 4637,
+          "refusal_i": 4638,
+          "refusal_t": 4368,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4639,
+          "select_i": 4640,
+          "refusal_i": 4641,
+          "refusal_t": 4370,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4642,
+          "select_i": 4643,
+          "refusal_i": 4644,
+          "refusal_t": 4372,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4645,
+          "select_i": 4646,
+          "refusal_i": 4647,
+          "refusal_t": 4374,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4648,
+          "select_i": 4649,
+          "refusal_i": 4650,
+          "refusal_t": 4375,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4652,
+          "select_i": 4653,
+          "refusal_i": 4654,
+          "refusal_t": 4378,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4655,
+          "select_i": 4656,
+          "refusal_i": 4657,
+          "refusal_t": 4380,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4658,
+          "select_i": 4659,
+          "refusal_i": 4660,
+          "refusal_t": 4381,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4662,
+          "select_i": 4663,
+          "refusal_i": 4664,
+          "refusal_t": 4384,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4665,
+          "select_i": 4666,
+          "refusal_i": 4667,
+          "refusal_t": 4386,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4668,
+          "select_i": 4669,
+          "refusal_i": 4670,
+          "refusal_t": 4388,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4671,
+          "select_i": 4672,
+          "refusal_i": 4673,
+          "refusal_t": 4389,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4675,
+          "select_i": 4676,
+          "refusal_i": 4677,
+          "refusal_t": 4391,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4679,
+          "select_i": 4680,
+          "refusal_i": 4681,
+          "refusal_t": 4393,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4720,
+          "select_i": 4721,
+          "refusal_i": 4722,
+          "refusal_t": 4404,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4723,
+          "select_i": 4724,
+          "refusal_i": 4725,
+          "refusal_t": 4406,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4726,
+          "select_i": 4727,
+          "refusal_i": 4728,
+          "refusal_t": 4408,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4729,
+          "select_i": 4730,
+          "refusal_i": 4731,
+          "refusal_t": 4410,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4732,
+          "select_i": 4733,
+          "refusal_i": 4734,
+          "refusal_t": 4412,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4735,
+          "select_i": 4736,
+          "refusal_i": 4737,
+          "refusal_t": 4414,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4738,
+          "select_i": 4739,
+          "refusal_i": 4740,
+          "refusal_t": 4415,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4742,
+          "select_i": 4743,
+          "refusal_i": 4744,
+          "refusal_t": 4418,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4745,
+          "select_i": 4746,
+          "refusal_i": 4747,
+          "refusal_t": 4420,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4748,
+          "select_i": 4749,
+          "refusal_i": 4750,
+          "refusal_t": 4422,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4751,
+          "select_i": 4752,
+          "refusal_i": 4753,
+          "refusal_t": 4424,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4754,
+          "select_i": 4755,
+          "refusal_i": 4756,
+          "refusal_t": 4426,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4777,
+          "select_i": 4778,
+          "refusal_i": 4779,
+          "refusal_t": 4440,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4781,
+          "select_i": 4782,
+          "refusal_i": 4783,
+          "refusal_t": 4443,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4784,
+          "select_i": 4785,
+          "refusal_i": 4786,
+          "refusal_t": 4445,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4787,
+          "select_i": 4788,
+          "refusal_i": 4789,
+          "refusal_t": 4447,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4790,
+          "select_i": 4791,
+          "refusal_i": 4792,
+          "refusal_t": 4449,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4794,
+          "select_i": 4795,
+          "refusal_i": 4796,
+          "refusal_t": 4451,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4797,
+          "select_i": 4798,
+          "refusal_i": 4799,
+          "refusal_t": 4453,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4806,
+          "select_i": 4807,
+          "refusal_i": 4808,
+          "refusal_t": 4455,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4809,
+          "select_i": 4810,
+          "refusal_i": 4811,
+          "refusal_t": 4457,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4812,
+          "select_i": 4813,
+          "refusal_i": 4814,
+          "refusal_t": 4459,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4815,
+          "select_i": 4816,
+          "refusal_i": 4817,
+          "refusal_t": 4461,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4818,
+          "select_i": 4819,
+          "refusal_i": 4820,
+          "refusal_t": 4463,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4821,
+          "select_i": 4822,
+          "refusal_i": 4823,
+          "refusal_t": 4465,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4824,
+          "select_i": 4825,
+          "refusal_i": 4826,
+          "refusal_t": 4467,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4829,
+          "select_i": 4830,
+          "refusal_i": 4831,
+          "refusal_t": 4481,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4832,
+          "select_i": 4833,
+          "refusal_i": 4834,
+          "refusal_t": 4483,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4835,
+          "select_i": 4836,
+          "refusal_i": 4837,
+          "refusal_t": 4485,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4840,
+          "select_i": 4841,
+          "refusal_i": 4842,
+          "refusal_t": 4499,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4844,
+          "select_i": 4845,
+          "refusal_i": 4846,
+          "refusal_t": 4502,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4854,
+          "select_i": 4855,
+          "refusal_i": 4856,
+          "refusal_t": 4517,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4858,
+          "select_i": 4859,
+          "refusal_i": 4860,
+          "refusal_t": 4533,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4861,
+          "select_i": 4862,
+          "refusal_i": 4863,
+          "refusal_t": 4535,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4864,
+          "select_i": 4865,
+          "refusal_i": 4866,
+          "refusal_t": 4537,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4869,
+          "select_i": 4870,
+          "refusal_i": 4871,
+          "refusal_t": 4553,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4872,
+          "select_i": 4873,
+          "refusal_i": 4874,
+          "refusal_t": 4555,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4882,
+          "select_i": 4883,
+          "refusal_i": 4884,
+          "refusal_t": 4571,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4886,
+          "select_i": 4887,
+          "refusal_i": 4888,
+          "refusal_t": 4574,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4889,
+          "select_i": 4890,
+          "refusal_i": 4891,
+          "refusal_t": 4576,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4892,
+          "select_i": 4893,
+          "refusal_i": 4894,
+          "refusal_t": 4577,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4902,
+          "select_i": 4903,
+          "refusal_i": 4904,
+          "refusal_t": 4596,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4905,
+          "select_i": 4906,
+          "refusal_i": 4907,
+          "refusal_t": 4598,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4908,
+          "select_i": 4909,
+          "refusal_i": 4910,
+          "refusal_t": 4600,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4911,
+          "select_i": 4912,
+          "refusal_i": 4913,
+          "refusal_t": 4602,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4923,
+          "select_i": 4924,
+          "refusal_i": 4925,
+          "refusal_t": 4637,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4929,
+          "select_i": 4930,
+          "refusal_i": 4931,
+          "refusal_t": 4656,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4932,
+          "select_i": 4933,
+          "refusal_i": 4934,
+          "refusal_t": 4658,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4935,
+          "select_i": 4936,
+          "refusal_i": 4937,
+          "refusal_t": 4660,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4939,
+          "select_i": 4940,
+          "refusal_i": 4941,
+          "refusal_t": 4680,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4942,
+          "select_i": 4943,
+          "refusal_i": 4944,
+          "refusal_t": 4682,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4954,
+          "select_i": 4955,
+          "refusal_i": 4956,
+          "refusal_t": 4702,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4958,
+          "select_i": 4959,
+          "refusal_i": 4960,
+          "refusal_t": 4722,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4963,
+          "select_i": 4964,
+          "refusal_i": 4965,
+          "refusal_t": 4743,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4966,
+          "select_i": 4967,
+          "refusal_i": 4968,
+          "refusal_t": 4745,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4969,
+          "select_i": 4970,
+          "refusal_i": 4971,
+          "refusal_t": 4747,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4981,
+          "select_i": 4982,
+          "refusal_i": 4983,
+          "refusal_t": 4768,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4984,
+          "select_i": 4985,
+          "refusal_i": 4986,
+          "refusal_t": 4770,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4987,
+          "select_i": 4988,
+          "refusal_i": 4989,
+          "refusal_t": 4772,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4990,
+          "select_i": 4991,
+          "refusal_i": 4992,
+          "refusal_t": 4774,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4998,
+          "select_i": 4999,
+          "refusal_i": 5000,
+          "refusal_t": 4796,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5004,
+          "select_i": 5005,
+          "refusal_i": 5006,
+          "refusal_t": 4818,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5018,
+          "select_i": 5019,
+          "refusal_i": 5020,
+          "refusal_t": 4843,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5022,
+          "select_i": 5023,
+          "refusal_i": 5024,
+          "refusal_t": 4845,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5025,
+          "select_i": 5026,
+          "refusal_i": 5027,
+          "refusal_t": 4847,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5029,
+          "select_i": 5030,
+          "refusal_i": 5031,
+          "refusal_t": 4871,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5032,
+          "select_i": 5033,
+          "refusal_i": 5034,
+          "refusal_t": 4873,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5044,
+          "select_i": 5045,
+          "refusal_i": 5046,
+          "refusal_t": 4921,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5050,
+          "select_i": 5051,
+          "refusal_i": 5052,
+          "refusal_t": 4947,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5059,
+          "select_i": 5060,
+          "refusal_i": 5061,
+          "refusal_t": 4949,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5062,
+          "select_i": 5063,
+          "refusal_i": 5064,
+          "refusal_t": 4951,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5070,
+          "select_i": 5071,
+          "refusal_i": 5072,
+          "refusal_t": 4978,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5073,
+          "select_i": 5074,
+          "refusal_i": 5075,
+          "refusal_t": 4980,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5116,
+          "select_i": 5117,
+          "refusal_i": 5118,
+          "refusal_t": 5061,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5119,
+          "select_i": 5120,
+          "refusal_i": 5121,
+          "refusal_t": 5063,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5122,
+          "select_i": 5123,
+          "refusal_i": 5124,
+          "refusal_t": 5065,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5125,
+          "select_i": 5126,
+          "refusal_i": 5127,
+          "refusal_t": 5067,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5130,
+          "select_i": 5131,
+          "refusal_i": 5132,
+          "refusal_t": 5096,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5143,
+          "select_i": 5144,
+          "refusal_i": 5145,
+          "refusal_t": 5126,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5148,
+          "select_i": 5149,
+          "refusal_i": 5150,
+          "refusal_t": 5157,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5162,
+          "select_i": 5163,
+          "refusal_i": 5164,
+          "refusal_t": 5188,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5165,
+          "select_i": 5166,
+          "refusal_i": 5167,
+          "refusal_t": 5190,
+          "hp": [
+            7,
+            7
+          ]
+        },
+        {
+          "eat_i": 5213,
+          "select_i": 5214,
+          "refusal_i": 5215,
+          "refusal_t": 5318,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5217,
+          "select_i": 5218,
+          "refusal_i": 5219,
+          "refusal_t": 5351,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5230,
+          "select_i": 5231,
+          "refusal_i": 5232,
+          "refusal_t": 5384,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5233,
+          "select_i": 5234,
+          "refusal_i": 5235,
+          "refusal_t": 5386,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5236,
+          "select_i": 5237,
+          "refusal_i": 5238,
+          "refusal_t": 5388,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5241,
+          "select_i": 5242,
+          "refusal_i": 5243,
+          "refusal_t": 5423,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5254,
+          "select_i": 5255,
+          "refusal_i": 5256,
+          "refusal_t": 5458,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5265,
+          "select_i": 5266,
+          "refusal_i": 5267,
+          "refusal_t": 5494,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5278,
+          "select_i": 5279,
+          "refusal_i": 5280,
+          "refusal_t": 5530,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5283,
+          "select_i": 5284,
+          "refusal_i": 5285,
+          "refusal_t": 5567,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5295,
+          "select_i": 5296,
+          "refusal_i": 5297,
+          "refusal_t": 5604,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 5319,
+          "select_i": 5320,
+          "refusal_i": 5321,
+          "refusal_t": 5681,
+          "hp": [
+            8,
+            8
+          ]
+        }
+      ],
+      "shown_frames_without_linked_attempt": []
+    },
+    "tin": {
+      "n_tin_selections": 6,
+      "n_verified_refusals": 5,
+      "n_frames_with_refusal": 5,
+      "n_distinct_game_turns_with_refusal": 5,
+      "n_distinct_refusal_texts": 2,
+      "non_refused_attempts": [
+        {
+          "eat_i": 4635,
+          "select_i": 4636,
+          "t": 4401,
+          "letter": "t",
+          "selected": "a tin",
+          "hunger": 3,
+          "hp": [
+            24,
+            46
+          ],
+          "result_i": 4637,
+          "next_message": "Using your elven dagger you try to open the tin.",
+          "refusal_i": null,
+          "refusal_t": null
+        }
+      ],
+      "verified_refusals": [
+        {
+          "eat_i": 4484,
+          "select_i": 4485,
+          "refusal_i": 4486,
+          "refusal_t": 4284,
+          "hp": [
+            8,
+            8
+          ]
+        },
+        {
+          "eat_i": 4647,
+          "select_i": 4648,
+          "refusal_i": 4649,
+          "refusal_t": 4404,
+          "hp": [
+            5,
+            5
+          ]
+        },
+        {
+          "eat_i": 4695,
+          "select_i": 4696,
+          "refusal_i": 4697,
+          "refusal_t": 4443,
+          "hp": [
+            9,
+            9
+          ]
+        },
+        {
+          "eat_i": 4998,
+          "select_i": 4999,
+          "refusal_i": 5000,
+          "refusal_t": 5157,
+          "hp": [
+            3,
+            3
+          ]
+        },
+        {
+          "eat_i": 5173,
+          "select_i": 5174,
+          "refusal_i": 5175,
+          "refusal_t": 5734,
+          "hp": [
+            9,
+            9
+          ]
+        }
+      ],
+      "shown_frames_without_linked_attempt": []
+    }
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "sha": "5794a6911f54b4ffa3bb146e6a919196667249f6",
+  "base": "23037e2ad9d1b7762185ddadd8565adc68043d6f",
+  "warnings_in_base": [],
+  "changed_input": [],
+  "improved": [],
+  "regressed": [],
+  "games": [
+    {
+      "seed": 0,
+      "control": {
+        "progress": 0.07453595273884014,
+        "max_depth": 5,
+        "turns": 12896,
+        "cause_of_death": "killed by a mumak",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.07453595273884014,
+        "max_depth": 5,
+        "turns": 12896,
+        "cause_of_death": "killed by a mumak",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 21228,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 134,
+        "t": 58,
+        "msg": "You hear some noises.  The kitten eats a fox corpse."
+      }
+    },
+    {
+      "seed": 1,
+      "control": {
+        "progress": 0.09770935198701912,
+        "max_depth": 6,
+        "turns": 14913,
+        "cause_of_death": "petrified by a cockatrice",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.09770935198701912,
+        "max_depth": 6,
+        "turns": 14913,
+        "cause_of_death": "petrified by a cockatrice",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 33934,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 1822,
+        "t": 1490,
+        "msg": "You kill the jackal!  The little dog eats a jackal corpse."
+      }
+    },
+    {
+      "seed": 2,
+      "control": {
+        "progress": 0.029108986017138745,
+        "max_depth": 4,
+        "turns": 6658,
+        "cause_of_death": "killed by Mr. Kyzyl; the shopkeeper",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.029108986017138745,
+        "max_depth": 4,
+        "turns": 6658,
+        "cause_of_death": "killed by Mr. Kyzyl; the shopkeeper",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 8379,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 165,
+        "t": 82,
+        "msg": "The little dog eats a goblin corpse."
+      }
+    },
+    {
+      "seed": 3,
+      "control": {
+        "progress": 0.11704996473565571,
+        "max_depth": 9,
+        "turns": 16598,
+        "cause_of_death": null,
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.11704996473565571,
+        "max_depth": 9,
+        "turns": 16598,
+        "cause_of_death": null,
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 38621,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 134,
+        "t": 69,
+        "msg": "The little dog eats a newt corpse."
+      }
+    },
+    {
+      "seed": 4,
+      "control": {
+        "progress": 0.1612677822768481,
+        "max_depth": 11,
+        "turns": 18414,
+        "cause_of_death": null,
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.1612677822768481,
+        "max_depth": 11,
+        "turns": 18414,
+        "cause_of_death": null,
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 40241,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 598,
+        "t": 428,
+        "msg": "The little dog eats a jackal corpse."
+      }
+    },
+    {
+      "seed": 5,
+      "control": {
+        "progress": 0.0507583712345433,
+        "max_depth": 3,
+        "turns": 5769,
+        "cause_of_death": "killed by a gray unicorn",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.0507583712345433,
+        "max_depth": 3,
+        "turns": 5769,
+        "cause_of_death": "killed by a gray unicorn",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 8323,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 1107,
+        "t": 955,
+        "msg": "The kitten eats a partly eaten jackal corpse."
+      }
+    },
+    {
+      "seed": 6,
+      "control": {
+        "progress": 0.11704996473565571,
+        "max_depth": 7,
+        "turns": 10459,
+        "cause_of_death": "killed by a Woodland-elf",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.11704996473565571,
+        "max_depth": 7,
+        "turns": 10459,
+        "cause_of_death": "killed by a Woodland-elf",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 21338,
+      "delta": 0.0
+    },
+    {
+      "seed": 7,
+      "control": {
+        "progress": 0.17909953770432294,
+        "max_depth": 10,
+        "turns": 13850,
+        "cause_of_death": "killed by a fire elemental",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.17909953770432294,
+        "max_depth": 10,
+        "turns": 13850,
+        "cause_of_death": "killed by a fire elemental",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 26162,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 363,
+        "t": 214,
+        "msg": "The little dog eats a goblin corpse."
+      }
+    },
+    {
+      "seed": 8,
+      "control": {
+        "progress": 0.07453595273884014,
+        "max_depth": 7,
+        "turns": 12296,
+        "cause_of_death": "killed by a yeti",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.07453595273884014,
+        "max_depth": 7,
+        "turns": 12296,
+        "cause_of_death": "killed by a yeti",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 23607,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 1131,
+        "t": 785,
+        "msg": "You kill the jackal!  The kitten eats a jackal corpse."
+      }
+    },
+    {
+      "seed": 9,
+      "control": {
+        "progress": 0.25480449090205187,
+        "max_depth": 10,
+        "turns": 29513,
+        "cause_of_death": "killed by a horse",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.25480449090205187,
+        "max_depth": 10,
+        "turns": 29513,
+        "cause_of_death": "killed by a horse",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 74548,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 1186,
+        "t": 1050,
+        "msg": "You kill the jackal!  The little dog eats a jackal corpse."
+      }
+    },
+    {
+      "seed": 10,
+      "control": {
+        "progress": 0.0507583712345433,
+        "max_depth": 4,
+        "turns": 9707,
+        "cause_of_death": "killed by a werewolf",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.0507583712345433,
+        "max_depth": 4,
+        "turns": 9707,
+        "cause_of_death": "killed by a werewolf",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 14740,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 47,
+        "t": 4,
+        "msg": "The little dog eats a newt corpse."
+      }
+    },
+    {
+      "seed": 11,
+      "control": {
+        "progress": 0.036887590648350246,
+        "max_depth": 6,
+        "turns": 8646,
+        "cause_of_death": "poisoned by an orcish arrow",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.036887590648350246,
+        "max_depth": 6,
+        "turns": 8646,
+        "cause_of_death": "poisoned by an orcish arrow",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 10824,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 1077,
+        "t": 827,
+        "msg": "The little dog eats a goblin corpse."
+      }
+    },
+    {
+      "seed": 12,
+      "control": {
+        "progress": 0.07453595273884014,
+        "max_depth": 5,
+        "turns": 13679,
+        "cause_of_death": "poisoned by a giant spider",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.07453595273884014,
+        "max_depth": 5,
+        "turns": 13679,
+        "cause_of_death": "poisoned by a giant spider",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 22644,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 513,
+        "t": 376,
+        "msg": "The kitten eats a goblin corpse."
+      }
+    },
+    {
+      "seed": 13,
+      "control": {
+        "progress": 0.30881240110986263,
+        "max_depth": 15,
+        "turns": 17613,
+        "cause_of_death": "killed by an invisible winged gargoyle",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.30881240110986263,
+        "max_depth": 15,
+        "turns": 17613,
+        "cause_of_death": "killed by an invisible winged gargoyle",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 31567,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 580,
+        "t": 445,
+        "msg": "You kill the newt!  The little dog eats a newt corpse."
+      }
+    },
+    {
+      "seed": 14,
+      "control": {
+        "progress": 0.024160136550546978,
+        "max_depth": 2,
+        "turns": 5806,
+        "cause_of_death": "died of starvation",
+        "status": "completed"
+      },
+      "pet": {
+        "progress": 0.024160136550546978,
+        "max_depth": 2,
+        "turns": 5806,
+        "cause_of_death": "died of starvation",
+        "status": "completed"
+      },
+      "warnings_base": [],
+      "warnings_pet": [],
+      "identical_actions": 5352,
+      "delta": 0.0,
+      "first_observed_pet_meal_before_T1501": {
+        "i": 386,
+        "t": 294,
+        "msg": "You swap places with your kitten.  The kitten eats a jackal corpse."
+      }
+    }
+  ],
+  "total_identical_inputs": 381508,
+  "observed_pet_meal_by_T1500": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ]
+}

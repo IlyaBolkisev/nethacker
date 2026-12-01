@@ -1,0 +1,429 @@
+{
+  "source_run": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46718369443",
+  "harness_sha": "6ffb0269b3189852013c323b5e21e99cac5e07ab",
+  "bot_sha": "31ef3d92dea8e7af8fd498b5fd3ac6a7eb24dd94",
+  "control_sha": "23037e2ad9d1b7762185ddadd8565adc68043d6f",
+  "scope": "Public diagnostic replay of 80 candidate action inputs including first different action. Scores taken from the earlier 15-game evaluation.",
+  "fragments": [
+    {
+      "seed": 7,
+      "split": {
+        "i": 17872,
+        "t": 9736,
+        "obs": "48093b3dec7842d601180bfe",
+        "baseline": {
+          "key": 58,
+          "enum": "LOOK"
+        }
+      },
+      "same_observation_and_index_as_15map_diagnostics": true,
+      "branch": [
+        2,
+        3
+      ],
+      "start_inventory": {
+        "$": "326 gold pieces",
+        "a": "a +1 long sword",
+        "b": "an orcish dagger",
+        "c": "an uncursed +3 small shield (being worn)",
+        "d": "a tripe ration",
+        "e": "a scroll labeled MAPIRO MAHAMA DIROMAT",
+        "f": "a +0 orcish helm (being worn)",
+        "g": "a scroll of teleportation",
+        "h": "a scroll labeled READ ME",
+        "i": "a fizzy potion",
+        "l": "a scroll labeled READ ME",
+        "o": "a war hammer named Mjollnir (weapon in hand)",
+        "q": "a scroll labeled READ ME",
+        "r": "a wand of digging",
+        "t": "a scroll of teleportation",
+        "u": "an opal ring",
+        "v": "a scroll labeled KIRJE",
+        "w": "a +0 mummy wrapping (being worn)",
+        "x": "a bag of tricks",
+        "y": "a scroll labeled ELAM EBOW",
+        "z": "a hexagonal wand",
+        "D": "a scroll labeled PHOL ENDE WODAN",
+        "H": "a uranium wand",
+        "J": "a wand of striking",
+        "K": "a -1 splint mail (being worn)",
+        "L": "a dark green potion",
+        "M": "a looking glass",
+        "N": "a tin opener",
+        "P": "a cyan potion",
+        "Q": "a harp",
+        "T": "a looking glass",
+        "U": "a blindfold",
+        "V": "a banana",
+        "W": "a +0 pair of iron shoes (being worn)",
+        "X": "a tin",
+        "Y": "a knife (at the ready)",
+        "Z": "a scroll labeled TEMOV"
+      },
+      "start_screen": [
+        "",
+        "",
+        "",
+        "    ` #    #*`*#*#    ####################################         *#*### *##*",
+        "   #`#`#    ####*     # -----------------------  --------#         ### %*.....",
+        "  # ###*###* *#**###### |.|..|..|..-.......|..|  |..|...|#        **#####|....",
+        "  -........--- #*###    |.-..|..|  |.....?.|..|  |..-...|#     ---.-#####.....",
+        "  ...........-##########|.-----|----......)--|--+----...-######.....#####.<...",
+        "  ..>.........#  ### #%#|...............)[..............|#     |)..|#####.....",
+        "  ............# ###`#  #|.--|----+--.......-|-----|--...|#     |...|# # #.....",
+        "  ............`##``#   #|.|..|..|  |......{|....|...|...|#     |...|# ####`##*",
+        "  ..........-.####     #|.|..|..|  |.......|....|.%(|...|#     ---..# # ##**##",
+        "  ##**#*` **##*        #|.-----|----.......|.._.|%%%|...|################ *#**",
+        "  `*#**##`##*##  #     #|.............{....|....|(%.|...-######  #*`#`#####*##",
+        "  #*######   ## # # `  #|.--------+------.----------|.%.|#      ## ######`*#*#",
+        "  ###  ##`#** ##` #### #..|.*?!|   |()(.|.+    |....|...|########### # ##*#*`#",
+        "  #*``#`*###*  #*#######[.|.%!.|   |(((.-.|    |....|...|#      ..-....#######",
+        "  `####*####    #`###*#[..-..?)|...|((..|.|    |....-....#      .......#*`*##*",
+        "  ###`***#`#  #@#%######..---------------.-----------...|       .......## *###",
+        "  `#####**#    ######**#................................|       .......##*#*##",
+        "  #*#```#       ###* #*#..-.----.------------------------       .......#### `#",
+        "",
+        "Agent the Fighter              St:18 Dx:15 Co:18 In:10 Wi:10 Ch:8 Lawful S:9336",
+        "Dlvl:7 $:326 HP:67(71) Pw:15(15) AC:-2 Xp:8/2175 T:9736"
+      ],
+      "frames": [
+        {
+          "i": 17872,
+          "t": 9736,
+          "enum": "DROPTYPE",
+          "key": 68,
+          "msg": "",
+          "hp": [
+            67,
+            71
+          ],
+          "xy": [
+            15,
+            17
+          ]
+        },
+        {
+          "i": 17878,
+          "t": 9737,
+          "enum": "WHATIS",
+          "key": 47,
+          "msg": "You drop a harp.",
+          "hp": [
+            67,
+            71
+          ],
+          "xy": [
+            15,
+            17
+          ],
+          "inventory_removed_or_replaced": {
+            "Q": "a harp"
+          },
+          "inventory_added_or_replaced": {}
+        },
+        {
+          "i": 17893,
+          "t": 9737,
+          "enum": "LOOK",
+          "key": 58,
+          "msg": "$ - 22 gold pieces.  j - a pick-axe.",
+          "hp": [
+            67,
+            71
+          ],
+          "xy": [
+            15,
+            17
+          ],
+          "inventory_removed_or_replaced": {
+            "$": "326 gold pieces"
+          },
+          "inventory_added_or_replaced": {
+            "$": "348 gold pieces",
+            "j": "a pick-axe"
+          }
+        },
+        {
+          "i": 17950,
+          "t": 9755,
+          "enum": "WHATIS",
+          "key": 47,
+          "msg": "You see here a red gem.  You hear someone praising Tyr.",
+          "hp": [
+            71,
+            71
+          ],
+          "xy": [
+            16,
+            15
+          ]
+        }
+      ],
+      "artifact_url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46718369443/artifacts/15525507049",
+      "inputs_in_full_fragment": 80,
+      "before": [
+        {
+          "i": 17866,
+          "t": 9734,
+          "key": 98,
+          "enum": "SW",
+          "msg": ""
+        },
+        {
+          "i": 17867,
+          "t": 9735,
+          "key": 121,
+          "enum": "NW",
+          "msg": ""
+        },
+        {
+          "i": 17868,
+          "t": 9736,
+          "key": 58,
+          "enum": "LOOK",
+          "msg": "There are several objects here."
+        },
+        {
+          "i": 17869,
+          "t": 9736,
+          "key": 32,
+          "enum": "SPACE",
+          "msg": ""
+        },
+        {
+          "i": 17870,
+          "t": 9736,
+          "key": 44,
+          "enum": "PICKUP",
+          "msg": ""
+        },
+        {
+          "i": 17871,
+          "t": 9736,
+          "key": 32,
+          "enum": "SPACE",
+          "msg": ""
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "split": {
+        "i": 71183,
+        "t": 28341,
+        "obs": "346813e2b16a5bc9aec98779",
+        "baseline": {
+          "key": 117,
+          "enum": "NE"
+        }
+      },
+      "same_observation_and_index_as_15map_diagnostics": true,
+      "branch": [
+        0,
+        9
+      ],
+      "start_inventory": {
+        "a": "the blessed rustproof +1 Excalibur (weapon in hand)",
+        "c": "an uncursed +3 small shield (being worn)",
+        "h": "a cursed rusty -1 orcish helm (being worn)",
+        "k": "an orcish helm",
+        "E": "a +0 faded pall (being worn)",
+        "I": "a cursed +0 pair of low boots (being worn)",
+        "N": "a bubbly potion",
+        "P": "a scroll labeled PHOL ENDE WODAN",
+        "R": "a pair of iron shoes",
+        "T": "a looking glass",
+        "W": "a pick-axe",
+        "Y": "a +0 splint mail (being worn)"
+      },
+      "start_screen": [
+        "You see no objects here.",
+        "",
+        "          ----------------                         -|----------",
+        "          |........<....{|                        #-..........|",
+        "          |.......^......|            --------    #|..........|",
+        "          |..............|            ......(.)%)##|..........%#",
+        "          ----------------            |.......|    |..........|#   -------",
+        "                                      |))))))%[### ...........|#  #......|",
+        "                                      ---- ----    ------------####|.....|",
+        "                                                            `###   |.....|",
+        "                                                               ####|.....|",
+        "                                                                  #......|",
+        "                                                                   -------",
+        "             -----.----",
+        "             |......$.|           |",
+        "             |.......>.#     ..(..|",
+        "             |........|           +        -------+-+----",
+        "             |........|                    |.........*..|",
+        "             |........|                    |...<........|",
+        "             |........|                    +....@.......|",
+        "             ----------                    --------------",
+        "",
+        "Agent the Woman-at-arms        St:17 Dx:14 Co:18 In:8 Wi:9 Ch:10 Lawful S:39008",
+        "Dlvl:9 $:0 HP:101(101) Pw:18(18) AC:-1 Xp:10/9647 T:28341 Hungry"
+      ],
+      "frames": [
+        {
+          "i": 71183,
+          "t": 28341,
+          "enum": "ESC",
+          "key": 27,
+          "msg": "You see no objects here.",
+          "hp": [
+            101,
+            101
+          ],
+          "xy": [
+            48,
+            18
+          ]
+        },
+        {
+          "i": 71184,
+          "t": 28341,
+          "enum": "ESC",
+          "key": 27,
+          "msg": "",
+          "hp": [
+            101,
+            101
+          ],
+          "xy": [
+            48,
+            18
+          ]
+        },
+        {
+          "i": 71204,
+          "t": 28343,
+          "enum": "N",
+          "key": 107,
+          "msg": "The door opens.",
+          "hp": [
+            101,
+            101
+          ],
+          "xy": [
+            50,
+            16
+          ]
+        },
+        {
+          "i": 71242,
+          "t": 28366,
+          "enum": "LOOK",
+          "key": 58,
+          "msg": "There are many objects here.",
+          "hp": [
+            101,
+            101
+          ],
+          "xy": [
+            44,
+            8
+          ]
+        },
+        {
+          "i": 71254,
+          "t": 28366,
+          "enum": "SPACE",
+          "key": 32,
+          "msg": "You drop a scroll labeled PHOL ENDE WODAN.  You drop a bubbly potion.",
+          "hp": [
+            101,
+            101
+          ],
+          "xy": [
+            44,
+            8
+          ],
+          "inventory_removed_or_replaced": {
+            "N": "a bubbly potion",
+            "P": "a scroll labeled PHOL ENDE WODAN"
+          },
+          "inventory_added_or_replaced": {}
+        },
+        {
+          "i": 71255,
+          "t": 28367,
+          "enum": "LOOK",
+          "key": 58,
+          "msg": "You drop a looking glass.",
+          "hp": [
+            101,
+            101
+          ],
+          "xy": [
+            44,
+            8
+          ],
+          "inventory_removed_or_replaced": {
+            "T": "a looking glass"
+          },
+          "inventory_added_or_replaced": {}
+        },
+        {
+          "i": 71262,
+          "t": 28367,
+          "enum": "PICKUP",
+          "key": 44,
+          "msg": "",
+          "hp": [
+            101,
+            101
+          ],
+          "xy": [
+            44,
+            8
+          ]
+        }
+      ],
+      "artifact_url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46718369443/artifacts/15526652082",
+      "inputs_in_full_fragment": 80,
+      "before": [
+        {
+          "i": 71177,
+          "t": 28338,
+          "key": 115,
+          "enum": "SEARCH",
+          "msg": ""
+        },
+        {
+          "i": 71178,
+          "t": 28339,
+          "key": 98,
+          "enum": "SW",
+          "msg": ""
+        },
+        {
+          "i": 71179,
+          "t": 28339,
+          "key": 115,
+          "enum": "SEARCH",
+          "msg": "You see here a pick-axe."
+        },
+        {
+          "i": 71180,
+          "t": 28340,
+          "key": 58,
+          "enum": "LOOK",
+          "msg": ""
+        },
+        {
+          "i": 71181,
+          "t": 28340,
+          "key": 44,
+          "enum": "PICKUP",
+          "msg": "You see here a pick-axe."
+        },
+        {
+          "i": 71182,
+          "t": 28341,
+          "key": 58,
+          "enum": "LOOK",
+          "msg": "W - a pick-axe."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "source_sha": "5794a6911f54b4ffa3bb146e6a919196667249f6",
+  "source_episode": "tabt public seed 0, input 1700",
+  "observation": "295ba883bc620641776b3936",
+  "observed": [
+    "T1503",
+    "hero HP 25/25, not hungry",
+    "message",
+    "visible adjacent kitten SE",
+    "uncursed ration d",
+    "normal misc"
+  ],
+  "simulated": [
+    "NLE glyph/map and item wrappers from the screen, message parser and More screen, input transport, negative-case state changes"
+  ],
+  "executed": [
+    "committed Agent.update warning/More branch",
+    "Strategy.run",
+    "Agent.feed_hungry_pet",
+    "Agent.fire, type_text, direction, neighbors, calc_direction",
+    "StatsLogger.log_event"
+  ],
+  "controls": {
+    "recorded_state": {
+      "active": true,
+      "repeat": false,
+      "keys": [
+        116,
+        100,
+        110
+      ],
+      "counter": 1
+    },
+    "hungry_hero": {
+      "active": false,
+      "repeat": false,
+      "keys": [],
+      "counter": 0
+    },
+    "nonadjacent_kitten": {
+      "active": false,
+      "repeat": false,
+      "keys": [],
+      "counter": 0
+    },
+    "open_prompt": {
+      "active": false,
+      "repeat": false,
+      "keys": [],
+      "counter": 0
+    },
+    "no_warning": {
+      "active": false,
+      "repeat": false,
+      "keys": [],
+      "counter": 0
+    }
+  }
+}
