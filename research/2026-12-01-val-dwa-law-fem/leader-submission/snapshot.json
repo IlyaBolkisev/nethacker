@@ -1,0 +1,53 @@
+{
+  "checked_utc": "2026-12-01T19:17:51.167705+00:00",
+  "program": {
+    "id": "prog_bdbb7e11644fca2824f656e6623edd61",
+    "owner": "IlyaBolkisev",
+    "reference": {
+      "repo": "github.com/IlyaBolkisev/nethacker",
+      "commit": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738"
+    },
+    "registered_at": "2026-12-01T19:17:47.997472+00:00"
+  },
+  "links": {
+    "program": "https://nethackers.dunnolab.ai/programs/prog_bdbb7e11644fca2824f656e6623edd61",
+    "atoms": "https://nethackers.dunnolab.ai/atoms?program=prog_bdbb7e11644fca2824f656e6623edd61&identity=val-dwa-law-fem&tier=self-reported",
+    "public": "https://nethackers.dunnolab.ai/board?scope=val-dwa-law-fem&tier=self-reported",
+    "verified": "https://nethackers.dunnolab.ai/board?scope=val-dwa-law-fem&tier=verified"
+  },
+  "cli": "0.37.9",
+  "evaluator_image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+  "solution_digest": "sha256:21bf45f3ec5af56bc1c15cd8b24d22dde4340904aba351cc13d68697b2fd250b",
+  "evidence_sha256": "c1181addd0b3cd32470fc95f1218e7a5e1f22aa02e24d748ba2ea92aeb8341c6",
+  "objective": "val-dwa-law-fem",
+  "episodes": 15,
+  "reference": {
+    "repo": "github.com/IlyaBolkisev/nethacker",
+    "commit": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738"
+  },
+  "public": {
+    "generated_at": "2026-12-01T19:17:51.292525+00:00",
+    "programs": 963,
+    "row": {
+      "rank": 503,
+      "program_id": "prog_bdbb7e11644fca2824f656e6623edd61",
+      "reference": {
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "commit": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738"
+      },
+      "registered_at": "2026-12-01T19:17:47.997472+00:00",
+      "owner": "IlyaBolkisev",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5067605633802816,
+      "mean_progression": 0.411880200457027,
+      "deepest": "Dlvl:29"
+    }
+  },
+  "verified": {
+    "generated_at": "2026-12-01T19:17:51.318456+00:00",
+    "programs": 1908,
+    "row": null
+  }
+}

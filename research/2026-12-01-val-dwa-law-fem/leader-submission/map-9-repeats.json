@@ -1,0 +1,90 @@
+{
+  "seed": 9,
+  "run": {
+    "id": 46724922456,
+    "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46724922456",
+    "branch": "codex/val-full-nine-808ae9763a",
+    "harness_sha": "808ae9763a2f1e33f924fa0408a03275d5435f50"
+  },
+  "sources": {
+    "base": "72dd9b522e45d91c4cfe28a534079ed9b90e2ea4",
+    "trial": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738"
+  },
+  "arms": {
+    "base": {
+      "policies": [
+        "base",
+        "trial"
+      ],
+      "pythonhashseed": "0",
+      "matching_inputs": 20411,
+      "end": {
+        "steps": 20411,
+        "terminated": true,
+        "truncated": false,
+        "progress": 0.5067605633802816,
+        "turns": 13401,
+        "max_depth": 26,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:26",
+        "cause_of_death": "drowned in deep water"
+      },
+      "first_difference": null,
+      "matches_official": {
+        "base": false,
+        "trial": true
+      }
+    },
+    "trial": {
+      "policies": [
+        "base",
+        "trial"
+      ],
+      "pythonhashseed": "0",
+      "matching_inputs": 20411,
+      "end": {
+        "steps": 20411,
+        "terminated": true,
+        "truncated": false,
+        "progress": 0.5067605633802816,
+        "turns": 13401,
+        "max_depth": 26,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:26",
+        "cause_of_death": "drowned in deep water"
+      },
+      "first_difference": null,
+      "matches_official": {
+        "base": false,
+        "trial": true
+      }
+    },
+    "control": {
+      "policies": [
+        "base",
+        "base"
+      ],
+      "pythonhashseed": "0",
+      "matching_inputs": 20195,
+      "end": {
+        "steps": 20195,
+        "terminated": true,
+        "truncated": false,
+        "progress": 0.5543572044866264,
+        "turns": 13404,
+        "max_depth": 27,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:27",
+        "cause_of_death": "killed by a captain"
+      },
+      "first_difference": null,
+      "matches_official": {
+        "base": true,
+        "trial": false
+      }
+    }
+  }
+}

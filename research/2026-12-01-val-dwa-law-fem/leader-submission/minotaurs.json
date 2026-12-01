@@ -1,0 +1,2817 @@
+{
+  "source_sha": "72dd9b522e45d91c4cfe28a534079ed9b90e2ea4",
+  "image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+  "observation": "Input i is one-based. HP, visibility, inventory and messages precede that input. Code is the runtime Agent.step stack, joined by aligned final input keys. Inventory is the first inventory in the final window. Recorded 34 turns of inputs before each official endpoint.",
+  "episodes": [
+    {
+      "map": 3,
+      "official_fields": {
+        "steps": 25671,
+        "progress": 0.5543572044866264,
+        "turns": 16572,
+        "max_depth": 27,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:27",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "replay_result": {
+        "seed": 3,
+        "steps": 25671,
+        "progress": 0.5543572044866264,
+        "turns": 16572,
+        "max_depth": 27,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:27",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "reproduced": true,
+      "aligned_final_input_keys": 233,
+      "artifact": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46723374793/artifacts/15527352832",
+      "archive_sha256": "sha256:708a097ecb2935f162210f6138c4f515d073b0f2f0e1d4e9781ec9ab28df1a99",
+      "first_recorded_inventory": [
+        "$ 145 gold pieces",
+        "a a thoroughly rusty +1 long sword",
+        "f a scroll labeled ABRA KA DABRA",
+        "h a scroll labeled XIXAXA XOXAXA XUXAXA",
+        "i an uncursed emerald potion",
+        "m a cursed milky potion",
+        "n an uncursed scroll of teleportation",
+        "q 2 uncursed milky potions",
+        "r an uncursed fizzy potion",
+        "t a brass lantern",
+        "v an empty bag named #0",
+        "w a blessed puce potion",
+        "y a cursed -2 pair of iron shoes (being worn)",
+        "A a pair of iron shoes",
+        "C a scroll labeled TEMOV",
+        "E a wand of digging",
+        "F an uncursed sky blue potion",
+        "G an uncursed magenta potion",
+        "H a blessed yellow potion",
+        "K a blindfold",
+        "M a +2 dwarvish iron helm (being worn)",
+        "N a +0 dwarvish mithril-coat (being worn)",
+        "Q an uncursed cloudy potion",
+        "S an uncursed clear potion",
+        "T a candle",
+        "Y a dwarvish mattock (weapon in hands)"
+      ],
+      "preceding_inputs": [
+        {
+          "i": 25501,
+          "turn": 16555,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            79,
+            93
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 32,
+          "act": "ZAP",
+          "key": 122,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              76,
+              5,
+              "minotaur"
+            ],
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1923 zap",
+            "dive_logic.py:3721 _escape_act",
+            "mino_guard.py:653 _act"
+          ]
+        },
+        {
+          "i": 25503,
+          "turn": 16555,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            79,
+            93
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 32,
+          "act": "DOWN",
+          "key": 62,
+          "message": "In what direction?",
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              76,
+              5,
+              "minotaur"
+            ],
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1931 zap",
+            "dive_logic.py:3721 _escape_act",
+            "mino_guard.py:653 _act"
+          ]
+        },
+        {
+          "i": 25504,
+          "turn": 16556,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            79,
+            93
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 32,
+          "act": "WAIT",
+          "key": 46,
+          "message": "You dig a pit in the floor.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              76,
+              4,
+              "minotaur"
+            ],
+            [
+              3,
+              9,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "global_logic.py:485 wait_out_unexpected_state_strategy"
+          ]
+        },
+        {
+          "i": 25539,
+          "turn": 16559,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            79,
+            93
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 0,
+          "act": "QUAFF",
+          "key": 113,
+          "message": "You read: \"Elbereth\".  You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "item/inventory.py:885 eat",
+            "item/inventory.py:851 quaff",
+            "castle_logic.py:506 _quaff",
+            "castle_logic.py:389 _try",
+            "castle_cross.py:964 _early_potion_step"
+          ]
+        },
+        {
+          "i": 25549,
+          "turn": 16559,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            72,
+            93
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 0,
+          "act": "QUAFF",
+          "key": 113,
+          "message": "You read: \"Elbereth\".  You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "item/inventory.py:885 eat",
+            "item/inventory.py:851 quaff",
+            "castle_logic.py:506 _quaff",
+            "castle_logic.py:389 _try",
+            "castle_cross.py:964 _early_potion_step"
+          ]
+        },
+        {
+          "i": 25558,
+          "turn": 16560,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            95,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 0,
+          "act": "QUAFF",
+          "key": 113,
+          "message": "You read: \"Elbereth\".  You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "item/inventory.py:885 eat",
+            "item/inventory.py:851 quaff",
+            "castle_logic.py:506 _quaff",
+            "castle_logic.py:389 _try",
+            "castle_cross.py:964 _early_potion_step"
+          ]
+        },
+        {
+          "i": 25567,
+          "turn": 16560,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            95,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 0,
+          "act": "QUAFF",
+          "key": 113,
+          "message": "You read: \"Elbereth\".  You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "item/inventory.py:885 eat",
+            "item/inventory.py:851 quaff",
+            "castle_logic.py:506 _quaff",
+            "castle_logic.py:389 _try",
+            "castle_cross.py:964 _early_potion_step"
+          ]
+        },
+        {
+          "i": 25589,
+          "turn": 16562,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            95,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 256,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "You read: \"Elbereth\".  You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "agent.py:3029 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        },
+        {
+          "i": 25623,
+          "turn": 16570,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            95,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 256,
+          "act": "WAIT",
+          "key": 46,
+          "message": "You read: \"Elbereth\".  You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "global_logic.py:485 wait_out_unexpected_state_strategy"
+          ]
+        },
+        {
+          "i": 25624,
+          "turn": 16570,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            74,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 256,
+          "act": "SPACE",
+          "key": 32,
+          "message": "You hear crashing rock.  The minotaur hits!  The minotaur hits!",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              5,
+              10,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "global_logic.py:485 wait_out_unexpected_state_strategy"
+          ]
+        },
+        {
+          "i": 25630,
+          "turn": 16571,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            63,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 256,
+          "act": "DROPTYPE",
+          "key": 68,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              5,
+              10,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "item/inventory.py:794 drop",
+            "dive_logic.py:7919 gehennom_scare"
+          ]
+        },
+        {
+          "i": 25640,
+          "turn": 16571,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            24,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 256,
+          "act": "LOOK",
+          "key": 58,
+          "message": "The minotaur hits!  The minotaur butts!",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              5,
+              10,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "item/inventory.py:604 get_items_below_me",
+            "item/inventory.py:793 drop",
+            "dive_logic.py:7919 gehennom_scare"
+          ]
+        },
+        {
+          "i": 25663,
+          "turn": 16571,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            24,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 256,
+          "act": "WIELD",
+          "key": 119,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              5,
+              10,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "item/inventory.py:195 wield",
+            "agent.py:1142 wield_best_melee_weapon",
+            "agent.py:2986 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        },
+        {
+          "i": 25670,
+          "turn": 16572,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            24,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 256,
+          "act": "N",
+          "key": 107,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              5,
+              10,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1827 melee_attack",
+            "agent.py:2990 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        },
+        {
+          "i": 25671,
+          "turn": 16572,
+          "xy": [
+            5,
+            11
+          ],
+          "hp": [
+            24,
+            95
+          ],
+          "dl": 27,
+          "ac": 0,
+          "xl": 8,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            27
+          ],
+          "cond": 256,
+          "act": "SPACE",
+          "key": 32,
+          "message": "You hit the minotaur!  The minotaur hits!",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              5,
+              10,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1827 melee_attack",
+            "agent.py:2990 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        }
+      ],
+      "decision_log": [
+        "[s25446 t16541 d24 0:24 xl8 hp82/93] DIVE Elbereth before digging: ['owlbear']",
+        "[s25489 t16554 d26 0:26 xl8 hp78/93] DIVE zapping 'a wand of digging' down to escape (WAND_RESERVE zone zap 1), hostiles at [('wood nymph', 1), ('raven', 1), ('raven', 1)]",
+        "[s25500 t16555 d27 0:27 xl8 hp79/93] MINO seen: 2 at distance 3, hp 79/93",
+        "[s25500 t16555 d27 0:27 xl8 hp79/93] MINO zapping 'a wand of digging' down (known wand of digging), hp 79/93",
+        "[s25500 t16555 d27 0:27 xl8 hp79/93] DIVE zapping 'a wand of digging' down to escape (WAND_RESERVE zone zap 2), hostiles at []",
+        "[s25503 t16556 d27 0:27 xl8 hp79/93] MINO seen: 2 at distance 2, hp 79/93",
+        "[s25503 t16556 d27 0:27 xl8 hp79/93] DIVE the wand dug only a pit: undiggable floor at depth 27",
+        "[s25503 t16556 d27 0:27 xl8 hp79/93] CASTLE level detected: (np.int64(0), np.int64(27)) (depth 27)",
+        "[s25548 t16559 d27 0:27 xl8 hp72/93] CASTLE quaffed '2 uncursed milky potions': 'Yecch!  This stuff tastes like poison.  You break out in hives. You hear a door open.'",
+        "[s25557 t16560 d27 0:27 xl8 hp95/95] CASTLE quaffed 'an uncursed fizzy potion': 'You feel much better.'",
+        "[s25566 t16560 d27 0:27 xl8 hp95/95] CASTLE quaffed 'an uncursed sky blue potion': 'You feel strong!'",
+        "[s25577 t16561 d27 0:27 xl8 hp95/95] CASTLE quaffed 'an uncursed magenta potion': 'Ooph!  This tastes like liquid fire! Call a magenta potion: '",
+        "[s25588 t16562 d27 0:27 xl8 hp95/95] PIT fight: in a pit beside an attacker, no stepping out",
+        "[s25629 t16571 d27 0:27 xl8 hp63/95] MINO seen: 1 at distance 1, hp 63/95",
+        "[s25629 t16571 d27 0:27 xl8 hp63/95] SCARE drop 1: ['a scroll labeled TEMOV', 'a scroll labeled ABRA KA DABRA', 'a scroll labeled XIXAXA XOXAXA XUXAXA'] at (np.int64(11), np.int64(5)) hp 63/95, adjacent ['minotaur']",
+        "[s25644 t16571 d27 0:27 xl8 hp24/95] SCARE no scare monster in the pile at (np.int64(11), np.int64(5)): 'You drop a scroll labeled ABRA KA DABRA. You drop a scroll labeled XIXAXA XOXAXA'",
+        "[s25669 t16572 d27 0:27 xl8 hp24/95] MINO seen: 1 at distance 1, hp 24/95"
+      ]
+    },
+    {
+      "map": 7,
+      "official_fields": {
+        "steps": 18321,
+        "progress": 0.6465049415992812,
+        "turns": 12833,
+        "max_depth": 29,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:29",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "replay_result": {
+        "seed": 7,
+        "steps": 18321,
+        "progress": 0.6465049415992812,
+        "turns": 12833,
+        "max_depth": 29,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:29",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "reproduced": true,
+      "aligned_final_input_keys": 92,
+      "artifact": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46723374793/artifacts/15529030673",
+      "archive_sha256": "sha256:6d50e609519fa6609d5b920f55a8a0d51644a5e53dcb5302357c8c5a04635236",
+      "first_recorded_inventory": [
+        "$ 321 gold pieces",
+        "a the blessed rustproof +1 Excalibur",
+        "b a corroded +0 dagger (at the ready)",
+        "c an uncursed +3 small shield",
+        "k an elven dagger",
+        "l 2 uncursed scrolls of enchant armor",
+        "o a looking glass",
+        "q a war hammer named Mjollnir",
+        "s a corroded orcish dagger",
+        "u a +0 orcish ring mail (being worn)",
+        "v a wand of digging",
+        "w an empty bag named #0",
+        "z a +0 orcish helm (being worn)",
+        "A 8 orcish daggers",
+        "D a cursed scroll of enchant armor",
+        "E a dart",
+        "F a -1 dwarvish cloak (being worn)",
+        "H a corroded dagger",
+        "J a wand of digging",
+        "L 2 daggers",
+        "M a cursed opal ring",
+        "P a slime mold",
+        "Q 2 food rations",
+        "R a dwarvish mattock (weapon in hands)",
+        "S a dwarvish iron helm",
+        "T a pair of iron shoes"
+      ],
+      "preceding_inputs": [
+        {
+          "i": 18246,
+          "turn": 12812,
+          "xy": [
+            46,
+            11
+          ],
+          "hp": [
+            38,
+            67
+          ],
+          "dl": 28,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 32,
+          "act": "WAIT",
+          "key": 46,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              47,
+              15,
+              "ogre lord"
+            ]
+          ],
+          "code": [
+            "global_logic.py:485 wait_out_unexpected_state_strategy"
+          ]
+        },
+        {
+          "i": 18289,
+          "turn": 12828,
+          "xy": [
+            46,
+            11
+          ],
+          "hp": [
+            41,
+            67
+          ],
+          "dl": 28,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 32,
+          "act": "APPLY",
+          "key": 97,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              46,
+              12,
+              "ogre lord"
+            ]
+          ],
+          "code": [
+            "dive_logic.py:6529 dig_with_tool",
+            "dive_logic.py:3751 _escape_act",
+            "dive_logic.py:3555 dig_first"
+          ]
+        },
+        {
+          "i": 18292,
+          "turn": 12830,
+          "xy": [
+            46,
+            11
+          ],
+          "hp": [
+            42,
+            67
+          ],
+          "dl": 28,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 32,
+          "act": "WAIT",
+          "key": 46,
+          "message": "You start digging downward.  You dig a pit in the ground.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              44,
+              13,
+              "ogre lord"
+            ]
+          ],
+          "code": [
+            "global_logic.py:485 wait_out_unexpected_state_strategy"
+          ]
+        },
+        {
+          "i": 18307,
+          "turn": 12832,
+          "xy": [
+            46,
+            11
+          ],
+          "hp": [
+            30,
+            67
+          ],
+          "dl": 28,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 32,
+          "act": "ZAP",
+          "key": 122,
+          "message": "The ogre lord hits!",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              46,
+              12,
+              "ogre lord"
+            ]
+          ],
+          "code": [
+            "agent.py:1923 zap",
+            "dive_logic.py:3721 _escape_act",
+            "dive_logic.py:3555 dig_first"
+          ]
+        },
+        {
+          "i": 18308,
+          "turn": 12832,
+          "xy": [
+            46,
+            11
+          ],
+          "hp": [
+            30,
+            67
+          ],
+          "dl": 28,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 32,
+          "act": "S",
+          "key": 74,
+          "message": "What do you want to zap? [vJ or ?*]",
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              46,
+              12,
+              "ogre lord"
+            ]
+          ],
+          "code": [
+            "agent.py:1148 type_text",
+            "agent.py:1926 zap",
+            "dive_logic.py:3721 _escape_act",
+            "dive_logic.py:3555 dig_first"
+          ]
+        },
+        {
+          "i": 18309,
+          "turn": 12832,
+          "xy": [
+            46,
+            11
+          ],
+          "hp": [
+            30,
+            67
+          ],
+          "dl": 28,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 32,
+          "act": "DOWN",
+          "key": 62,
+          "message": "In what direction?",
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              46,
+              12,
+              "ogre lord"
+            ]
+          ],
+          "code": [
+            "agent.py:1931 zap",
+            "dive_logic.py:3721 _escape_act",
+            "dive_logic.py:3555 dig_first"
+          ]
+        },
+        {
+          "i": 18310,
+          "turn": 12832,
+          "xy": [
+            46,
+            11
+          ],
+          "hp": [
+            30,
+            67
+          ],
+          "dl": 28,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 32,
+          "act": "SPACE",
+          "key": 32,
+          "message": "You dig a hole through the ground.  You fall through...",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              46,
+              12,
+              "ogre lord"
+            ]
+          ],
+          "code": [
+            "agent.py:1931 zap",
+            "dive_logic.py:3721 _escape_act",
+            "dive_logic.py:3555 dig_first"
+          ]
+        },
+        {
+          "i": 18311,
+          "turn": 12833,
+          "xy": [
+            2,
+            10
+          ],
+          "hp": [
+            30,
+            67
+          ],
+          "dl": 29,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            29
+          ],
+          "cond": 32,
+          "act": "WHATIS",
+          "key": 47,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "monster_tracker/monster_tracker.py:37 take_all_monsters",
+            "agent.py:1922 zap",
+            "dive_logic.py:3721 _escape_act",
+            "dive_logic.py:3555 dig_first"
+          ]
+        },
+        {
+          "i": 18318,
+          "turn": 12833,
+          "xy": [
+            2,
+            10
+          ],
+          "hp": [
+            30,
+            67
+          ],
+          "dl": 29,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            29
+          ],
+          "cond": 32,
+          "act": "ZAP",
+          "key": 122,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1923 zap",
+            "dive_logic.py:3721 _escape_act",
+            "mino_guard.py:653 _act"
+          ]
+        },
+        {
+          "i": 18319,
+          "turn": 12833,
+          "xy": [
+            2,
+            10
+          ],
+          "hp": [
+            30,
+            67
+          ],
+          "dl": 29,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            29
+          ],
+          "cond": 32,
+          "act": "S",
+          "key": 74,
+          "message": "What do you want to zap? [vJ or ?*]",
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1148 type_text",
+            "agent.py:1926 zap",
+            "dive_logic.py:3721 _escape_act",
+            "mino_guard.py:653 _act"
+          ]
+        },
+        {
+          "i": 18320,
+          "turn": 12833,
+          "xy": [
+            2,
+            10
+          ],
+          "hp": [
+            14,
+            67
+          ],
+          "dl": 29,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            29
+          ],
+          "cond": 32,
+          "act": "SPACE",
+          "key": 32,
+          "message": "Nothing happens.  You hear a chugging sound.  The minotaur hits!",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1148 type_text",
+            "agent.py:1926 zap",
+            "dive_logic.py:3721 _escape_act",
+            "mino_guard.py:653 _act"
+          ]
+        },
+        {
+          "i": 18321,
+          "turn": 12833,
+          "xy": [
+            2,
+            10
+          ],
+          "hp": [
+            0,
+            67
+          ],
+          "dl": 29,
+          "ac": 8,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            29
+          ],
+          "cond": 32,
+          "act": "SPACE",
+          "key": 32,
+          "message": "The minotaur hits!",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1148 type_text",
+            "agent.py:1926 zap",
+            "dive_logic.py:3721 _escape_act",
+            "mino_guard.py:653 _act"
+          ]
+        }
+      ],
+      "decision_log": [
+        "[s18276 t12827 d28 0:28 xl7 hp41/67] DIVE Elbereth before digging (blind): ['ogre lord']",
+        "[s18294 t12832 d28 0:28 xl7 hp42/67] DIVE Elbereth before digging (blind) in the pit: ['ogre lord']",
+        "[s18306 t12832 d28 0:28 xl7 hp30/67] DIVE zapping 'a wand of digging' down to escape, hostiles at [('ogre lord', -1)]",
+        "[s18317 t12833 d29 0:29 xl7 hp30/67] MINO seen: 1 at distance 1, hp 30/67",
+        "[s18317 t12833 d29 0:29 xl7 hp30/67] MINO zapping 'a wand of digging' down (known wand of digging), hp 30/67",
+        "[s18317 t12833 d29 0:29 xl7 hp30/67] DIVE zapping 'a wand of digging' down to escape, hostiles at [('minotaur', 1)]"
+      ]
+    },
+    {
+      "map": 11,
+      "official_fields": {
+        "steps": 13549,
+        "progress": 0.6015648510382184,
+        "turns": 9681,
+        "max_depth": 28,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:28",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "replay_result": {
+        "seed": 11,
+        "steps": 13549,
+        "progress": 0.6015648510382184,
+        "turns": 9681,
+        "max_depth": 28,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:28",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "reproduced": true,
+      "aligned_final_input_keys": 174,
+      "artifact": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46723926953/artifacts/15530040095",
+      "archive_sha256": "sha256:9b1210ad1caf0f6af9fa78c550c2a634d51d6445bab7c8a54f2c0dbc8980bcab",
+      "first_recorded_inventory": [
+        "a a +1 long sword",
+        "f a cursed -1 banded mail (being worn)",
+        "g a scroll labeled LEP GEX VEN ZEA",
+        "o a +0 dwarvish cloak (being worn)",
+        "r an uncursed potion of extra healing",
+        "s a looking glass",
+        "t a cursed -1 pair of low boots (being worn)",
+        "v a dwarvish mattock (weapon in hands)",
+        "w a +0 dwarvish iron helm (being worn)",
+        "x a pair of iron shoes",
+        "y a dwarvish mithril-coat",
+        "z 4 uncursed unlabeled scrolls",
+        "A a food ration"
+      ],
+      "preceding_inputs": [
+        {
+          "i": 13451,
+          "turn": 9651,
+          "xy": [
+            2,
+            9
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "ESC",
+          "key": 27,
+          "message": "Showing known terrain and traps only...  (For instructions type a '?')",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:1136 check_terrain",
+            "agent.py:326 on_panic"
+          ]
+        },
+        {
+          "i": 13465,
+          "turn": 9651,
+          "xy": [
+            2,
+            9
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "S",
+          "key": 106,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2072 move",
+            "agent.py:2535 go_to",
+            "exploration_logic.py:523 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13467,
+          "turn": 9652,
+          "xy": [
+            2,
+            10
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13468,
+          "turn": 9653,
+          "xy": [
+            2,
+            10
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SE",
+          "key": 110,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2072 move",
+            "agent.py:2535 go_to",
+            "exploration_logic.py:523 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13469,
+          "turn": 9654,
+          "xy": [
+            3,
+            11
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13470,
+          "turn": 9655,
+          "xy": [
+            3,
+            11
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SW",
+          "key": 98,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2072 move",
+            "agent.py:2535 go_to",
+            "exploration_logic.py:523 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13471,
+          "turn": 9656,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13472,
+          "turn": 9657,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13473,
+          "turn": 9657,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13474,
+          "turn": 9658,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13475,
+          "turn": 9659,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13476,
+          "turn": 9660,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "S",
+          "key": 106,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2072 move",
+            "agent.py:2535 go_to",
+            "exploration_logic.py:523 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13482,
+          "turn": 9661,
+          "xy": [
+            2,
+            13
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13491,
+          "turn": 9662,
+          "xy": [
+            2,
+            13
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "S",
+          "key": 106,
+          "message": "You see here 8 crossbow bolts.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2072 move",
+            "agent.py:2535 go_to",
+            "exploration_logic.py:523 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13492,
+          "turn": 9663,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:269 search_neighbors_for_traps",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13493,
+          "turn": 9664,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "NUM_5",
+          "key": 53,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:1148 type_text",
+            "agent.py:2016 search",
+            "exploration_logic.py:528 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13494,
+          "turn": 9664,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:528 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13495,
+          "turn": 9667,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "NUM_5",
+          "key": 53,
+          "message": "You hear a door crash open.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:1148 type_text",
+            "agent.py:2016 search",
+            "exploration_logic.py:528 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13496,
+          "turn": 9667,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "You hear a door crash open.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:528 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13497,
+          "turn": 9670,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "NUM_5",
+          "key": 53,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:1148 type_text",
+            "agent.py:2016 search",
+            "exploration_logic.py:528 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13498,
+          "turn": 9670,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SEARCH",
+          "key": 115,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2017 search",
+            "exploration_logic.py:528 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13499,
+          "turn": 9674,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "ENGRAVE",
+          "key": 69,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2190 engrave",
+            "castle_cross.py:957 _early_potion_step"
+          ]
+        },
+        {
+          "i": 13515,
+          "turn": 9675,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "QUAFF",
+          "key": 113,
+          "message": "You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "item/inventory.py:885 eat",
+            "item/inventory.py:851 quaff",
+            "castle_logic.py:506 _quaff",
+            "castle_logic.py:389 _try",
+            "castle_cross.py:964 _early_potion_step"
+          ]
+        },
+        {
+          "i": 13521,
+          "turn": 9675,
+          "xy": [
+            2,
+            14
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "N",
+          "key": 107,
+          "message": "You see no objects here.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [],
+          "code": [
+            "agent.py:2072 move",
+            "agent.py:2535 go_to",
+            "exploration_logic.py:523 open_visit_search",
+            "dive_logic.py:6608 descend",
+            "dive_logic.py:1909 plan_step",
+            "dive_logic.py:1712 strategy"
+          ]
+        },
+        {
+          "i": 13526,
+          "turn": 9676,
+          "xy": [
+            2,
+            13
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "ENHANCE",
+          "key": 229,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              10,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "character.py:510 parse_enhance_view",
+            "agent.py:2740 fight2"
+          ]
+        },
+        {
+          "i": 13529,
+          "turn": 9676,
+          "xy": [
+            2,
+            13
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "N",
+          "key": 107,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              10,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:2072 move",
+            "agent.py:2535 go_to",
+            "agent.py:3060 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        },
+        {
+          "i": 13530,
+          "turn": 9676,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "WIELD",
+          "key": 119,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "item/inventory.py:195 wield",
+            "agent.py:1142 wield_best_melee_weapon",
+            "agent.py:2986 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        },
+        {
+          "i": 13532,
+          "turn": 9677,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "N",
+          "key": 107,
+          "message": "a - a +1 long sword (weapon in hand).",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1827 melee_attack",
+            "agent.py:2990 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        },
+        {
+          "i": 13534,
+          "turn": 9678,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            33,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "QUAFF",
+          "key": 113,
+          "message": "The minotaur butts!",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "item/inventory.py:885 eat",
+            "item/inventory.py:851 quaff",
+            "known_items.py:344 _act"
+          ]
+        },
+        {
+          "i": 13537,
+          "turn": 9678,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            12,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "PRAY",
+          "key": 240,
+          "message": "The minotaur butts!",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1609 pray",
+            "agent.py:3376 emergency_strategy"
+          ]
+        },
+        {
+          "i": 13543,
+          "turn": 9681,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            12,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SPACE",
+          "key": 32,
+          "message": "You finish your prayer.  You feel that Tyr is well-pleased.",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1148 type_text",
+            "agent.py:1609 pray",
+            "agent.py:3376 emergency_strategy"
+          ]
+        },
+        {
+          "i": 13544,
+          "turn": 9681,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "ENHANCE",
+          "key": 229,
+          "message": "You feel much better.",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "character.py:510 parse_enhance_view",
+            "agent.py:2740 fight2"
+          ]
+        },
+        {
+          "i": 13545,
+          "turn": 9681,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SPACE",
+          "key": 32,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "character.py:510 parse_enhance_view",
+            "agent.py:2740 fight2"
+          ]
+        },
+        {
+          "i": 13546,
+          "turn": 9681,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SPACE",
+          "key": 32,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "character.py:510 parse_enhance_view",
+            "agent.py:2740 fight2"
+          ]
+        },
+        {
+          "i": 13547,
+          "turn": 9681,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            77,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "N",
+          "key": 107,
+          "message": "",
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1827 melee_attack",
+            "agent.py:2990 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        },
+        {
+          "i": 13548,
+          "turn": 9681,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            45,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SPACE",
+          "key": 32,
+          "message": "You hit the minotaur!  The minotaur hits!  The minotaur hits!",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1827 melee_attack",
+            "agent.py:2990 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        },
+        {
+          "i": 13549,
+          "turn": 9681,
+          "xy": [
+            2,
+            12
+          ],
+          "hp": [
+            0,
+            77
+          ],
+          "dl": 28,
+          "ac": 3,
+          "xl": 7,
+          "hunger": 1,
+          "burden": 0,
+          "branch": [
+            0,
+            28
+          ],
+          "cond": 0,
+          "act": "SPACE",
+          "key": 32,
+          "message": "The minotaur butts!  The minotaur hits!  The minotaur hits!",
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "visible": [
+            [
+              2,
+              11,
+              "minotaur"
+            ]
+          ],
+          "code": [
+            "agent.py:1827 melee_attack",
+            "agent.py:2990 _fight2_perform_action",
+            "agent.py:2876 fight2"
+          ]
+        }
+      ],
+      "decision_log": []
+    }
+  ],
+  "map_11_diagnostic_repeats": [
+    {
+      "mode": "minotaur-11",
+      "artifact": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46723374793/artifacts/15527236677",
+      "result": {
+        "seed": 11,
+        "steps": 13395,
+        "progress": 0.6015648510382184,
+        "turns": 9708,
+        "max_depth": 28,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:28",
+        "cause_of_death": "killed by a silver dragon"
+      }
+    },
+    {
+      "mode": "minotaur-11-default",
+      "artifact": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46723926953/artifacts/15530040095",
+      "result": {
+        "seed": 11,
+        "steps": 13549,
+        "progress": 0.6015648510382184,
+        "turns": 9681,
+        "max_depth": 28,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:28",
+        "cause_of_death": "killed by a minotaur"
+      }
+    },
+    {
+      "mode": "minotaur-11-zero",
+      "artifact": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46723926953/artifacts/15527551893",
+      "result": {
+        "seed": 11,
+        "steps": 13395,
+        "progress": 0.6015648510382184,
+        "turns": 9708,
+        "max_depth": 28,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:28",
+        "cause_of_death": "killed by a silver dragon"
+      }
+    }
+  ]
+}
