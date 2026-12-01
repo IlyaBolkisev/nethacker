@@ -9,11 +9,16 @@ from . import soko_solver
 from . import utils
 from .character import Character
 from .exceptions import AgentPanic
-from .glyph import Hunger, G, MON
+from .glyph import Hunger, G, MON, SS
 from .item import Item, flatten_items
 from .item.item_priority_base import ItemPriorityBase
 from .level import Level
 from .strategy import Strategy
+
+
+def usable_pick(item):
+    return (item.is_unambiguous() and item.object.name == 'pick-axe'
+            and item.status != Item.CURSED and item.shop_status == Item.NOT_SHOP)
 
 
 class ItemPriority(ItemPriorityBase):
@@ -62,6 +67,12 @@ class ItemPriority(ItemPriorityBase):
             for item in items:
                 if item.category == nh.COIN_CLASS:
                     add_item(item)
+
+        # Reserve one one-handed digging tool; the Valkyrie can keep her shield.
+        if self.agent.character.role == Character.VALKYRIE and not any(usable_pick(i) for i in forced_items):
+            pick = next((i for i in items if usable_pick(i)), None)
+            if pick is not None:
+                add_item(pick, 1)
 
         for allow_unknown_status in [False, True]:
             item = self.agent.inventory.get_best_melee_weapon(items=forced_items + items,
@@ -160,6 +171,7 @@ class GlobalLogic:
 
         self.oracle_level = None
         self.minetown_level = None
+        self.dig_attempts = {}
 
         self._got_artifact = False
 
@@ -509,6 +521,57 @@ class GlobalLogic:
 
         self.agent.go_to(y, x, stop_one_before=True)
 
+    def travel_pick(self):
+        if (self.agent.character.role == Character.VALKYRIE and self.agent.blstats.experience_level >= 6):
+            return next((item for item in self.agent.inventory.items if usable_pick(item)), None)
+        return None
+
+    @Strategy.wrap
+    def dig_main_floor(self):
+        agent = self.agent
+        stats = agent.blstats
+        if (self.milestone != Milestone.GO_DOWN or stats.dungeon_number != Level.DUNGEONS_OF_DOOM
+                or stats.level_number < 2 or stats.hitpoints * 4 < stats.max_hitpoints * 3
+                or stats.hunger_state > Hunger.NOT_HUNGRY or agent.character.prop.polymorph
+                or stats.prop_mask & (nh.BL_MASK_LEV | nh.BL_MASK_FLY | nh.BL_MASK_CONF | nh.BL_MASK_STUN)):
+            yield False
+        pick = self.travel_pick()
+        level = agent.current_level()
+        pos = (stats.y, stats.x)
+        if (pick is None or self.dig_attempts.get(level.key(), 0) >= 7 or level.shop[pos]
+                or level.objects[pos] not in (SS.S_room, SS.S_corr, SS.S_litcorr, SS.S_darkroom, SS.S_pit)):
+            yield False
+        nearby = agent.glyphs[max(0, stats.y - 1):stats.y + 2, max(0, stats.x - 1):stats.x + 2]
+        if (utils.any_in(nearby, (SS.S_pool, SS.S_water, SS.S_lava, SS.S_vodbridge, SS.S_hodbridge))
+                or agent.get_visible_monsters()):
+            yield False
+        held = agent.inventory.items.main_hand
+        if held is not None and held is not pick and held.status == Item.CURSED:
+            yield False
+        stairs = level.get_stairs(down=True)
+        if stairs:
+            distance = agent.bfs()
+            if any(distance[p] >= 0 and (dest is None or dest[0][0] == Level.DUNGEONS_OF_DOOM)
+                   for p, dest in stairs.items()):
+                yield False
+        yield True
+        self.dig_attempts[level.key()] = self.dig_attempts.get(level.key(), 0) + 1
+        if not pick.equipped:
+            agent.inventory.wield(pick)
+            return
+        letter = agent.inventory.items.get_letter(pick)
+
+        def dig_inputs():
+            if 'What do you want to use or apply?' in agent.single_message:
+                yield letter
+                if 'In what direction do you want to dig?' in agent.single_message:
+                    yield '>'
+                elif 'direction' in agent.single_message:
+                    yield A.Command.ESC
+
+        with agent.atom_operation():
+            agent.step(A.Command.APPLY, dig_inputs())
+
     def ready_to_leave_first_level(self):
         stats = self.agent.blstats
         if stats.experience_level >= 8:
@@ -524,6 +587,8 @@ class GlobalLogic:
     def current_strategy(self):
         yield True
         while 1:
+            if self.milestone != Milestone.GO_DOWN and self.travel_pick() is not None:
+                self.milestone = Milestone.GO_DOWN
             explore_stairs_condition = lambda: False
             if self.milestone == Milestone.BE_ON_FIRST_LEVEL:
                 condition = self.ready_to_leave_first_level
@@ -606,19 +671,20 @@ class GlobalLogic:
                 self.agent.exploration.go_to_level_strategy(*level, go_to_strategy, exploration_strategy(None))
                 .before(exploration_strategy(None))#.before(self.agent.exploration.patrol())
                 .preempt(self.agent, [
-                    exploration_strategy(0),
+                    exploration_strategy(0).condition(lambda: self.milestone != Milestone.GO_DOWN or self.travel_pick() is None),
                     exploration_strategy(None).until(
                         self.agent, lambda: self.agent.blstats.hitpoints >= 0.8 * self.agent.blstats.max_hitpoints)
                 ])
                 .preempt(self.agent, [
                     self.agent.exploration.explore_stairs(go_to_strategy, all=True).condition(explore_stairs_condition),
                 ])
-                .until(self.agent, condition)
+                .until(self.agent, lambda: condition() or (self.milestone != Milestone.GO_DOWN and self.travel_pick() is not None))
             ).run()
 
     def global_strategy(self):
         return (
             self.current_strategy().repeat()
+            .preempt(self.agent, [self.dig_main_floor()])
             .preempt(self.agent, [
                 self.solve_sokoban_strategy()
                 .condition(lambda: self.milestone == Milestone.SOLVE_SOKOBAN and
