@@ -48,6 +48,7 @@ class Agent:
         self.last_observation = None
 
         self._last_pet_seen = 0
+        self._hungry_pet_warning = None
 
         self.inventory = Inventory(self)
         self.character = Character(self)
@@ -385,6 +386,9 @@ class Agent:
     def update(self, observation, additional_action_iterator=None):
         self._observation = observation
         done = self.update_message_and_popup(observation)
+        if ' is confused from hunger' in self.single_message:
+            # A --More-- screen may carry the warning before a normal input is possible.
+            self._hungry_pet_warning = (observation['blstats'][nh.NLE_BL_TIME], self.single_message.lower())
 
         self._is_reading_message_or_popup = True
         if additional_action_iterator is not None:
@@ -1452,6 +1456,33 @@ class Agent:
         #     return
 
         yield False
+
+    @Strategy.wrap
+    def feed_hungry_pet(self):
+        if self._hungry_pet_warning is None:
+            yield False
+        turn, message = self._hungry_pet_warning
+        bl = self.blstats
+        if bl.time > turn + 1 or bl.hunger_state > Hunger.NOT_HUNGRY or self.character.prop.polymorph or \
+                any(self.last_observation['misc']):
+            yield False
+
+        for y, x in self.neighbors(bl.y, bl.x, shuffle=False):
+            glyph = self.glyphs[y, x]
+            if MON.is_pet(glyph) and f'{MON.permonst(glyph).mname} is confused from hunger' in message:
+                break
+        else:
+            yield False
+        ration = next((item for item in self.inventory.items
+                       if item.is_unambiguous() and item.object.name == 'food ration'
+                       and item.status != Item.CURSED and item.shop_status == Item.NOT_SHOP), None)
+        if ration is None:
+            yield False
+
+        yield True
+        self._hungry_pet_warning = None
+        self.stats_logger.log_event('feed_hungry_pet')
+        self.fire(ration, self.calc_direction(bl.y, bl.x, y, x))
 
     @utils.debug_log('eat_from_inventory')
     @Strategy.wrap

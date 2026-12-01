@@ -651,5 +651,6 @@ class GlobalLogic:
             ])
             .preempt(self.agent, [
                 self.agent.emergency_strategy(),
+                self.agent.feed_hungry_pet(),
             ])
         )
