@@ -207,20 +207,24 @@ def get_potential_wand_usages(agent, monsters, dy, dx):
     return ret
 
 
+def should_break_melee(agent, monsters):
+    stats = agent.blstats
+    if not (agent.previous_melee_damage and agent.last_melee_damage
+            and 0 < stats.hitpoints <= 2 * max(agent.previous_melee_damage, agent.last_melee_damage)
+            and stats.dungeon_number in (Level.DUNGEONS_OF_DOOM, Level.GNOMISH_MINES, Level.SOKOBAN)
+            and agent.inventory.engraving_below_me.lower() != 'elbereth' and agent.can_engrave()):
+        return False
+    adjacent_enemies = [mon for _, y, x, mon, _ in monsters if adjacent((y, x), (stats.y, stats.x))]
+    ward_targets = (MON.S_ANT, MON.S_DOG, MON.S_FELINE, MON.S_QUADRUPED,
+                    MON.S_BAT, MON.S_TROLL, MON.S_ZRUTY)
+    return len(adjacent_enemies) == 1 and ord(adjacent_enemies[0].mlet) in ward_targets
+
+
 def elbereth_action(agent, monsters):
     if agent.inventory.engraving_below_me.lower() == 'elbereth':
         return []
     if not agent.can_engrave():
         return []
-    stats = agent.blstats
-    if (0 < stats.hitpoints <= 2 * agent.last_melee_damage
-            and stats.dungeon_number in (Level.DUNGEONS_OF_DOOM, Level.GNOMISH_MINES, Level.SOKOBAN)):
-        adjacent_enemies = [mon for _, y, x, mon, _ in monsters
-                            if adjacent((y, x), (stats.y, stats.x))]
-        ward_targets = (MON.S_ANT, MON.S_DOG, MON.S_FELINE, MON.S_QUADRUPED,
-                        MON.S_BAT, MON.S_TROLL, MON.S_ZRUTY)
-        if adjacent_enemies and all(ord(mon.mlet) in ward_targets for mon in adjacent_enemies):
-            return [(22, ('elbereth',))]
     adj_monsters_count = 0
     for monster in monsters:
         _, my, mx, mon, _ = monster

@@ -1,9 +1,9 @@
 {
   "schema": "nethackers.solution/v1",
-  "name": "valkyrie-melee-damage-ward",
+  "name": "valkyrie-sustained-melee-ward",
   "root": "autoascend",
   "parents": [
-    "sha256:c03df6fac5a85fb01955ee6d49a7070fc5b5f6e135d01587cc6611478abc6924"
+    "sha256:48186276673ab3c27b60442a52e8c590ae4ff04fcd70948abc1d0f8076b9ffd8"
   ],
   "influences": [
     "github.com/Atlantic83/nethacker@e896a8822591427851b6e15323ef2688be5d210e"

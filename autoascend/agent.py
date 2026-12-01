@@ -46,6 +46,7 @@ class Agent:
         self._message_history = []
         self.cursor_pos = (0, 0)
         self.last_observation = None
+        self.previous_melee_damage = 0
         self.last_melee_damage = 0
 
         self._last_pet_seen = 0
@@ -445,17 +446,8 @@ class Agent:
 
         previous = getattr(self, 'blstats', None)
         self.blstats = BLStats(*self.last_observation['blstats'])
-        if previous is not None and previous.time != self.blstats.time:
-            # Keep the last exchange across inventory and other zero-turn actions.
-            self.last_melee_damage = 0
-            if (self.blstats.time == previous.time + 1
-                    and self.blstats.dungeon_number == previous.dungeon_number
-                    and self.blstats.level_number == previous.level_number
-                    and self.blstats.max_hitpoints == previous.max_hitpoints
-                    and self.blstats.hitpoints < previous.hitpoints
-                    and 'turns to flee' not in self.message
-                    and re.search(r'\b(?:hits|bites|stings|kicks|claws|butts)(?: you)?!', self.message)):
-                self.last_melee_damage = previous.hitpoints - self.blstats.hitpoints
+        if previous is not None:
+            self._update_melee_exchange(previous, self.blstats)
         self.glyphs = self.last_observation['glyphs']
 
         self.stats_logger.log_cumulative_value('max_turns_on_position',
@@ -472,6 +464,25 @@ class Agent:
 
         self.update_state(allow_update=self._atom_operation_allow_update or not self.in_atom_operation,
                           allow_callbacks=not self.in_atom_operation)
+
+    def _update_melee_exchange(self, previous, stats):
+        if (previous.dungeon_number, previous.level_number, previous.y, previous.x, previous.max_hitpoints) != (
+                stats.dungeon_number, stats.level_number, stats.y, stats.x, stats.max_hitpoints):
+            self.previous_melee_damage = self.last_melee_damage = 0
+            return
+
+        swing = re.search(r'\bYou (?:hit|miss|smite)\b', self.message)
+        damage = previous.hitpoints - stats.hitpoints
+        if previous.time == stats.time and damage == 0 and not swing and 'turns to flee' not in self.message:
+            return  # Looking at the map or inventory is a free action.
+
+        blows = re.findall(r'\b(?:hits|bites|stings|kicks|claws|butts)(?: you)?!', self.message)
+        # update() has already joined the --More-- pages of this single command.
+        if (swing and damage > 0 and len(blows) >= 2 and 'turns to flee' not in self.message
+                and 0 <= stats.time - previous.time <= 1):
+            self.previous_melee_damage, self.last_melee_damage = self.last_melee_damage, damage
+        else:
+            self.previous_melee_damage = self.last_melee_damage = 0
 
     def update_state(self, allow_update=True, allow_callbacks=True):
         assert not self._no_step_calls
@@ -1157,6 +1168,9 @@ class Agent:
                 assert 0, 'No possible action available during fight2'
 
             priority, best_action = max(actions, key=lambda x: x[0]) if actions else None
+            if (best_action[0] == 'melee' and not allow_attack_all
+                    and combat.fight_heur.should_break_melee(self, monsters)):
+                best_action = ('elbereth',)
 
             with self.env.debug_tiles(move_priority_heatmap, color='turbo', is_heatmap=True):
                 actions_str = '|'.join([combat.utils.action_str(self, a) for a in sorted(actions, key=lambda x: x[0])])
