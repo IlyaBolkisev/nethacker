@@ -71,7 +71,7 @@ jobs:
       - name: Score the 15 public games
         if: inputs.mode == 'full'
         run: |
-          nethackers eval "$RUNNER_TEMP/solution" --objective "$OBJECTIVE" > "$RUNNER_TEMP/eval.json"
+          nethackers eval "$RUNNER_TEMP/solution" --objective "$OBJECTIVE" > "$RUNNER_TEMP/eval.json" 2> "$RUNNER_TEMP/arena.log"
           jq -e --arg objective "$OBJECTIVE" '
             .objective.seed_set == $objective and
             .episodes == 15 and (.results | length) == 15
@@ -87,3 +87,26 @@ jobs:
           name: eval-${{ github.sha }}-${{ github.run_id }}
           path: ${{ runner.temp }}/eval.json
           if-no-files-found: error
+
+      - name: Identify and validate the captured public trajectories
+        if: inputs.mode == 'full'
+        run: |
+          image=$(python -I -c 'from nethackers._image_pins import ARENA_IMAGE; print(ARENA_IMAGE)')
+          docker run --rm --platform linux/amd64 --network none --read-only --cap-drop ALL \
+            --security-opt=no-new-privileges --user 65534:65534 --tmpfs /tmp:rw,noexec,nosuid \
+            -e HOME=/tmp -e PYTHONWARNINGS=ignore::RuntimeWarning -e PYTHONPATH=/sol \
+            -v "$RUNNER_TEMP/solution:/sol:ro" --entrypoint python "$image" \
+            /sol/tools/paired_map_ids.py "$OBJECTIVE" > "$RUNNER_TEMP/map_ids.json"
+          python tools/paired_extract.py "$RUNNER_TEMP/arena.log" "$RUNNER_TEMP/eval.json" \
+            "$RUNNER_TEMP/map_ids.json" "$RUNNER_TEMP/traces"
+
+      - name: Save per-map decisions and outcomes
+        if: always() && inputs.mode == 'full'
+        uses: actions/upload-artifact@v4
+        with:
+          name: trace-${{ github.sha }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/traces
+            ${{ runner.temp }}/arena.log
+            ${{ runner.temp }}/map_ids.json
+          if-no-files-found: warn

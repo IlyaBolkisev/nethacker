@@ -8,7 +8,8 @@ from nle.nethack import actions as A
 from . import utils
 from .character import Character
 from .exceptions import AgentPanic
-from .glyph import G, C, SS
+from .glyph import G, C, SS, Hunger, MON
+import paired_trace
 from .level import Level
 from .strategy import Strategy
 
@@ -16,6 +17,54 @@ from .strategy import Strategy
 class ExplorationLogic:
     def __init__(self, agent):
         self.agent = agent
+
+
+    def forage_before_exploring(self, target, distances, fast, search_here):
+        agent = self.agent
+        b = agent.blstats
+        if b.hunger_state < Hunger.NOT_HUNGRY:
+            return False
+        level = agent.current_level()
+        options = []
+        for pos, kills in level.corpses_to_eat.items():
+            distance = int(distances[pos])
+            if not 1 <= distance <= 3 or level.shop[pos]:
+                continue
+            for monster, killed_at in kills.items():
+                age = int(b.time - killed_at)
+                if not 0 <= age <= 15 or not agent._is_corpse_editable(monster, killed_at):
+                    continue
+                options.append((distance, pos, int(monster), age))
+        if not options or agent.get_visible_monsters():
+            return False
+        here = b.y, b.x
+        if target == here and not search_here:
+            return False
+        distance, pos, monster, age = min(options)
+        # Preview both paths with exactly the RNG state the normal planner sees.
+        rng_state = agent.rng.get_state()
+        def first_key(destination, travel):
+            path = agent.path(*here, *destination, dis=distances)
+            if len(path) == 1:
+                return ord('5'), here  # search(5) types its count first
+            direction = agent.calc_direction(*here, *path[1]).upper()
+            key = A.Command.TRAVEL if travel and len(path) > 3 else getattr(A.CompassDirection, direction)
+            return int(key), path[1]
+
+        try:
+            baseline, _ = first_key(target, fast)
+            agent.rng.set_state(rng_state)
+            alternative, step = first_key(pos, False)
+        finally:
+            agent.rng.set_state(rng_state)
+        change = alternative != baseline
+        paired_trace.rule('A', baseline=baseline,
+                          candidate=alternative, changed=change, distance=distance,
+                          species=MON.permonst(monster).mname, age=age,
+                          target_xy=[int(pos[1]), int(pos[0])])
+        if change:
+            agent.move(*step)
+        return change
 
     # TODO: think how to handle the situation with wizard's tower
     def _level_dfs(self, start, end, path, vis):
@@ -423,6 +472,10 @@ class ExplorationLogic:
                 # select random closest to_explore tile
                 i = self.agent.rng.randint(len(nonzero_y))
                 target_y, target_x = nonzero_y[i], nonzero_x[i]
+
+                search_here = to_search[target_y, target_x] and not to_visit[target_y, target_x]
+                if self.forage_before_exploring((target_y, target_x), dis, fast_go_to, search_here):
+                    continue
 
                 with self.agent.env.debug_tiles(to_explore, color=(0, 0, 255, 64)):
                     self.agent.go_to(target_y, target_x, fast=fast_go_to, debug_tiles_args=dict(
