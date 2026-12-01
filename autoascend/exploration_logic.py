@@ -57,8 +57,11 @@ class ExplorationLogic:
             alternative, step = first_key(pos, False)
         finally:
             agent.rng.set_state(rng_state)
-        change = alternative != baseline
-        paired_trace.rule('A', baseline=baseline,
+        target_glyph = int(agent.glyphs[pos])
+        pet_on_target = target_glyph in G.PETS
+        change = alternative != baseline and not pet_on_target
+        paired_trace.rule('C-pet' if pet_on_target else 'C', baseline=baseline,
+                          target_glyph=target_glyph,
                           candidate=alternative, changed=change, distance=distance,
                           species=MON.permonst(monster).mname, age=age,
                           target_xy=[int(pos[1]), int(pos[0])])
