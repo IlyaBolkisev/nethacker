@@ -1,8 +1,10 @@
 {
   "schema": "nethackers.solution/v1",
-  "name": "autoascend-dwarven-valkyrie-descent",
+  "name": "valkyrie-departure-xl5",
   "root": "autoascend",
-  "parents": ["sha256:8cb1b3fea78966443be85c06c26e9e3fb48148552dccd36117afa5950b191b04"],
+  "parents": [
+    "sha256:7f0f47ae9ce584b3974a713c05cc0519e174aeb1650a77a4adbbfb12e863e4fe"
+  ],
   "influences": [],
   "entrypoint": "bot.py"
 }

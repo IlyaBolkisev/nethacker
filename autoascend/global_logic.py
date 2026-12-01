@@ -516,7 +516,7 @@ class GlobalLogic:
         # Dwarven Valkyries can seek the Mines sooner with their starting weapon.
         character = self.agent.character
         return (character.role == Character.VALKYRIE and character.race == Character.DWARF
-                and stats.experience_level >= 4 and stats.hitpoints >= 0.8 * stats.max_hitpoints
+                and stats.experience_level >= 5 and stats.hitpoints >= 0.8 * stats.max_hitpoints
                 and stats.hunger_state <= Hunger.NOT_HUNGRY
                 and self.agent.inventory.items.main_hand is not None)
 
