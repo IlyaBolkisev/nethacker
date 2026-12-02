@@ -1,0 +1,12 @@
+{
+  "schema": "nethackers.solution/v1",
+  "name": "nikita-gushchin-cavewoman-ward",
+  "root": ".",
+  "parents": [
+    "github.com/daglar-dragomirov/nethacker@c6dd15b4057d75e559c5fbb93b9ab953bb538f01"
+  ],
+  "influences": [
+    "github.com/DT6A/nethacker@448d8d679f8eb194a26e984a85c0a81a7cf8c5d0"
+  ],
+  "entrypoint": "bot.py"
+}

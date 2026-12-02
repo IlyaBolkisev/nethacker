@@ -1,0 +1,172 @@
+{
+  "sources": {
+    "baseline": {
+      "commit": "a4d0e8f1a55b25dab15ee61b283d88e546dc9a78",
+      "tree": "2b36a3fb714dd4ac87b8d48cc3b256063f204395",
+      "digest": "sha256:a03fccf5a340e9fd11ab6ae7a33ef428a37b66d36f298a6ca40fac4f6e5891b0"
+    },
+    "candidate": {
+      "commit": "ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94",
+      "tree": "fc3bbf493d8e35241aa108f6b3f36faa3cae7c9f",
+      "digest": "sha256:d2c1a186b3abf377e5ab9ad45b06e55875e15a600d89569df94e30b1f5ba22a9"
+    }
+  },
+  "validation": {
+    "cav-dwa-law-fem": [
+      2000,
+      30
+    ],
+    "cav-dwa-law-mal": [
+      2000,
+      15
+    ],
+    "val-dwa-law-fem": [
+      2000,
+      15
+    ],
+    "arc-dwa-law-fem": [
+      2000,
+      15
+    ],
+    "sam-hum-law-fem": [
+      2000,
+      15
+    ],
+    "wiz-elf-cha-fem": [
+      2000,
+      15
+    ]
+  },
+  "groups": [
+    [
+      [
+        "cav-dwa-law-fem",
+        "validation",
+        2026
+      ],
+      [
+        "cav-dwa-law-mal",
+        "validation",
+        2011
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        2011
+      ],
+      [
+        "arc-dwa-law-fem",
+        "validation",
+        2011
+      ],
+      [
+        "sam-hum-law-fem",
+        "validation",
+        2011
+      ],
+      [
+        "wiz-elf-cha-fem",
+        "validation",
+        2011
+      ]
+    ],
+    [
+      [
+        "cav-dwa-law-fem",
+        "validation",
+        2027
+      ],
+      [
+        "cav-dwa-law-mal",
+        "validation",
+        2012
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        2012
+      ],
+      [
+        "arc-dwa-law-fem",
+        "validation",
+        2012
+      ],
+      [
+        "sam-hum-law-fem",
+        "validation",
+        2012
+      ],
+      [
+        "wiz-elf-cha-fem",
+        "validation",
+        2012
+      ]
+    ],
+    [
+      [
+        "cav-dwa-law-fem",
+        "validation",
+        2028
+      ],
+      [
+        "cav-dwa-law-mal",
+        "validation",
+        2013
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        2013
+      ],
+      [
+        "arc-dwa-law-fem",
+        "validation",
+        2013
+      ],
+      [
+        "sam-hum-law-fem",
+        "validation",
+        2013
+      ],
+      [
+        "wiz-elf-cha-fem",
+        "validation",
+        2013
+      ]
+    ],
+    [
+      [
+        "cav-dwa-law-fem",
+        "validation",
+        2029
+      ],
+      [
+        "cav-dwa-law-mal",
+        "validation",
+        2014
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        2014
+      ],
+      [
+        "arc-dwa-law-fem",
+        "validation",
+        2014
+      ],
+      [
+        "sam-hum-law-fem",
+        "validation",
+        2014
+      ],
+      [
+        "wiz-elf-cha-fem",
+        "validation",
+        2014
+      ]
+    ]
+  ],
+  "image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+  "cli": "0.37.9"
+}
