@@ -1,8 +1,9 @@
 {
   "schema": "nethackers.solution/v1",
-  "name": "cavewoman-transfer-archeologist-healer",
+  "name": "cavewoman-and-archeologist-faint-shelter",
   "root": ".",
   "parents": [
+    "github.com/IlyaBolkisev/nethacker@4ce0ffa4c80423ed9e52595591115082b59823f8",
     "github.com/IlyaBolkisev/nethacker@be9cdf41f992604c6d95702640e36f36b922714e",
     "github.com/IlyaBolkisev/nethacker@ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94",
     "github.com/ngushchin/nethacker@a4d0e8f1a55b25dab15ee61b283d88e546dc9a78",

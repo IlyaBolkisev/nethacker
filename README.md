@@ -1,6 +1,6 @@
-# Cavewoman policy for Archeologists, Cavemen and Healers
+# Cavewoman policy and Archeologist fainting risk
 
-These three roles use the engine and role configuration from [ffbe2f3](https://github.com/IlyaBolkisev/nethacker/tree/ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94). The remaining roles use their existing routes from [be9cdf4](https://github.com/IlyaBolkisev/nethacker/tree/be9cdf41f992604c6d95702640e36f36b922714e). The router reads the welcome message and reuses the parent attributes-screen probe when the message omits the full identity.
+The lawful dwarven Cavewoman uses the engine from [ffbe2f3](https://github.com/IlyaBolkisev/nethacker/tree/ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94). Archeologists run the main engine from [be9cdf4](https://github.com/IlyaBolkisev/nethacker/tree/be9cdf41f992604c6d95702640e36f36b922714e). When estimating whether to pray during a hunger faint, an Archeologist on a known active Elbereth shelter excludes approaching melee attackers that respect the engraving. Healers use the specialists from that same Valkyrie parent.
 
 ## Valkyrie parent
 

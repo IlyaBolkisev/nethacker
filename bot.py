@@ -14,9 +14,11 @@ import roles  # noqa: E402
 
 CAVE_POLICY = "adapter_dt448_main"
 SPECIALISTS = {
-    "arc": CAVE_POLICY,
-    "cav": CAVE_POLICY,
-    "hea": CAVE_POLICY,
+    "cav-dwa-law-fem": CAVE_POLICY,
+    "hea-gno-neu-fem": "adapter_pf_vlom_9ef4063",
+    "hea-gno-neu-mal": "adapter_pf_vlom_9ef4063",
+    "hea-hum-neu-fem": "adapter_pf_hh",
+    "hea-hum-neu-mal": "adapter_pf_vlom_8b492ce",
     "sam-hum-law-fem": "adapter_pf_v37",
     "sam-hum-law-mal": "adapter_pf_vk_s25",
 }
