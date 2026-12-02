@@ -1,0 +1,36 @@
+name: Trace archaeologist fainting-prayer decisions on all public maps
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [11, 2, 5, 6, 8, 3, 7, 0, 9, 1, 4, 10, 12, 13, 14]
+    env:
+      SEED: ${{ matrix.seed }}
+      IMAGE: ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Materialize exact Git trees and compare inputs
+        run: |
+          set -euo pipefail
+          mkdir -p bots out
+          chmod 777 out
+          for label in $(jq -r 'keys[]' bots.json); do
+            mkdir -p "bots/$label"
+            git archive "$(jq -r --arg label "$label" '.[$label]' bots.json)" | tar -xC "bots/$label"
+          done
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,size=1g --user 65534:65534 --cap-drop ALL --security-opt no-new-privileges --pids-limit 160 --memory 5g -e HOME=/tmp -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 -v "$PWD/bots:/bots:ro" -v "$PWD/record.py:/tools/record.py:ro" -v "$PWD/out:/out" --entrypoint python "$IMAGE" /tools/record.py "$SEED" base prayer
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seed-${{ matrix.seed }}
+          path: out/
+          if-no-files-found: error
