@@ -12,9 +12,14 @@ os.environ.setdefault("NUMBA_CACHE_DIR", str(_cache_root / "numba"))
 
 import roles  # noqa: E402
 
-# One modern main engine for all67 non-Healer/Samurai identities.
-# Preserve the parent six Healer/Samurai specialist routes exactly.
-SPECIALISTS = {'hea-gno-neu-fem': 'adapter_pf_vlom_9ef4063', 'hea-gno-neu-mal': 'adapter_pf_vlom_9ef4063', 'hea-hum-neu-fem': 'adapter_pf_hh', 'hea-hum-neu-mal': 'adapter_pf_vlom_8b492ce', 'sam-hum-law-fem': 'adapter_pf_v37', 'sam-hum-law-mal': 'adapter_pf_vk_s25'}
+CAVE_POLICY = "adapter_dt448_main"
+SPECIALISTS = {
+    "arc": CAVE_POLICY,
+    "cav": CAVE_POLICY,
+    "hea": CAVE_POLICY,
+    "sam-hum-law-fem": "adapter_pf_v37",
+    "sam-hum-law-mal": "adapter_pf_vk_s25",
+}
 
 # Uniform transfer policy disables all legacy per-identity engine choices.
 LEGACY = {}
@@ -65,9 +70,15 @@ class Bot:
         self._drivers = {}
         self._driver = None
 
-    def _get(self, module_name):
+    def _get(self, module_name, ident):
+        module = importlib.import_module(module_name)
+        if module_name == CAVE_POLICY:
+            import roles_dt448
+
+            # Match the Cavewoman driver's initialization order for each episode.
+            roles_dt448.apply(ident)
         if module_name not in self._drivers:
-            self._drivers[module_name] = importlib.import_module(module_name).AutoAscendDriver()
+            self._drivers[module_name] = module.AutoAscendDriver()
         return self._drivers[module_name]
 
     def reset(self, initial_observation):
@@ -90,7 +101,7 @@ class Bot:
                 roles.apply(ident)
             except Exception:  # noqa: BLE001 -- a bad override must never cost the episode
                 pass
-        self._driver = self._get(module_name)
+        self._driver = self._get(module_name, ident)
         self._driver.reset(initial_observation)
 
     def act(self, observation):

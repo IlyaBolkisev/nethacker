@@ -1,4 +1,8 @@
-# Dwarven Valkyrie with interrupted exploration search
+# Cavewoman policy for Archeologists, Cavemen and Healers
+
+These three roles use the engine and role configuration from [ffbe2f3](https://github.com/IlyaBolkisev/nethacker/tree/ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94). The remaining roles use their existing routes from [be9cdf4](https://github.com/IlyaBolkisev/nethacker/tree/be9cdf41f992604c6d95702640e36f36b922714e). The router reads the welcome message and reuses the parent attributes-screen probe when the message omits the full identity.
+
+## Valkyrie parent
 
 This experiment starts from [the ration-reserve submission](https://github.com/IlyaBolkisev/nethacker/tree/baf1b1ca9ea4f5f0ef8187c19024d5d635c08738).
 On dungeon depths 1 through 5, a lawful dwarven Valkyrie defers a five-turn exploration search after losing HP to a melee hit on that level when a monster or pet is still beside her. The planner selects another target until the turn after the hit has passed. NetHack itself already stops an active search when an attacker interrupts it.

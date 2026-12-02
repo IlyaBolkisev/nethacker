@@ -1,8 +1,11 @@
 {
   "schema": "nethackers.solution/v1",
-  "name": "dwarven-valkyrie-interrupt-search",
+  "name": "cavewoman-transfer-archeologist-healer",
   "root": ".",
   "parents": [
+    "github.com/IlyaBolkisev/nethacker@be9cdf41f992604c6d95702640e36f36b922714e",
+    "github.com/IlyaBolkisev/nethacker@ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94",
+    "github.com/ngushchin/nethacker@a4d0e8f1a55b25dab15ee61b283d88e546dc9a78",
     "github.com/IlyaBolkisev/nethacker@baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
     "github.com/tabt/nethacker@72dd9b522e45d91c4cfe28a534079ed9b90e2ea4",
     "github.com/IlyaBolkisev/nethacker@5794a6911f54b4ffa3bb146e6a919196667249f6",
@@ -27,6 +30,7 @@
     "github.com/daglar-dragomirov/nethacker@ea136d0d2bed824b4a22d024baefe463ec1ac666"
   ],
   "influences": [
+    "github.com/DT6A/nethacker@448d8d679f8eb194a26e984a85c0a81a7cf8c5d0",
     "github.com/CleverShovel/nethacker@0d1fb22498024cdcac06be9d15d0f70e8cae803c",
     "github.com/CleverShovel/nethacker@29ab0a7a56c47bcdc90548d726aa305ff3491023",
     "github.com/CleverShovel/nethacker@9dc0822a3c90a39dad16684bd2014f611d0bebee",
