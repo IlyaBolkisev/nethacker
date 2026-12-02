@@ -1,0 +1,90 @@
+{
+  "seed": 9,
+  "run": {
+    "id": 46725498769,
+    "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46725498769",
+    "branch": "codex/val-full-nine-3aceddd7b4",
+    "harness_sha": "3aceddd7b48d55792a6ae2d3ff22cff3c5186f06"
+  },
+  "sources": {
+    "base": "72dd9b522e45d91c4cfe28a534079ed9b90e2ea4",
+    "trial": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738"
+  },
+  "arms": {
+    "base": {
+      "policies": [
+        "base",
+        "trial"
+      ],
+      "pythonhashseed": null,
+      "matching_inputs": 20411,
+      "end": {
+        "steps": 20411,
+        "terminated": true,
+        "truncated": false,
+        "progress": 0.5067605633802816,
+        "turns": 13401,
+        "max_depth": 26,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:26",
+        "cause_of_death": "drowned in deep water"
+      },
+      "first_difference": null,
+      "matches_official": {
+        "base": false,
+        "trial": true
+      }
+    },
+    "trial": {
+      "policies": [
+        "base",
+        "trial"
+      ],
+      "pythonhashseed": null,
+      "matching_inputs": 20411,
+      "end": {
+        "steps": 20411,
+        "terminated": true,
+        "truncated": false,
+        "progress": 0.5067605633802816,
+        "turns": 13401,
+        "max_depth": 26,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:26",
+        "cause_of_death": "drowned in deep water"
+      },
+      "first_difference": null,
+      "matches_official": {
+        "base": false,
+        "trial": true
+      }
+    },
+    "control": {
+      "policies": [
+        "base",
+        "base"
+      ],
+      "pythonhashseed": null,
+      "matching_inputs": 20411,
+      "end": {
+        "steps": 20411,
+        "terminated": true,
+        "truncated": false,
+        "progress": 0.5067605633802816,
+        "turns": 13401,
+        "max_depth": 26,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:26",
+        "cause_of_death": "drowned in deep water"
+      },
+      "first_difference": null,
+      "matches_official": {
+        "base": false,
+        "trial": true
+      }
+    }
+  }
+}

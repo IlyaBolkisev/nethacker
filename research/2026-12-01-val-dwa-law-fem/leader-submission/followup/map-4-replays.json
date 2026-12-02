@@ -1,0 +1,386 @@
+{
+  "seed": 4,
+  "identity": "val-dwa-law-fem",
+  "source": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+  "candidate": "a63caca8e110df2e7767313f09218fe9781b0a53",
+  "runs": {
+    "paired": {
+      "run": {
+        "id": 46744635413,
+        "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46744635413",
+        "branch": "codex/baf-diagnostics-paired-4c00436e73",
+        "harness_sha": "4c00436e73fd52902fb084d2434a0309efa201f5",
+        "image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+        "bots": {
+          "base": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+          "mino": "29cf72eabe3d4d601d7c9e6b4e70c44e2787795e",
+          "search": "a63caca8e110df2e7767313f09218fe9781b0a53"
+        },
+        "driver": "base",
+        "seeds": [
+          11,
+          2,
+          5,
+          6,
+          8,
+          3,
+          7,
+          0,
+          9,
+          1,
+          4,
+          10,
+          12,
+          13,
+          14
+        ]
+      },
+      "artifact": {
+        "id": 15538759098,
+        "digest": "sha256:6ba55aaae9e2c9c70c1a7a8c6bdae3558b6a04e2637f00ba03a4c040198e52f9"
+      },
+      "driver": "base",
+      "first_differences": {
+        "search": {
+          "identical_inputs": 12813
+        }
+      },
+      "ending": {
+        "steps": 12813,
+        "progress": 0.4258360748858015,
+        "turns": 9438,
+        "max_depth": 23,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:23",
+        "cause_of_death": "killed by an invisible sergeant"
+      }
+    },
+    "four-search": {
+      "run": {
+        "id": 46834997887,
+        "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46834997887",
+        "branch": "codex/baf-diagnostics-four-search-34ee0bcf68",
+        "harness_sha": "34ee0bcf68883b410810fb57863708b75e1b9b01",
+        "image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+        "bots": {
+          "search": "a63caca8e110df2e7767313f09218fe9781b0a53",
+          "base": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738"
+        },
+        "driver": "search",
+        "seeds": [
+          4
+        ]
+      },
+      "artifact": {
+        "id": 15582635067,
+        "digest": "sha256:5905d58c80849f8aece309adde0a9bafdae5dc6900d1cda08e4235ba8d7f0485"
+      },
+      "driver": "search",
+      "first_differences": {
+        "base": {
+          "identical_inputs": 13251
+        }
+      },
+      "ending": {
+        "steps": 13251,
+        "progress": 0.5543572044866264,
+        "turns": 9696,
+        "max_depth": 27,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:27",
+        "cause_of_death": "killed by a soldier ant"
+      },
+      "different_trajectory_comparison": {
+        "first_logged_frame_difference": {
+          "control_day1": {
+            "i": 11748,
+            "t": 8863,
+            "xy": [
+              16,
+              14
+            ],
+            "hp": [
+              63,
+              63
+            ],
+            "dl": 2,
+            "msg": "\"Velkommen, Agent!  Welcome to Adjama's general store!\"",
+            "action": [
+              "SPACE",
+              32
+            ],
+            "near": [
+              [
+                15,
+                16,
+                "shopkeeper"
+              ]
+            ],
+            "misc": [
+              0,
+              0,
+              1
+            ]
+          },
+          "arm_day2": {
+            "i": 11748,
+            "t": 8863,
+            "xy": [
+              16,
+              14
+            ],
+            "hp": [
+              63,
+              63
+            ],
+            "dl": 2,
+            "msg": "\"Velkommen, Agent!  Welcome to Upernavik's general store!\"",
+            "action": [
+              "SPACE",
+              32
+            ],
+            "near": [
+              [
+                15,
+                16,
+                "shopkeeper"
+              ]
+            ],
+            "misc": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "first_physical_input_difference": {
+          "control_day1": {
+            "i": 12729,
+            "t": 9428,
+            "xy": [
+              71,
+              16
+            ],
+            "hp": [
+              63,
+              63
+            ],
+            "dl": 22,
+            "msg": "",
+            "action": [
+              "APPLY",
+              97
+            ],
+            "near": [
+              [
+                73,
+                15,
+                "sergeant"
+              ]
+            ],
+            "misc": [
+              0,
+              0,
+              0
+            ]
+          },
+          "arm_day2": {
+            "i": 12729,
+            "t": 9428,
+            "xy": [
+              71,
+              16
+            ],
+            "hp": [
+              63,
+              63
+            ],
+            "dl": 22,
+            "msg": "",
+            "action": [
+              "ENGRAVE",
+              69
+            ],
+            "near": [
+              [
+                69,
+                14,
+                "rothe"
+              ]
+            ],
+            "misc": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "four-control": {
+      "run": {
+        "id": 46834998163,
+        "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46834998163",
+        "branch": "codex/baf-diagnostics-four-control-03ff29a0df",
+        "harness_sha": "03ff29a0df4d5a1ea6ab63998ba395936efb248d",
+        "image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+        "bots": {
+          "base": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+          "control": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738"
+        },
+        "driver": "base",
+        "seeds": [
+          4
+        ]
+      },
+      "artifact": {
+        "id": 15581898142,
+        "digest": "sha256:0d1e35389c781d24335204b3a9ed2907b528974dbeca002e22bb45b3700e0149"
+      },
+      "driver": "base",
+      "first_differences": {
+        "control": {
+          "identical_inputs": 13251
+        }
+      },
+      "ending": {
+        "steps": 13251,
+        "progress": 0.5543572044866264,
+        "turns": 9696,
+        "max_depth": 27,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:27",
+        "cause_of_death": "killed by a soldier ant"
+      },
+      "different_trajectory_comparison": {
+        "first_logged_frame_difference": {
+          "control_day1": {
+            "i": 11748,
+            "t": 8863,
+            "xy": [
+              16,
+              14
+            ],
+            "hp": [
+              63,
+              63
+            ],
+            "dl": 2,
+            "msg": "\"Velkommen, Agent!  Welcome to Adjama's general store!\"",
+            "action": [
+              "SPACE",
+              32
+            ],
+            "near": [
+              [
+                15,
+                16,
+                "shopkeeper"
+              ]
+            ],
+            "misc": [
+              0,
+              0,
+              1
+            ]
+          },
+          "arm_day2": {
+            "i": 11748,
+            "t": 8863,
+            "xy": [
+              16,
+              14
+            ],
+            "hp": [
+              63,
+              63
+            ],
+            "dl": 2,
+            "msg": "\"Velkommen, Agent!  Welcome to Upernavik's general store!\"",
+            "action": [
+              "SPACE",
+              32
+            ],
+            "near": [
+              [
+                15,
+                16,
+                "shopkeeper"
+              ]
+            ],
+            "misc": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "first_physical_input_difference": {
+          "control_day1": {
+            "i": 12729,
+            "t": 9428,
+            "xy": [
+              71,
+              16
+            ],
+            "hp": [
+              63,
+              63
+            ],
+            "dl": 22,
+            "msg": "",
+            "action": [
+              "APPLY",
+              97
+            ],
+            "near": [
+              [
+                73,
+                15,
+                "sergeant"
+              ]
+            ],
+            "misc": [
+              0,
+              0,
+              0
+            ]
+          },
+          "arm_day2": {
+            "i": 12729,
+            "t": 9428,
+            "xy": [
+              71,
+              16
+            ],
+            "hp": [
+              63,
+              63
+            ],
+            "dl": 22,
+            "msg": "",
+            "action": [
+              "ENGRAVE",
+              69
+            ],
+            "near": [
+              [
+                69,
+                14,
+                "rothe"
+              ]
+            ],
+            "misc": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "verified": {
+    "generated_at": "2026-12-01T19:07:28.852840+00:00",
+    "programs": 1908,
+    "rows": [
+      {
+        "rank": 1,
+        "program_id": "prog_db25af52977413b94c7ee2a22299d40e",
+        "reference": {
+          "repo": "github.com/tabt/nethacker",
+          "commit": "72dd9b522e45d91c4cfe28a534079ed9b90e2ea4"
+        },
+        "registered_at": "2026-10-13T12:33:23.959777+00:00",
+        "owner": "tabt",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.5067605633802816,
+        "mean_progression": 0.4978830527457755,
+        "deepest": "Dlvl:29"
+      },
+      {
+        "rank": 1243,
+        "program_id": "prog_e2677ca6f5a543ae13336b2a2dada62c",
+        "reference": {
+          "repo": "github.com/Atlantic83/nethacker",
+          "commit": "e896a8822591427851b6e15323ef2688be5d210e"
+        },
+        "registered_at": "2026-11-17T20:24:45.816333+00:00",
+        "owner": "Atlantic83",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.3249071349317381,
+        "mean_progression": 0.2871156954953577,
+        "deepest": "Dlvl:29"
+      }
+    ]
+  },
+  "self-reported": {
+    "generated_at": "2026-12-01T19:07:28.739227+00:00",
+    "programs": 961,
+    "rows": [
+      {
+        "rank": 1,
+        "program_id": "prog_e2677ca6f5a543ae13336b2a2dada62c",
+        "reference": {
+          "repo": "github.com/Atlantic83/nethacker",
+          "commit": "e896a8822591427851b6e15323ef2688be5d210e"
+        },
+        "registered_at": "2026-11-17T20:24:45.816333+00:00",
+        "owner": "Atlantic83",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.6015648510382184,
+        "mean_progression": 0.6009186422787637,
+        "deepest": "Dlvl:50"
+      },
+      {
+        "rank": 891,
+        "program_id": "prog_6fce449dbdcfbe5dbf5117b5f76bffc9",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "a2cf76a8711b1c1b89d8b41502ed04bcee6e5cb5"
+        },
+        "registered_at": "2026-12-01T18:44:19.238915+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.17909953770432294,
+        "mean_progression": 0.2045704476453092,
+        "deepest": "Dlvl:27"
+      },
+      {
+        "rank": 896,
+        "program_id": "prog_431e9cbfb689a30b10eebda4ff0adbde",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "e1ec40c9bbf067c91c36fb36cffe75906857b7e3"
+        },
+        "registered_at": "2026-12-01T18:53:11.481868+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.11704996473565571,
+        "mean_progression": 0.1927266566861536,
+        "deepest": "Dlvl:27"
+      },
+      {
+        "rank": 952,
+        "program_id": "prog_4472161802a284787000a73cb0f960a0",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "23037e2ad9d1b7762185ddadd8565adc68043d6f"
+        },
+        "registered_at": "2026-12-01T16:40:17.503347+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.07453595273884014,
+        "mean_progression": 0.11007165382353727,
+        "deepest": "Dlvl:15"
+      },
+      {
+        "rank": 960,
+        "program_id": "prog_e2ce03576db96b0f0ae2ea8bcc95ecca",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "89c0b46bb1baf3548bcc11c70721a4c41c3b0ada"
+        },
+        "registered_at": "2026-12-01T19:01:52.642744+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.07453595273884014,
+        "mean_progression": 0.08069169493300711,
+        "deepest": "Xp:10"
+      }
+    ]
+  }
+}

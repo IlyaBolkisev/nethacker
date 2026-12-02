@@ -1,0 +1,52 @@
+{
+  "control": {
+    "target": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+    "harness": "85754b675365ee6db82150a4534540a91839ba57",
+    "branch": "codex/val-post-reserve-control-85754b675365",
+    "repo": "IlyaBolkisev/nethacker-evals",
+    "run_id": 46726569447,
+    "artifact": 15528908377,
+    "artifact_digest": "sha256:e2f2043f62bb240ef9303f954ea69f68fdf65991dac49a15c6d1bf91c5402244",
+    "solution_digest": "sha256:21bf45f3ec5af56bc1c15cd8b24d22dde4340904aba351cc13d68697b2fd250b"
+  },
+  "mino": {
+    "target": "29cf72eabe3d4d601d7c9e6b4e70c44e2787795e",
+    "harness": "4715b718744ac515588c780f4f7f7d02ec31094a",
+    "branch": "codex/val-post-reserve-mino-4715b718744a",
+    "repo": "IlyaBolkisev/nethacker-evals",
+    "run_id": 46726848468,
+    "artifact": 15531890287,
+    "artifact_digest": "sha256:4877660cc2d96c07a5adb3e4e938150d75f574569ab59ecd39da52921a728363",
+    "solution_digest": "sha256:747fcbaa74b78759bcf37e21a884094e57b0f1b1adcfcf8d3d375616edc362bc"
+  },
+  "search": {
+    "target": "a63caca8e110df2e7767313f09218fe9781b0a53",
+    "harness": "5d79a9ee04baa103955f73ef8e5d7b85fd11b1ba",
+    "branch": "codex/val-post-reserve-search-5d79a9ee04ba",
+    "repo": "IlyaBolkisev/nethacker-evals",
+    "run_id": 46834224849,
+    "artifact": 15581503194,
+    "artifact_digest": "sha256:46a63c85379da34d23e69d0e660c383ccfdb93ccea384104fba69a7aedf7b959",
+    "solution_digest": "sha256:00eb28233dcf31559b555fd7ad29ae4ce7271415e4d8ffe99a30e9a637884fdf"
+  },
+  "control-confirm": {
+    "target": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+    "harness": "f8dfc4df292f78197f1e02e48edf8a71fb84673e",
+    "branch": "codex/val-post-reserve-control-confirm-f8dfc4df292f",
+    "repo": "IlyaBolkisev/nethacker-evals",
+    "run_id": 46834931505,
+    "artifact": 15582545053,
+    "artifact_digest": "sha256:861292fecfac34b33df21e23948c59808494b330e253ed7134a5836cdb0ae266",
+    "solution_digest": "sha256:21bf45f3ec5af56bc1c15cd8b24d22dde4340904aba351cc13d68697b2fd250b"
+  },
+  "search-confirm": {
+    "target": "a63caca8e110df2e7767313f09218fe9781b0a53",
+    "harness": "bc266a38b92c018d74661f2a130056de41bcf5c2",
+    "branch": "codex/val-post-reserve-search-confirm-bc266a38b92c",
+    "repo": "IlyaBolkisev/nethacker-evals",
+    "run_id": 46834934902,
+    "artifact": 15581624185,
+    "artifact_digest": "sha256:59784c7f2b017f1f4f9491b6a59d2a614fd60e655f8b091b18a543c96b4a83e4",
+    "solution_digest": "sha256:00eb28233dcf31559b555fd7ad29ae4ce7271415e4d8ffe99a30e9a637884fdf"
+  }
+}

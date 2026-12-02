@@ -1,0 +1,1888 @@
+{
+  "character": "val-dwa-law-fem",
+  "base": "72dd9b522e45d91c4cfe28a534079ed9b90e2ea4",
+  "feeding_sha": "54f7fa6d8eda2a4afe62e7f4a3462bf2733ed22d",
+  "reserve_sha": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+  "method": "Two AgentClient instances receive the same complete observation. The candidate drives the game. Stop 18 inputs after the first difference, or at T2400. Enum names denote physical keys even when selecting an inventory letter.",
+  "hash_seed_for_short_diagnostics": "0",
+  "runs": {
+    "trace-original": {
+      "id": 46724144886,
+      "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46724144886",
+      "branch": "codex/val-first-pet-7b1f9bbce2",
+      "harness_sha": "7b1f9bbce291eaf640382010c6c4c298938621b7"
+    },
+    "trace-guarded": {
+      "id": 46724188696,
+      "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46724188696",
+      "branch": "codex/val-reserve-decision-9ea2b00659",
+      "harness_sha": "9ea2b006592c51881dd60abb56a4f39e5bbd718a"
+    }
+  },
+  "feeding": {
+    "0": {
+      "seed": 0,
+      "first_difference": {
+        "input": 1700,
+        "turn": 1503,
+        "position": [
+          65,
+          7
+        ],
+        "hp": [
+          25,
+          25
+        ],
+        "depth": 1,
+        "xl": 2,
+        "hunger": 1,
+        "message": "You kill the sewer rat!  The kitten is confused from hunger.",
+        "candidate": [
+          "THROW",
+          116
+        ],
+        "parent": [
+          "W",
+          104
+        ],
+        "matching_inputs": 1699,
+        "observation_blake2b_96": "295ba883bc620641776b3936",
+        "inventory": [
+          "$ 8 gold pieces",
+          "a a +1 long sword (weapon in hand)",
+          "b a +0 dagger (at the ready)",
+          "c an uncursed +3 small shield (being worn)",
+          "d an uncursed food ration",
+          "e a scroll labeled GARVEN DEH",
+          "f a wooden ring"
+        ],
+        "nearby_pets": [
+          [
+            66,
+            8,
+            "kitten"
+          ]
+        ],
+        "misc": [
+          0,
+          0,
+          0
+        ],
+        "tty": [
+          "You kill the sewer rat!  The kitten is confused from hunger.",
+          "",
+          "  ------                                        ---------",
+          "  |....|                   -----------##########........|    -----",
+          "  |.....#####           ###..........|#         |.......-####....|",
+          "  |....|    ##         ##  |.........|#        #........|#   |...|",
+          "  |.....#    #         #   |_........|#        #|.......|#   |..>|",
+          "  |....|#    #####     #   |.........|#        #---------####|..%|",
+          "  |....|#        ########  -------.---# ##################  #.._.@#",
+          "  --.-.-###        ######################      #             |^..|f#",
+          "    ########`##########           ##           ##            ----- #",
+          "    # #   ##*--------##            #            #                  #",
+          "    ###     #-.<.*..-###################`       #                  #",
+          "    ##       |.....{|            --.----.-------#                  ###",
+          "    #       #-......|            |.............|#                    #  ------",
+          "  ###     ###--------            |.............|#                    %  |....|",
+          " -.-|---  *                      |.............|#                    ###-)...|",
+          " |.....|###                      |..............#                       |....|",
+          " |.^..(|#                        ---------------                        ------",
+          " |......#",
+          " -------",
+          "",
+          "Agent the Stripling            St:17 Dx:13 Co:20 In:8 Wi:7 Ch:10 Lawful S:128",
+          "Dlvl:1 $:8 HP:25(25) Pw:3(3) AC:6 Xp:2/30 T:1503"
+        ],
+        "preceding": [
+          {
+            "input": 1694,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "MOVEFAR",
+              77
+            ]
+          },
+          {
+            "input": 1695,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "SPACE",
+              32
+            ]
+          },
+          {
+            "input": 1696,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "ENHANCE",
+              229
+            ]
+          },
+          {
+            "input": 1697,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "SPACE",
+              32
+            ]
+          },
+          {
+            "input": 1698,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "SPACE",
+              32
+            ]
+          },
+          {
+            "input": 1699,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "NW",
+              121
+            ]
+          }
+        ]
+      },
+      "alerts": [
+        {
+          "input": 1700,
+          "turn": 1503,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You kill the sewer rat!  The kitten is confused from hunger.",
+          "candidate": [
+            "THROW",
+            116
+          ]
+        }
+      ],
+      "after": [
+        {
+          "input": 1701,
+          "turn": 1503,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "What do you want to throw? [$ab or ?*]",
+          "candidate": [
+            "DROP",
+            100
+          ]
+        },
+        {
+          "input": 1702,
+          "turn": 1503,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "In what direction?",
+          "candidate": [
+            "SE",
+            110
+          ]
+        },
+        {
+          "input": 1703,
+          "turn": 1503,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "The food ration misses the kitten.",
+          "candidate": [
+            "SPACE",
+            32
+          ]
+        },
+        {
+          "input": 1704,
+          "turn": 1504,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "The kitten eats an uncursed food ration.",
+          "candidate": [
+            "W",
+            104
+          ]
+        },
+        {
+          "input": 1705,
+          "turn": 1505,
+          "position": [
+            64,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "N",
+            107
+          ]
+        },
+        {
+          "input": 1706,
+          "turn": 1506,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You see here a food ration.",
+          "candidate": [
+            "LOOK",
+            58
+          ]
+        },
+        {
+          "input": 1707,
+          "turn": 1506,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You see here a food ration.",
+          "candidate": [
+            "PICKUP",
+            44
+          ]
+        },
+        {
+          "input": 1708,
+          "turn": 1507,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "g - a food ration.",
+          "candidate": [
+            "LOOK",
+            58
+          ]
+        },
+        {
+          "input": 1709,
+          "turn": 1507,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You see no objects here.",
+          "candidate": [
+            "NUM_5",
+            53
+          ]
+        },
+        {
+          "input": 1710,
+          "turn": 1507,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You see no objects here.",
+          "candidate": [
+            "SEARCH",
+            115
+          ]
+        },
+        {
+          "input": 1711,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "EXTCMD",
+            35
+          ]
+        },
+        {
+          "input": 1712,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "#",
+          "candidate": [
+            "THROW",
+            116
+          ]
+        },
+        {
+          "input": 1713,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "# t",
+          "candidate": [
+            "EAT",
+            101
+          ]
+        },
+        {
+          "input": 1714,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "# terrain",
+          "candidate": [
+            "MORE",
+            13
+          ]
+        },
+        {
+          "input": 1715,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "SW",
+            98
+          ]
+        },
+        {
+          "input": 1716,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "Showing known terrain and traps only...  (For instructions type a '?')",
+          "candidate": [
+            "ESC",
+            27
+          ]
+        },
+        {
+          "input": 1717,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "S",
+            106
+          ]
+        },
+        {
+          "input": 1718,
+          "turn": 1513,
+          "position": [
+            64,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "NUM_5",
+            53
+          ]
+        }
+      ],
+      "inputs_observed": 1718,
+      "last_turn": 1513
+    },
+    "5": {
+      "seed": 5,
+      "first_difference": null,
+      "alerts": [
+        {
+          "input": 1690,
+          "turn": 1503,
+          "position": [
+            38,
+            15
+          ],
+          "hp": [
+            23,
+            23
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "The kitten is confused from hunger.",
+          "candidate": [
+            "SE",
+            110
+          ]
+        }
+      ],
+      "after": [],
+      "inputs_observed": 2551,
+      "last_turn": 2404
+    },
+    "8": {
+      "seed": 8,
+      "first_difference": null,
+      "alerts": [
+        {
+          "input": 1856,
+          "turn": 1623,
+          "position": [
+            59,
+            6
+          ],
+          "hp": [
+            43,
+            43
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "The kitten is confused from hunger.",
+          "candidate": [
+            "NUM_5",
+            53
+          ]
+        }
+      ],
+      "after": [],
+      "inputs_observed": 2566,
+      "last_turn": 2403
+    },
+    "9": {
+      "seed": 9,
+      "first_difference": {
+        "input": 1531,
+        "turn": 1503,
+        "position": [
+          12,
+          4
+        ],
+        "hp": [
+          33,
+          35
+        ],
+        "depth": 1,
+        "xl": 3,
+        "hunger": 1,
+        "message": "The little dog is confused from hunger.  The little dog bites!",
+        "candidate": [
+          "THROW",
+          116
+        ],
+        "parent": [
+          "E",
+          108
+        ],
+        "matching_inputs": 1530,
+        "observation_blake2b_96": "ee36027b27538c7218d20068",
+        "inventory": [
+          "$ 5 gold pieces",
+          "a a +1 long sword (weapon in hand)",
+          "b a +0 dagger (at the ready)",
+          "c an uncursed +3 small shield (being worn)",
+          "d an uncursed food ration",
+          "e an uncursed oil lamp"
+        ],
+        "nearby_pets": [
+          [
+            11,
+            4,
+            "little dog"
+          ]
+        ],
+        "misc": [
+          0,
+          0,
+          0
+        ],
+        "tty": [
+          "The little dog is confused from hunger.  The little dog bites!",
+          "",
+          "",
+          "",
+          "            -----",
+          "           d@...|              #",
+          "           #|...|             -|----------",
+          "           #|..>|            #...........|",
+          "           #|...|            #|....*.....|               ----------------",
+          "           #|...-##          #|.........:.###############..........{....|",
+          "           #-|-.- #         ##|..........|               |..............|",
+          "           ########        ## ------------              #...............|",
+          "             ##  #####     #                             |..............|",
+          "             ##   #  #   ###                             ----------------",
+          "             #*##### #   #",
+          "              #   ##### ##",
+          "     ---------#   #-|-.-#",
+          "     |.......|#   #|...|#",
+          "     |....<..-#   #....|#",
+          "     |.......|     |...-#",
+          "     ---------     ---|-",
+          "                      #",
+          "Agent the Skirmisher           St:18 Dx:12 Co:17 In:8 Wi:10 Ch:10 Lawful S:173",
+          "Dlvl:1 $:5 HP:33(35) Pw:5(5) AC:6 Xp:3/42 T:1503"
+        ],
+        "preceding": [
+          {
+            "input": 1525,
+            "turn": 1498,
+            "position": [
+              12,
+              4
+            ],
+            "hp": [
+              35,
+              35
+            ],
+            "depth": 1,
+            "xl": 3,
+            "hunger": 1,
+            "message": "# t",
+            "candidate": [
+              "EAT",
+              101
+            ]
+          },
+          {
+            "input": 1526,
+            "turn": 1498,
+            "position": [
+              12,
+              4
+            ],
+            "hp": [
+              35,
+              35
+            ],
+            "depth": 1,
+            "xl": 3,
+            "hunger": 1,
+            "message": "# terrain",
+            "candidate": [
+              "MORE",
+              13
+            ]
+          },
+          {
+            "input": 1527,
+            "turn": 1498,
+            "position": [
+              12,
+              4
+            ],
+            "hp": [
+              35,
+              35
+            ],
+            "depth": 1,
+            "xl": 3,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "SW",
+              98
+            ]
+          },
+          {
+            "input": 1528,
+            "turn": 1498,
+            "position": [
+              12,
+              4
+            ],
+            "hp": [
+              35,
+              35
+            ],
+            "depth": 1,
+            "xl": 3,
+            "hunger": 1,
+            "message": "Showing known terrain and traps only...  (For instructions type a '?')",
+            "candidate": [
+              "ESC",
+              27
+            ]
+          },
+          {
+            "input": 1529,
+            "turn": 1498,
+            "position": [
+              12,
+              4
+            ],
+            "hp": [
+              35,
+              35
+            ],
+            "depth": 1,
+            "xl": 3,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "NUM_5",
+              53
+            ]
+          },
+          {
+            "input": 1530,
+            "turn": 1498,
+            "position": [
+              12,
+              4
+            ],
+            "hp": [
+              35,
+              35
+            ],
+            "depth": 1,
+            "xl": 3,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "SEARCH",
+              115
+            ]
+          }
+        ]
+      },
+      "alerts": [
+        {
+          "input": 1531,
+          "turn": 1503,
+          "position": [
+            12,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "The little dog is confused from hunger.  The little dog bites!",
+          "candidate": [
+            "THROW",
+            116
+          ]
+        }
+      ],
+      "after": [
+        {
+          "input": 1532,
+          "turn": 1503,
+          "position": [
+            12,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "What do you want to throw? [$ab or ?*]",
+          "candidate": [
+            "DROP",
+            100
+          ]
+        },
+        {
+          "input": 1533,
+          "turn": 1503,
+          "position": [
+            12,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "In what direction?",
+          "candidate": [
+            "W",
+            104
+          ]
+        },
+        {
+          "input": 1534,
+          "turn": 1503,
+          "position": [
+            12,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "The food ration misses the little dog.",
+          "candidate": [
+            "SPACE",
+            32
+          ]
+        },
+        {
+          "input": 1535,
+          "turn": 1504,
+          "position": [
+            12,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "The little dog eats an uncursed food ration.",
+          "candidate": [
+            "E",
+            108
+          ]
+        },
+        {
+          "input": 1536,
+          "turn": 1505,
+          "position": [
+            13,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "NUM_5",
+            53
+          ]
+        },
+        {
+          "input": 1537,
+          "turn": 1505,
+          "position": [
+            13,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "SEARCH",
+            115
+          ]
+        },
+        {
+          "input": 1538,
+          "turn": 1510,
+          "position": [
+            13,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "S",
+            106
+          ]
+        },
+        {
+          "input": 1539,
+          "turn": 1511,
+          "position": [
+            13,
+            5
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "NUM_5",
+            53
+          ]
+        },
+        {
+          "input": 1540,
+          "turn": 1511,
+          "position": [
+            13,
+            5
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "SEARCH",
+            115
+          ]
+        },
+        {
+          "input": 1541,
+          "turn": 1516,
+          "position": [
+            13,
+            5
+          ],
+          "hp": [
+            34,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "S",
+            106
+          ]
+        },
+        {
+          "input": 1542,
+          "turn": 1517,
+          "position": [
+            13,
+            6
+          ],
+          "hp": [
+            34,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "NUM_5",
+            53
+          ]
+        },
+        {
+          "input": 1543,
+          "turn": 1517,
+          "position": [
+            13,
+            6
+          ],
+          "hp": [
+            34,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "SEARCH",
+            115
+          ]
+        },
+        {
+          "input": 1544,
+          "turn": 1521,
+          "position": [
+            13,
+            6
+          ],
+          "hp": [
+            35,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "You stop searching.",
+          "candidate": [
+            "WHATIS",
+            47
+          ]
+        },
+        {
+          "input": 1545,
+          "turn": 1521,
+          "position": [
+            13,
+            6
+          ],
+          "hp": [
+            35,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "MOVEFAR",
+            77
+          ]
+        },
+        {
+          "input": 1546,
+          "turn": 1521,
+          "position": [
+            13,
+            6
+          ],
+          "hp": [
+            35,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "SPACE",
+            32
+          ]
+        },
+        {
+          "input": 1547,
+          "turn": 1521,
+          "position": [
+            13,
+            6
+          ],
+          "hp": [
+            35,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "ENHANCE",
+            229
+          ]
+        },
+        {
+          "input": 1548,
+          "turn": 1521,
+          "position": [
+            13,
+            6
+          ],
+          "hp": [
+            35,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "SPACE",
+            32
+          ]
+        },
+        {
+          "input": 1549,
+          "turn": 1521,
+          "position": [
+            13,
+            6
+          ],
+          "hp": [
+            35,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "SPACE",
+            32
+          ]
+        }
+      ],
+      "inputs_observed": 1549,
+      "last_turn": 1521
+    }
+  },
+  "reserve": {
+    "0": {
+      "seed": 0,
+      "first_difference": {
+        "input": 1700,
+        "turn": 1503,
+        "position": [
+          65,
+          7
+        ],
+        "hp": [
+          25,
+          25
+        ],
+        "depth": 1,
+        "xl": 2,
+        "hunger": 1,
+        "message": "You kill the sewer rat!  The kitten is confused from hunger.",
+        "candidate": [
+          "THROW",
+          116
+        ],
+        "parent": [
+          "W",
+          104
+        ],
+        "matching_inputs": 1699,
+        "observation_blake2b_96": "295ba883bc620641776b3936",
+        "inventory": [
+          "$ 8 gold pieces",
+          "a a +1 long sword (weapon in hand)",
+          "b a +0 dagger (at the ready)",
+          "c an uncursed +3 small shield (being worn)",
+          "d an uncursed food ration",
+          "e a scroll labeled GARVEN DEH",
+          "f a wooden ring"
+        ],
+        "nearby_pets": [
+          [
+            66,
+            8,
+            "kitten"
+          ]
+        ],
+        "misc": [
+          0,
+          0,
+          0
+        ],
+        "tty": [
+          "You kill the sewer rat!  The kitten is confused from hunger.",
+          "",
+          "  ------                                        ---------",
+          "  |....|                   -----------##########........|    -----",
+          "  |.....#####           ###..........|#         |.......-####....|",
+          "  |....|    ##         ##  |.........|#        #........|#   |...|",
+          "  |.....#    #         #   |_........|#        #|.......|#   |..>|",
+          "  |....|#    #####     #   |.........|#        #---------####|..%|",
+          "  |....|#        ########  -------.---# ##################  #.._.@#",
+          "  --.-.-###        ######################      #             |^..|f#",
+          "    ########`##########           ##           ##            ----- #",
+          "    # #   ##*--------##            #            #                  #",
+          "    ###     #-.<.*..-###################`       #                  #",
+          "    ##       |.....{|            --.----.-------#                  ###",
+          "    #       #-......|            |.............|#                    #  ------",
+          "  ###     ###--------            |.............|#                    %  |....|",
+          " -.-|---  *                      |.............|#                    ###-)...|",
+          " |.....|###                      |..............#                       |....|",
+          " |.^..(|#                        ---------------                        ------",
+          " |......#",
+          " -------",
+          "",
+          "Agent the Stripling            St:17 Dx:13 Co:20 In:8 Wi:7 Ch:10 Lawful S:128",
+          "Dlvl:1 $:8 HP:25(25) Pw:3(3) AC:6 Xp:2/30 T:1503"
+        ],
+        "preceding": [
+          {
+            "input": 1694,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "MOVEFAR",
+              77
+            ]
+          },
+          {
+            "input": 1695,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "SPACE",
+              32
+            ]
+          },
+          {
+            "input": 1696,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "ENHANCE",
+              229
+            ]
+          },
+          {
+            "input": 1697,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "SPACE",
+              32
+            ]
+          },
+          {
+            "input": 1698,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "SPACE",
+              32
+            ]
+          },
+          {
+            "input": 1699,
+            "turn": 1502,
+            "position": [
+              65,
+              7
+            ],
+            "hp": [
+              25,
+              25
+            ],
+            "depth": 1,
+            "xl": 2,
+            "hunger": 1,
+            "message": "",
+            "candidate": [
+              "NW",
+              121
+            ]
+          }
+        ]
+      },
+      "alerts": [
+        {
+          "input": 1700,
+          "turn": 1503,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You kill the sewer rat!  The kitten is confused from hunger.",
+          "candidate": [
+            "THROW",
+            116
+          ],
+          "inventory": [
+            "8 gold pieces",
+            "a +1 long sword (weapon in hand)",
+            "a +0 dagger (at the ready)",
+            "an uncursed +3 small shield (being worn)",
+            "an uncursed food ration",
+            "a scroll labeled GARVEN DEH",
+            "a wooden ring"
+          ],
+          "nearby_ration_glyphs": [
+            [
+              64,
+              6
+            ]
+          ]
+        }
+      ],
+      "after": [
+        {
+          "input": 1701,
+          "turn": 1503,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "What do you want to throw? [$ab or ?*]",
+          "candidate": [
+            "DROP",
+            100
+          ]
+        },
+        {
+          "input": 1702,
+          "turn": 1503,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "In what direction?",
+          "candidate": [
+            "SE",
+            110
+          ]
+        },
+        {
+          "input": 1703,
+          "turn": 1503,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "The food ration misses the kitten.",
+          "candidate": [
+            "SPACE",
+            32
+          ]
+        },
+        {
+          "input": 1704,
+          "turn": 1504,
+          "position": [
+            65,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "The kitten eats an uncursed food ration.",
+          "candidate": [
+            "W",
+            104
+          ]
+        },
+        {
+          "input": 1705,
+          "turn": 1505,
+          "position": [
+            64,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "N",
+            107
+          ]
+        },
+        {
+          "input": 1706,
+          "turn": 1506,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You see here a food ration.",
+          "candidate": [
+            "LOOK",
+            58
+          ]
+        },
+        {
+          "input": 1707,
+          "turn": 1506,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You see here a food ration.",
+          "candidate": [
+            "PICKUP",
+            44
+          ]
+        },
+        {
+          "input": 1708,
+          "turn": 1507,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "g - a food ration.",
+          "candidate": [
+            "LOOK",
+            58
+          ]
+        },
+        {
+          "input": 1709,
+          "turn": 1507,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You see no objects here.",
+          "candidate": [
+            "NUM_5",
+            53
+          ]
+        },
+        {
+          "input": 1710,
+          "turn": 1507,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "You see no objects here.",
+          "candidate": [
+            "SEARCH",
+            115
+          ]
+        },
+        {
+          "input": 1711,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "EXTCMD",
+            35
+          ]
+        },
+        {
+          "input": 1712,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "#",
+          "candidate": [
+            "THROW",
+            116
+          ]
+        },
+        {
+          "input": 1713,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "# t",
+          "candidate": [
+            "EAT",
+            101
+          ]
+        },
+        {
+          "input": 1714,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "# terrain",
+          "candidate": [
+            "MORE",
+            13
+          ]
+        },
+        {
+          "input": 1715,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "SW",
+            98
+          ]
+        },
+        {
+          "input": 1716,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "Showing known terrain and traps only...  (For instructions type a '?')",
+          "candidate": [
+            "ESC",
+            27
+          ]
+        },
+        {
+          "input": 1717,
+          "turn": 1512,
+          "position": [
+            64,
+            6
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "S",
+            106
+          ]
+        },
+        {
+          "input": 1718,
+          "turn": 1513,
+          "position": [
+            64,
+            7
+          ],
+          "hp": [
+            25,
+            25
+          ],
+          "depth": 1,
+          "xl": 2,
+          "hunger": 1,
+          "message": "",
+          "candidate": [
+            "NUM_5",
+            53
+          ]
+        }
+      ],
+      "inputs_observed": 1718,
+      "last_turn": 1513
+    },
+    "9": {
+      "seed": 9,
+      "first_difference": null,
+      "alerts": [
+        {
+          "input": 1531,
+          "turn": 1503,
+          "position": [
+            12,
+            4
+          ],
+          "hp": [
+            33,
+            35
+          ],
+          "depth": 1,
+          "xl": 3,
+          "hunger": 1,
+          "message": "The little dog is confused from hunger.  The little dog bites!",
+          "candidate": [
+            "E",
+            108
+          ],
+          "inventory": [
+            "5 gold pieces",
+            "a +1 long sword (weapon in hand)",
+            "a +0 dagger (at the ready)",
+            "an uncursed +3 small shield (being worn)",
+            "an uncursed food ration",
+            "an uncursed oil lamp"
+          ],
+          "nearby_ration_glyphs": []
+        }
+      ],
+      "after": [],
+      "inputs_observed": 2388,
+      "last_turn": 2400
+    }
+  }
+}

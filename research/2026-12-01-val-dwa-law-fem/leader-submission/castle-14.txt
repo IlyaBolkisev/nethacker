@@ -1,0 +1,40 @@
+tabt 72dd9b522e45d91c4cfe28a534079ed9b90e2ea4 · public 14 · val-dwa-law-fem
+Карта 14. Что дала кирка в штатной партии
+Записи журнала движка. T16579, D2, XL8, HP 88/88 — «DIVE phase starts (milestone BE_ON_FIRST_LEVEL)».
+T19333, Шахты D4 — «DIVE picked up 'a pick-axe'». T19346 герой вернулся в основное подземелье на D3 с 88/88 HP.
+i=29200 T19346 APPLY (a), далее выбор кирки и направление вниз. Журнал «DIVE digging down with 'a pick-axe' (try 1)».
+T19489 D24, T19496 D25, T19503 D26 (Medusa-1), T19504 D27 (Замок). От D3 до D27 — 158 ходов, HP при входе 88/88.
+T19512 первая попытка пересечь ров прекращена («nothing that crosses water»); журнал фиксирует возобновление на T19708 и T19808.
+T19875 герой отходит от края рва для отдыха при 33/102 HP. T19877 погиб от совомедведя, progression 0,554357.
+https://github.com/tabt/nethacker/blob/72dd9b522e45d91c4cfe28a534079ed9b90e2ea4/nhbot/dive_logic.py#L2735-L2741
+https://github.com/tabt/nethacker/blob/72dd9b522e45d91c4cfe28a534079ed9b90e2ea4/nhbot/dive_logic.py#L6188-L6215
+
+Записи из bot_decisions.log.gz, публичная карта 14
+[s23523 t16579 d2 0:2 xl8 hp88/88] DIVE phase starts (milestone BE_ON_FIRST_LEVEL)
+[s23523 t16579 d2 0:2 xl8 hp88/88] DIVE stuck in task 'go to mines branch' on level (np.int64(0), np.int64(2)) for 11174 turns; up stairs (y,x,dist)=[(5, 20, 4)]
+[s29169 t19333 d4 2:1 xl8 hp88/88] DIVE picked up 'a pick-axe'
+[s29198 t19346 d3 0:3 xl8 hp88/88] DIVE level (np.int64(0), np.int64(3)) depth 3
+[s29198 t19346 d3 0:3 xl8 hp88/88] DIVE stuck in task 'descend' on level (np.int64(0), np.int64(3)) for 13088 turns; up stairs (y,x,dist)=[(17, 50, 13)]
+[s29199 t19346 d3 0:3 xl8 hp88/88] DIVE digging down with 'a pick-axe' (try 1)
+[s29637 t19496 d25 0:25 xl8 hp88/88] DIVE level (np.int64(0), np.int64(25)) depth 25
+[s29637 t19496 d25 0:25 xl8 hp88/88] DIVE digging down with 'a pick-axe (weapon in hand)' (try 1)
+[s29663 t19504 d27 0:27 xl8 hp88/88] DIVE level (np.int64(0), np.int64(27)) depth 27
+[s29663 t19504 d27 0:27 xl8 hp88/88] DIVE digging down with 'a pick-axe (weapon in hand)' (try 1)
+[s29720 t19512 d27 0:27 xl8 hp88/88] CASTLE remove 'an ivory ring (on right hand)': 'You were wearing an ivory ring (on right hand).'
+[s29727 t19512 d27 0:27 xl8 hp88/88] CASTLE giving up: nothing that crosses water
+[s30343 t19708 d27 0:27 xl9 hp19/30] CASTLE resuming the passage (1): a way across turned up after "nothing that crosses water"
+[s30343 t19708 d27 0:27 xl9 hp19/30] CASTLE x (np.int64(1), np.int64(7)) hp 19 lev 0 t 19708
+[s30343 t19708 d27 0:27 xl9 hp19/30] CASTLE floating across (pos (np.int64(1), np.int64(7)), turn 19708)
+[s30344 t19708 d27 0:27 xl9 hp19/30] CASTLE x (np.int64(1), np.int64(7)) hp 19 lev 0 t 19708
+[s30579 t19808 d27 0:27 xl9 hp37/37] CASTLE resuming the passage (2): a way across turned up after "nothing that crosses water"
+[s30579 t19808 d27 0:27 xl9 hp37/37] CASTLE x (np.int64(3), np.int64(7)) hp 37 lev 0 t 19808
+[s30580 t19808 d27 0:27 xl9 hp37/37] CASTLE x (np.int64(2), np.int64(6)) hp 37 lev 0 t 19808
+[s30580 t19808 d27 0:27 xl9 hp37/37] CASTLE cfp: zapping 'an iron wand' at what blocks (np.int64(1), np.int64(5)) (pos (np.int64(2), np.int64(6)), turn 19808)
+[s30590 t19808 d27 0:27 xl9 hp37/37] CASTLE x (np.int64(2), np.int64(6)) hp 37 lev 0 t 19808
+[s30590 t19808 d27 0:27 xl9 hp37/37] CASTLE floating across (pos (np.int64(2), np.int64(6)), turn 19808)
+[s30591 t19808 d27 0:27 xl9 hp37/37] CASTLE x (np.int64(1), np.int64(5)) hp 37 lev 0 t 19808
+[s30780 t19875 d27 0:27 xl9 hp24/42] CASTLE x (np.int64(60), np.int64(5)) hp 24 lev 0 t 19875
+[s30786 t19875 d27 0:27 xl9 hp33/102] CASTLE x (np.int64(59), np.int64(6)) hp 33 lev 0 t 19875
+[s30786 t19875 d27 0:27 xl9 hp33/102] CASTLE stepping off the moat edge to rest at (59, 8) (pos (np.int64(59), np.int64(6)), turn 19875)
+
+Источник https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46714060375
