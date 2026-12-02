@@ -6,6 +6,7 @@ from scipy import signal
 
 from ..glyph import G, MON, Hunger
 from .. import jf_config, utils
+from ..homunculus import sleep_guard_action
 from ..item import Item
 from ..utils import adjacent
 from .monster_utils import is_monster_faster, is_dangerous_monster, \
@@ -491,9 +492,13 @@ def in_gehennom(agent):
 
 
 def elbereth_action(agent, monsters):
-    if agent.inventory.engraving_below_me.lower() == 'elbereth':
-        return []
     if in_gehennom(agent):
+        return []
+    guard = sleep_guard_action(agent, monsters)
+    if guard is not None:
+        # A sleep bite can give the other monster several unanswered attacks even at full HP.
+        return [(25, (guard,))]
+    if agent.inventory.engraving_below_me.lower() == 'elbereth':
         return []
     if not agent.can_engrave():
         return []
