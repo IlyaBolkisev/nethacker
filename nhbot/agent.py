@@ -26,6 +26,7 @@ from .item import Item, flatten_items
 from .item.inventory import Inventory
 from .level import Level
 from .monster_tracker import MonsterTracker, disappearance_mask
+from .homunculus import sleep_guard_for_melee
 from .nhmodel.prayer import PrayerModel, rnz_cdf
 from .stats_logger import StatsLogger
 from .strategy import Strategy
@@ -2879,6 +2880,13 @@ class Agent:
                 continue
 
             priority, best_action = max(actions, key=lambda x: x[0]) if actions else None
+
+            if best_action[0] == 'melee' and priority < 25 and not allow_attack_all and not combat.fight_heur.in_gehennom(self):
+                _, dy, dx = best_action
+                guard = sleep_guard_for_melee(self, monsters, (self.blstats.y + dy, self.blstats.x + dx))
+                if guard is not None:
+                    best_action = (guard,)
+                    actions.append((25, best_action))
 
             with self.env.debug_tiles(move_priority_heatmap, color='turbo', is_heatmap=True):
                 actions_str = '|'.join([combat.utils.action_str(self, a) for a in sorted(actions, key=lambda x: x[0])])

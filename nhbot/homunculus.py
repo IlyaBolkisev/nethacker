@@ -17,15 +17,19 @@ def _can_strike(name):
                              for kind, _, dice, sides in attacks)
 
 
-def sleep_guard_action(agent, monsters):
+def sleep_guard_for_melee(agent, monsters, target):
     bl = agent.blstats
     ch = agent.character
     if bl.experience_level >= 7 or len(monsters) < 2 or not ch.is_lawful_dwarven_valkyrie:
         return None
     near = [(y, x, mon) for _, y, x, mon, _ in monsters
             if max(abs(y - bl.y), abs(x - bl.x)) <= 2]
+    on_ward = agent.inventory.engraving_below_me.lower() == 'elbereth'
+    # Create a ward in place of a swing at the sleeper. An attack on either
+    # opponent would also wipe an existing ward, so hold it for that swing.
     sleeper = next(((y, x) for y, x, mon in near if mon.mname == 'homunculus'
-                    and max(abs(y - bl.y), abs(x - bl.x)) == 1), None)
+                    and max(abs(y - bl.y), abs(x - bl.x)) == 1
+                    and (on_ward or (y, x) == target)), None)
     if sleeper is None or ch.prop.blind or ch.prop.hallu or ch.prop.polymorph or agent.in_pit():
         return None
     if ch.intrinsic_sleep_resistance:
@@ -47,7 +51,7 @@ def sleep_guard_action(agent, monsters):
                 max(abs(y - sy), abs(x - sx)) == 1 and agent.current_level().walkable[sy, sx]
                 for sy, sx in agent.neighbors(bl.y, bl.x, shuffle=False)):
             continue
-        if agent.inventory.engraving_below_me.lower() == 'elbereth':
+        if on_ward:
             return 'wait'
         if agent.can_engrave():
             return 'elbereth'

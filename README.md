@@ -1,3 +1,7 @@
+# Guard a selected melee attack against a homunculus
+
+This candidate derives from [the sleep and floating-eye guards](https://github.com/IlyaBolkisev/nethacker/commit/c4ad369946b251de84b3ae13de92406e42103842). The ordinary combat planner first selects one action. A young lawful dwarven Valkyrie facing a homunculus and another damaging opponent considers engraving Elbereth only when that action would be a melee strike at the homunculus. On an intact protective engraving she may hold the ward if a selected strike would wipe it. Movement and ranged attacks follow the ordinary planner.
+
 # Protect the dwarven Valkyrie from sleep bites and floating eyes
 
 This candidate targets the lawful female dwarven Valkyrie and derives from [the ration-reserve bot](https://github.com/IlyaBolkisev/nethacker/tree/baf1b1ca9ea4f5f0ef8187c19024d5d635c08738).

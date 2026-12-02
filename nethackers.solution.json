@@ -1,8 +1,9 @@
 {
   "schema": "nethackers.solution/v1",
-  "name": "val-sleep-and-eye",
+  "name": "val-guard-homunculus-melee",
   "root": ".",
   "parents": [
+    "github.com/IlyaBolkisev/nethacker@c4ad369946b251de84b3ae13de92406e42103842",
     "github.com/IlyaBolkisev/nethacker@baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
     "github.com/tabt/nethacker@72dd9b522e45d91c4cfe28a534079ed9b90e2ea4",
     "github.com/IlyaBolkisev/nethacker@5794a6911f54b4ffa3bb146e6a919196667249f6",
