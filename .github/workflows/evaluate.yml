@@ -1,0 +1,80 @@
+name: Evaluate five identities in the pinned public arena
+on:
+  workflow_dispatch:
+    inputs:
+      objective:
+        type: string
+        required: true
+      mode:
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  map:
+    name: Public map ${{ matrix.seed }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    env:
+      OBJECTIVE: ${{ inputs.objective }}
+      MAP_INDEX: ${{ matrix.seed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run one published trajectory in the pinned arena
+        run: |
+          python -m pip install --quiet 'nethackers==0.37.9'
+          sha=$(cat target-sha)
+          test "$(git rev-parse HEAD^1)" = "$sha"
+          mkdir "$RUNNER_TEMP/solution"
+          git archive "$sha" | tar -x -C "$RUNNER_TEMP/solution"
+          image=$(python -I -c 'from nethackers._image_pins import ARENA_IMAGE; print(ARENA_IMAGE)')
+          docker pull --platform linux/amd64 "$image"
+          python -I multi_eval.py run --solution "$RUNNER_TEMP/solution" --objective "$OBJECTIVE" --seed "$MAP_INDEX" --parallel 2 --output "$RUNNER_TEMP/seed-$MAP_INDEX.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: map-${{ matrix.seed }}
+          path: ${{ runner.temp }}/seed-${{ matrix.seed }}.json
+          if-no-files-found: error
+  assemble:
+    name: Verify and assemble 15 official trajectories
+    needs: map
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      OBJECTIVE: ${{ inputs.objective }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: map-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/maps
+      - name: Recompute digest and merge canonical result rows
+        run: |
+          python -m pip install --quiet 'nethackers==0.37.9'
+          sha=$(cat target-sha)
+          test "$(git rev-parse HEAD^1)" = "$sha"
+          mkdir "$RUNNER_TEMP/solution"
+          git archive "$sha" | tar -x -C "$RUNNER_TEMP/solution"
+          python -I multi_eval.py assemble --solution "$RUNNER_TEMP/solution" --objective "$OBJECTIVE" --shards "$RUNNER_TEMP/maps" --output "$RUNNER_TEMP/eval.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-${{ github.sha }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/eval.json
+          if-no-files-found: error
