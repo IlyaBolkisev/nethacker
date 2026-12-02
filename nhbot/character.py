@@ -298,6 +298,12 @@ class Character:
         # intrinsic telepathy from a floating eye corpse (eat.c cpostfx), lost to sit.c attrcurse: read by
         # jf_config.FEYE_TELE (an extrinsic source -- helm of telepathy, amulet of ESP -- prints nothing and is not seen)
         self.telepathic = False
+        self.intrinsic_sleep_resistance = False
+
+    @property
+    def is_lawful_dwarven_valkyrie(self):
+        return (self.role, self.race, self.alignment, self.gender) == (
+            self.VALKYRIE, self.DWARF, self.LAWFUL, self.FEMALE)
 
     def _track_telepathy(self, msg):
         # eat.c cpostfx TELEPAT: 'You feel a strange mental acuity.' ('in touch with the cosmos.' hallucinating);

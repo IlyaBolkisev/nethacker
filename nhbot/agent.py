@@ -613,6 +613,9 @@ class Agent:
 
         self._is_reading_message_or_popup = False
         self._message_history.append(self.message)
+        # eat.c: corpse intrinsic. pray.c: lawful crowning grants it as well.
+        if 'You feel wide awake.' in self.message or 'The Hand of Elbereth!' in self.message:
+            self.character.intrinsic_sleep_resistance = True
 
         # should_update = True
 
@@ -1822,6 +1825,11 @@ class Agent:
         if jf_config.FEYE_BLIND and not self.character.prop.blind and self._is_floating_eye_at(y, x) and \
                 self._feye_safe_attack(y, x):
             return True
+        if self.character.is_lawful_dwarven_valkyrie and self.character.prop.polymorph and \
+                not self.character.prop.blind and self._is_floating_eye_at(y, x):
+            # A form without hands can fail to put on a blindfold.
+            self.direction('.')
+            return False
         with self.panic_if_position_changes():
             assert self.glyphs[y, x] in G.MONS or self.glyphs[y, x] in G.INVISIBLE_MON or \
                    self.glyphs[y, x] in G.SWALLOW

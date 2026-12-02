@@ -6,6 +6,7 @@ from scipy import signal
 
 from ..glyph import G, MON, Hunger
 from .. import jf_config, utils
+from ..homunculus import sleep_guard_action
 from ..item import Item
 from ..utils import adjacent
 from .monster_utils import is_monster_faster, is_dangerous_monster, \
@@ -491,9 +492,12 @@ def in_gehennom(agent):
 
 
 def elbereth_action(agent, monsters):
-    if agent.inventory.engraving_below_me.lower() == 'elbereth':
-        return []
     if in_gehennom(agent):
+        return []
+    guard = sleep_guard_action(agent, monsters)
+    if guard is not None:
+        return [(25, (guard,))]
+    if agent.inventory.engraving_below_me.lower() == 'elbereth':
         return []
     if not agent.can_engrave():
         return []
@@ -541,6 +545,10 @@ def get_available_actions(agent, monsters):
     for monster in monsters:
         _, y, x, mon, _ = monster
         if adjacent((y, x), (agent.blstats.y, agent.blstats.x)):
+            if mon.mname == 'floating eye' and agent.character.is_lawful_dwarven_valkyrie and \
+                    agent.character.prop.polymorph and not agent.character.prop.blind and \
+                    not (jf_config.FEYE_BLIND and agent._feye_tool() is not None):
+                continue
             priority = melee_monster_priority(agent, monsters, monster)
             priority += elbereth_attack_penalty(agent, monsters, monster)
             if focus_ignorer(agent, mon):

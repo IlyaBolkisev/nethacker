@@ -1,4 +1,13 @@
-# Dwarven Valkyrie pet ration
+# Protect the dwarven Valkyrie from sleep bites and floating eyes
+
+This candidate targets the lawful female dwarven Valkyrie and derives from [the ration-reserve bot](https://github.com/IlyaBolkisev/nethacker/tree/baf1b1ca9ea4f5f0ef8187c19024d5d635c08738).
+
+Before experience level 7, an adjacent homunculus can put the hero to sleep while another hostile monster attacks. The bot considers engraving Elbereth or waiting on an intact engraving when a second nearby monster has a damaging contact attack and a path into melee range. Known sleep resistance, recent missiles, a pit, impaired identification, and enemies that ignore the engraving suppress this action.
+
+In polymorph, the bot avoids attacking a floating eye while sighted unless it can blind itself safely. Ranged actions, other targets and moving away remain available.
+
+## Inherited pet-feeding strategy
+
 
 A NetHack 3.6.6 bot for [NetHackers](https://nethackers.dunnolab.ai/).
 
