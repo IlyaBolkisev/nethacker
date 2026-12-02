@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "baseline": {
+      "commit": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+      "tree": "0e8002934930f17a3a6dfa85984d4885480ee776",
+      "digest": "sha256:21bf45f3ec5af56bc1c15cd8b24d22dde4340904aba351cc13d68697b2fd250b"
+    },
+    "melee": {
+      "commit": "2e44c762b1ab26a61eb5a1f7ceda1b7e108556a2",
+      "tree": "43dfb56045746384cfa996d8e569241c09f9a428",
+      "digest": "sha256:3b2222339bdb5e42135f5dcfc0fdb073f50b9ec9fb77a8119817f7316cf46b57"
+    }
+  },
+  "suite": "diag6114",
+  "groups": [
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6114
+      ]
+    ]
+  ],
+  "validation": {
+    "val-dwa-law-fem": [
+      6114,
+      1
+    ]
+  },
+  "image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+  "cli": "0.37.9"
+}
