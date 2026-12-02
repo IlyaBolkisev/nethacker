@@ -1825,9 +1825,14 @@ class Agent:
                                 self.glyphs.copy())
 
     def melee_attack(self, y, x):
-        if jf_config.FEYE_BLIND and not self.character.prop.blind and self._is_floating_eye_at(y, x) and \
-                self._feye_safe_attack(y, x):
-            return True
+        if not self.character.prop.blind and self._is_floating_eye_at(y, x):
+            if jf_config.FEYE_BLIND and self._feye_safe_attack(y, x):
+                return True
+            # A form with no hands can fail to put on a blindfold. Let one
+            # turn pass and reconsider instead of biting the eye sighted.
+            if self.character.prop.polymorph:
+                self.direction('.')
+                return False
         with self.panic_if_position_changes():
             assert self.glyphs[y, x] in G.MONS or self.glyphs[y, x] in G.INVISIBLE_MON or \
                    self.glyphs[y, x] in G.SWALLOW

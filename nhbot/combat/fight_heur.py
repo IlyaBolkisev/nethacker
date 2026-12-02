@@ -541,6 +541,11 @@ def get_available_actions(agent, monsters):
     for monster in monsters:
         _, y, x, mon, _ = monster
         if adjacent((y, x), (agent.blstats.y, agent.blstats.x)):
+            # The polymorphed hero cannot use the ranged fallback in fire().
+            # Keep approach/retreat and other targets available to fight2.
+            if mon.mname == 'floating eye' and agent.character.prop.polymorph and not agent.character.prop.blind \
+                    and not (jf_config.FEYE_BLIND and agent._feye_tool() is not None):
+                continue
             priority = melee_monster_priority(agent, monsters, monster)
             priority += elbereth_attack_penalty(agent, monsters, monster)
             if focus_ignorer(agent, mon):
