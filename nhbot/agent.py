@@ -3714,6 +3714,81 @@ class Agent:
 
         yield False
 
+    _FORAGE_FOOD_GLYPHS = frozenset(nh.GLYPH_OBJ_OFF + i for i, obj in enumerate(O.objects)
+                                    if obj is not None and obj.name in Inventory.BUY_FOOD_NUTRITION)
+    _FORAGE_CORPSES = frozenset(MON.id_from_name(name) for name in
+                               ('lichen', 'jackal', 'fox', 'sewer rat', 'giant rat', 'newt', 'gecko',
+                                'goblin', 'hobgoblin', 'rothe', 'iguana'))
+
+    @Strategy.wrap
+    def forage_while_weak(self):
+        """On the early floors a Weak Valkyrie can spend her last conscious turns searching walls."""
+        bl = self.blstats
+        prop = self.character.prop
+        if self.character.role != Character.VALKYRIE or bl.depth > 5 or bl.hunger_state < Hunger.WEAK or \
+                prop.polymorph or prop.blind or prop.hallu or self.get_visible_monsters():
+            yield False
+            return
+
+        level = self.current_level()
+        here = (bl.y, bl.x)
+
+        def edible(item, pos):
+            if item.shop_status != Item.NOT_SHOP or item.status == Item.CURSED:
+                return False
+            if item.is_corpse():
+                if item.monster_id not in self._FORAGE_CORPSES or item.count != 1:
+                    return False
+                # A lichen never rots, including one in the pack. Other fresh corpses need a known kill turn.
+                if item.monster_id == MON.id_from_name('lichen'):
+                    return not self.reserve_corpse(item.monster_id)
+                age = level.corpses_to_eat.get(pos, {}).get(item.monster_id)
+                return age is not None and self._is_corpse_editable(item.monster_id, age)
+            return item.is_unambiguous() and item.object.name in Inventory.BUY_FOOD_NUTRITION
+
+        grounded = not self.global_logic.dive.levitating()
+        floor = self.inventory.items_below_me if grounded and not level.shop[here] else ()
+        for items, pos in ((floor, here), (self.inventory.items, None)):
+            for item in items:
+                if edible(item, pos):
+                    yield True
+                    self.log(f'FORAGE Weak: eating {item.text}')
+                    self.inventory.eat(item)
+                    return
+
+        if not grounded:
+            yield False
+            return
+        distance = self.bfs()
+        food_glyph = utils.isin(self.glyphs, self._FORAGE_FOOD_GLYPHS)
+        candidates = ((level.item_count > 0) | food_glyph) & ~level.shop & (distance > 0) & (distance <= 8)
+        targets = []
+        for pos in zip(*candidates.nonzero()):
+            seen_items = level.items[pos]
+            if any(edible(item, pos) for item in seen_items) or (not seen_items and food_glyph[pos]):
+                targets.append(pos)
+        # A fresh body can be visible before we have looked through the items on its square.
+        for pos, corpses in level.corpses_to_eat.items():
+            if not 0 < distance[pos] <= 8 or level.shop[pos] or level.items[pos]:
+                continue
+            mid = int(self.glyphs[pos]) - nh.GLYPH_BODY_OFF
+            if mid in self._FORAGE_CORPSES and mid in corpses and self._is_corpse_editable(mid, corpses[mid]):
+                targets.append(pos)
+        if not targets:
+            yield False
+            return
+
+        target = min(targets, key=lambda pos: (distance[pos], pos))
+        yield True
+        self.log(f'FORAGE Weak: walking to food at {target}')
+        self.go_to(*target, callback=lambda: bool(self.get_visible_monsters()))
+        if (self.blstats.y, self.blstats.x) == target and self.current_level() is level and not level.shop[target] and \
+                not self.get_visible_monsters() and not self.global_logic.dive.levitating():
+            for item in self.inventory.items_below_me:
+                if edible(item, target):
+                    self.inventory.eat(item)
+                    return
+
     @utils.debug_log('eat_from_inventory')
     @Strategy.wrap
     def eat_from_inventory(self):

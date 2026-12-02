@@ -998,6 +998,7 @@ class GlobalLogic:
                 self.agent.align_prayer().every(25),
             ])
             .preempt(self.agent, [
+                self.agent.forage_while_weak(),
                 # LIZARD_KEEP: the stoning cure, before the eaters look at the corpse
                 self.agent.keep_lizard().condition(lambda: jf_config.LIZARD_KEEP),
                 self.agent.eat_corpses_from_ground(only_below_me=True).condition(lambda: self.agent.blstats.hunger_state >= Hunger.NOT_HUNGRY),
