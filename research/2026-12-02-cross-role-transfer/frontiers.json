@@ -1,0 +1,1279 @@
+{
+  "sources": {
+    "public": {
+      "url": "https://nethackers.dunnolab.ai/elites?scope=generalist&tier=self-reported",
+      "generated_at": "2026-12-02T09:16:20.779580+00:00"
+    },
+    "private": {
+      "url": "https://nethackers.dunnolab.ai/elites?scope=generalist&tier=verified",
+      "generated_at": "2026-12-02T09:16:28.849669+00:00"
+    }
+  },
+  "definitions": {
+    "role_mean_frontier": "unweighted mean of the per-identity best mean progress, which may come from different programs",
+    "identity_score": "mean progress on 15 canonical trajectories for that tier"
+  },
+  "roles": {
+    "arc": {
+      "identities": 8,
+      "public_mean_frontier": 0.5528244407893296,
+      "public_weakest": "arc-gno-neu-fem",
+      "private_mean_frontier": 0.4741210312453946,
+      "private_weakest": "arc-gno-neu-fem"
+    },
+    "bar": {
+      "identities": 6,
+      "public_mean_frontier": 0.639214722737539,
+      "public_weakest": "bar-hum-cha-mal",
+      "private_mean_frontier": 0.4976585137806609,
+      "private_weakest": "bar-hum-neu-mal"
+    },
+    "cav": {
+      "identities": 8,
+      "public_mean_frontier": 0.5557527514215991,
+      "public_weakest": "cav-hum-neu-fem",
+      "private_mean_frontier": 0.4481400134870793,
+      "private_weakest": "cav-hum-law-fem"
+    },
+    "hea": {
+      "identities": 4,
+      "public_mean_frontier": 0.5878456413471235,
+      "public_weakest": "hea-gno-neu-fem",
+      "private_mean_frontier": 0.2779719574303598,
+      "private_weakest": "hea-gno-neu-fem"
+    },
+    "kni": {
+      "identities": 2,
+      "public_mean_frontier": 0.6561244183389425,
+      "public_weakest": "kni-hum-law-mal",
+      "private_mean_frontier": 0.4236292332979893,
+      "private_weakest": "kni-hum-law-mal"
+    },
+    "mon": {
+      "identities": 6,
+      "public_mean_frontier": 0.6254843135646881,
+      "public_weakest": "mon-hum-law-mal",
+      "private_mean_frontier": 0.48939798677955404,
+      "private_weakest": "mon-hum-neu-fem"
+    },
+    "pri": {
+      "identities": 8,
+      "public_mean_frontier": 0.6461528892871063,
+      "public_weakest": "pri-hum-neu-fem",
+      "private_mean_frontier": 0.4202396030597144,
+      "private_weakest": "pri-hum-law-mal"
+    },
+    "ran": {
+      "identities": 10,
+      "public_mean_frontier": 0.5909008769541088,
+      "public_weakest": "ran-hum-neu-fem",
+      "private_mean_frontier": 0.42664581187926065,
+      "private_weakest": "ran-hum-neu-mal"
+    },
+    "rog": {
+      "identities": 4,
+      "public_mean_frontier": 0.6831661640338288,
+      "public_weakest": "rog-orc-cha-fem",
+      "private_mean_frontier": 0.3376652339688496,
+      "private_weakest": "rog-hum-cha-fem"
+    },
+    "sam": {
+      "identities": 2,
+      "public_mean_frontier": 0.6217407673518611,
+      "public_weakest": "sam-hum-law-mal",
+      "private_mean_frontier": 0.44535721306328063,
+      "private_weakest": "sam-hum-law-mal"
+    },
+    "tou": {
+      "identities": 2,
+      "public_mean_frontier": 0.6203615376575974,
+      "public_weakest": "tou-hum-neu-fem",
+      "private_mean_frontier": 0.3188673877362862,
+      "private_weakest": "tou-hum-neu-mal"
+    },
+    "val": {
+      "identities": 3,
+      "public_mean_frontier": 0.5863640118234384,
+      "public_weakest": "val-hum-neu-fem",
+      "private_mean_frontier": 0.5026899971653984,
+      "private_weakest": "val-dwa-law-fem"
+    },
+    "wiz": {
+      "identities": 10,
+      "public_mean_frontier": 0.5966218962174863,
+      "public_weakest": "wiz-gno-neu-fem",
+      "private_mean_frontier": 0.3779480640909525,
+      "private_weakest": "wiz-orc-cha-mal"
+    }
+  },
+  "identities": {
+    "arc-dwa-law-fem": {
+      "public": {
+        "score": 0.5417526812297294,
+        "sha": "e697810437986a1d1bd6d3fb99c3fba611b390f5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_4de61a2098b8253696fbb25d931df7c4"
+      },
+      "private": {
+        "score": 0.5176822070149333,
+        "sha": "28c3cc63a6e30864e820c8eeb594346f0f947ed1",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_da91db8e8028ac396b0f4c546bac2e87"
+      }
+    },
+    "arc-dwa-law-mal": {
+      "public": {
+        "score": 0.5555417355161268,
+        "sha": "c2f10ec03662487de04aae817d9dcc835f8e5354",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_51b6a1986dbab5715212afc971ed997d"
+      },
+      "private": {
+        "score": 0.5315906986310311,
+        "sha": "28c3cc63a6e30864e820c8eeb594346f0f947ed1",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_da91db8e8028ac396b0f4c546bac2e87"
+      }
+    },
+    "arc-gno-neu-fem": {
+      "public": {
+        "score": 0.4786671170546357,
+        "sha": "fb25f2f3a9426a2b7a22596a09ff7f5326288c49",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_a3c35f07c7b90169d696d5917056096f"
+      },
+      "private": {
+        "score": 0.44346228263671433,
+        "sha": "b95ef4080a0b18ab4957cb393c310c594c544204",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_4421ab8e1d5d4a07c11c5484fcc7272e"
+      }
+    },
+    "arc-gno-neu-mal": {
+      "public": {
+        "score": 0.5451161726936908,
+        "sha": "87e19f4e10b5274179cec3003afcefd39beb8a51",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_fc0fc10fdd41fc849fa0d22a3e47f899"
+      },
+      "private": {
+        "score": 0.4543485071853654,
+        "sha": "cf94bf8e3147793ba824ab7263657ad13eb2aee6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_1123e90ac558e21cbeea2a6ed12fd26c"
+      }
+    },
+    "arc-hum-law-fem": {
+      "public": {
+        "score": 0.5649584611557479,
+        "sha": "87e19f4e10b5274179cec3003afcefd39beb8a51",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_fc0fc10fdd41fc849fa0d22a3e47f899"
+      },
+      "private": {
+        "score": 0.49266383892862037,
+        "sha": "a4809b37778047c47efb311a29e673ed2045d610",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_c4387d6708847f9beb2810c19e8d53ac"
+      }
+    },
+    "arc-hum-law-mal": {
+      "public": {
+        "score": 0.5771441395885167,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.4630310814250334,
+        "sha": "4f803662c2608bf8d165175ab771cae77006e35b",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_4f527034ef93d475811b65e35ade10cd"
+      }
+    },
+    "arc-hum-neu-fem": {
+      "public": {
+        "score": 0.5845333161768818,
+        "sha": "dd6fad80a2881b82ef4f5d450dd9c99027e041a2",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_99db6d1eca31abd662cd93dcf358a480"
+      },
+      "private": {
+        "score": 0.4465295103464806,
+        "sha": "0013e4fee1088f915a5208471e52c835ab260ddb",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_6272e10f42ff013ae48a90f459167a88"
+      }
+    },
+    "arc-hum-neu-mal": {
+      "public": {
+        "score": 0.5748819028993075,
+        "sha": "265500166ee5f1e6c44bb65ef416aaceecdfbfdf",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_ec5a7673b5cbab844379097783d6ca44"
+      },
+      "private": {
+        "score": 0.4436601237949784,
+        "sha": "0013e4fee1088f915a5208471e52c835ab260ddb",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_6272e10f42ff013ae48a90f459167a88"
+      }
+    },
+    "bar-hum-cha-fem": {
+      "public": {
+        "score": 0.653620523283683,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.5023029201168427,
+        "sha": "f0156944b9de8239f04beaa63cbb0bb6696ac95b",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e5d8217b8f3001d874649a851c8c5565"
+      }
+    },
+    "bar-hum-cha-mal": {
+      "public": {
+        "score": 0.5845981630040492,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.4901587176714149,
+        "sha": "5723e0a131fefd0f747585192e17538dc981f606",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_614e8f6067958618cebda15fee6bd2a6"
+      }
+    },
+    "bar-hum-neu-fem": {
+      "public": {
+        "score": 0.6493827830678714,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      },
+      "private": {
+        "score": 0.5018958774317052,
+        "sha": "9f29f07d26a997e437eb07fc2e507e2cb4e16da3",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_25d29e95d29a78e93d6f7db74daa32c1"
+      }
+    },
+    "bar-hum-neu-mal": {
+      "public": {
+        "score": 0.6580653579632167,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      },
+      "private": {
+        "score": 0.46938203184438504,
+        "sha": "5723e0a131fefd0f747585192e17538dc981f606",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_614e8f6067958618cebda15fee6bd2a6"
+      }
+    },
+    "bar-orc-cha-fem": {
+      "public": {
+        "score": 0.6406305533217965,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.5115973355077611,
+        "sha": "1ac08074f426c0ea0f104ce4aa17aba40156efd2",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_a81c23d1c78fc8db43144be9cb64ec9d"
+      }
+    },
+    "bar-orc-cha-mal": {
+      "public": {
+        "score": 0.6489909557846167,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.5106142001118565,
+        "sha": "7d9c03a835a34186786584cb47c6034300440242",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_107dfafca81a4c4b10286a700e7025fb"
+      }
+    },
+    "cav-dwa-law-fem": {
+      "public": {
+        "score": 0.5207696903627985,
+        "sha": "ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94",
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "owner": "IlyaBolkisev",
+        "program_id": "prog_bd94255f9f883c549f506aefc564ab09"
+      },
+      "private": {
+        "score": 0.47042793663675053,
+        "sha": "71335bf6953b5fd3b792b5d7677ece3da5e6ae8a",
+        "repo": "github.com/zarutskiysy/nethack",
+        "owner": "zarutskiysy",
+        "program_id": "prog_45eb67a0bf0b3492d98c7c539716f280"
+      }
+    },
+    "cav-dwa-law-mal": {
+      "public": {
+        "score": 0.5097290558921118,
+        "sha": "7c48d836376ea0e73049257167040cfa6958453e",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_7e92a3bf036392a1546a21f4f731fc8a"
+      },
+      "private": {
+        "score": 0.4854325177372381,
+        "sha": "71335bf6953b5fd3b792b5d7677ece3da5e6ae8a",
+        "repo": "github.com/zarutskiysy/nethack",
+        "owner": "zarutskiysy",
+        "program_id": "prog_45eb67a0bf0b3492d98c7c539716f280"
+      }
+    },
+    "cav-gno-neu-fem": {
+      "public": {
+        "score": 0.5855177309576443,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      },
+      "private": {
+        "score": 0.45633866355373587,
+        "sha": "757ca422045c5daebdef23efa35a92c3601b7295",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8c3a6a98d0dc37139fbde652dc7e9e95"
+      }
+    },
+    "cav-gno-neu-mal": {
+      "public": {
+        "score": 0.5737139588676928,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      },
+      "private": {
+        "score": 0.44018651490183797,
+        "sha": "cc55c49adca9b09c0309e5e94c3af305e1a615aa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_58a08984e12f119333c6de9f72b0ac1f"
+      }
+    },
+    "cav-hum-law-fem": {
+      "public": {
+        "score": 0.5685836542076816,
+        "sha": "265500166ee5f1e6c44bb65ef416aaceecdfbfdf",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_ec5a7673b5cbab844379097783d6ca44"
+      },
+      "private": {
+        "score": 0.4103482581652684,
+        "sha": "2ca29665827c687c45f89cd36c39a8a7b9e6016f",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d9e67f45217429da1ac1a022b1d5702f"
+      }
+    },
+    "cav-hum-law-mal": {
+      "public": {
+        "score": 0.6065195565344278,
+        "sha": "87e19f4e10b5274179cec3003afcefd39beb8a51",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_fc0fc10fdd41fc849fa0d22a3e47f899"
+      },
+      "private": {
+        "score": 0.41178999924655263,
+        "sha": "2ca29665827c687c45f89cd36c39a8a7b9e6016f",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d9e67f45217429da1ac1a022b1d5702f"
+      }
+    },
+    "cav-hum-neu-fem": {
+      "public": {
+        "score": 0.5082572092910943,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.4407060319447433,
+        "sha": "4d404c7e36bf7ff916f56813b83af7984b131584",
+        "repo": "github.com/vltrifonov/nethackers-bots",
+        "owner": "vltrifonov",
+        "program_id": "prog_c4c4c8dabefd6beadcb139f5748ea626"
+      }
+    },
+    "cav-hum-neu-mal": {
+      "public": {
+        "score": 0.5729311552593411,
+        "sha": "691d23d5db6807e385ea062c25fb14e1fd0d827b",
+        "repo": "github.com/vltrifonov/nethackers-bots",
+        "owner": "vltrifonov",
+        "program_id": "prog_7f262283c00fd67c70f499f8f9cdef61"
+      },
+      "private": {
+        "score": 0.4698901857105076,
+        "sha": "bbc1fc33d545eccc7ce84eaa0b985b506a1439d7",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_5f058de27fba889f7c65b884e1a16478"
+      }
+    },
+    "hea-gno-neu-fem": {
+      "public": {
+        "score": 0.5589701620837718,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.2617228970568608,
+        "sha": "bb7def3548dcb618066c2c92b8bc3335631aaee1",
+        "repo": "github.com/zarutskiysy/nethack",
+        "owner": "zarutskiysy",
+        "program_id": "prog_a613fecbf51ca0c96312318c251eaac0"
+      }
+    },
+    "hea-gno-neu-mal": {
+      "public": {
+        "score": 0.567967256389808,
+        "sha": "f7727559c854f228e488ece2850412c785350644",
+        "repo": "github.com/vltrifonov/nethackers-bots",
+        "owner": "vltrifonov",
+        "program_id": "prog_f7979c65b3b829428f2835feae36fe7a"
+      },
+      "private": {
+        "score": 0.2746605653943707,
+        "sha": "9c1cc902b6d9d88e6a14e0c9e5dc7494d9882bcd",
+        "repo": "github.com/zarutskiysy/nethack",
+        "owner": "zarutskiysy",
+        "program_id": "prog_712a14ce2673fc28b80cc850febe3c39"
+      }
+    },
+    "hea-hum-neu-fem": {
+      "public": {
+        "score": 0.612222573457457,
+        "sha": "dfcbb8f20d92c74ed0687c65cffb1e3d77ba9ac5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8d94ba8047192c6185bc04d80d04b945"
+      },
+      "private": {
+        "score": 0.31063773774847653,
+        "sha": "73f879402f830f2c76e0c58691b19b4611941412",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_b62c4491e987a87e102aa13a15d6ccb2"
+      }
+    },
+    "hea-hum-neu-mal": {
+      "public": {
+        "score": 0.612222573457457,
+        "sha": "dfcbb8f20d92c74ed0687c65cffb1e3d77ba9ac5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8d94ba8047192c6185bc04d80d04b945"
+      },
+      "private": {
+        "score": 0.2648666295217311,
+        "sha": "3e64892a95c530d49010ffe4f7ed3a24bbbcae68",
+        "repo": "github.com/DT6A/nethacker",
+        "owner": "DT6A",
+        "program_id": "prog_a17244232c7e5d3c95bd557f53c83e73"
+      }
+    },
+    "kni-hum-law-fem": {
+      "public": {
+        "score": 0.6615673665054846,
+        "sha": "c2c8790dc12c9c45402421373f8c79c9383dfc78",
+        "repo": "github.com/vltrifonov/nethackers-bots",
+        "owner": "vltrifonov",
+        "program_id": "prog_7548afca0ab7a0b8c047900777b8d507"
+      },
+      "private": {
+        "score": 0.4243190266606197,
+        "sha": "2015a1a49e65e67797a1233dc7984e0643ab1b49",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_1a03f8968b61f9c0517a204ade746064"
+      }
+    },
+    "kni-hum-law-mal": {
+      "public": {
+        "score": 0.6506814701724004,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.4229394399353588,
+        "sha": "0c493005b8206bcb3255168df373e13e32e2c4c9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_4e6df31076e122b2b1c47e6a227346a6"
+      }
+    },
+    "mon-hum-cha-fem": {
+      "public": {
+        "score": 0.6933687645649868,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.49391422370766863,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      }
+    },
+    "mon-hum-cha-mal": {
+      "public": {
+        "score": 0.6714256939262124,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.4822751336630596,
+        "sha": "3ae9442e89055d42809ab7398c9b95edaae3a5e0",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_f0478e79bc7b1230b6f0101875940581"
+      }
+    },
+    "mon-hum-law-fem": {
+      "public": {
+        "score": 0.5734675691087503,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.4861133704593138,
+        "sha": "d94c0c3549c9e26964e708b89ffc55cc9259395f",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_5d94152c9b9bffa46a7269c6b59fef51"
+      }
+    },
+    "mon-hum-law-mal": {
+      "public": {
+        "score": 0.5679124996135674,
+        "sha": "dd6fad80a2881b82ef4f5d450dd9c99027e041a2",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_99db6d1eca31abd662cd93dcf358a480"
+      },
+      "private": {
+        "score": 0.4783586319322725,
+        "sha": "e8c49fe71d2e7edbf431608d790ff38a2d231157",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e4488e06f264f8a080e2cae7aceaa05d"
+      }
+    },
+    "mon-hum-neu-fem": {
+      "public": {
+        "score": 0.6344796427780232,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.4768888437960727,
+        "sha": "81ccb4350f831245b02ab586caa2720938f27723",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8da5beb8a1cb8ea172b82604958d0001"
+      }
+    },
+    "mon-hum-neu-mal": {
+      "public": {
+        "score": 0.612251711396589,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.518837717118937,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      }
+    },
+    "pri-elf-cha-fem": {
+      "public": {
+        "score": 0.6805693193994613,
+        "sha": "87e19f4e10b5274179cec3003afcefd39beb8a51",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_fc0fc10fdd41fc849fa0d22a3e47f899"
+      },
+      "private": {
+        "score": 0.44883462268010976,
+        "sha": "9f208c742776b3946230f6d6bd1e9e77209cdd6f",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_c8c4985cd12e66bbba5a86618fc69c8d"
+      }
+    },
+    "pri-elf-cha-mal": {
+      "public": {
+        "score": 0.6565199552775195,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.46354831319499207,
+        "sha": "9f208c742776b3946230f6d6bd1e9e77209cdd6f",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_c8c4985cd12e66bbba5a86618fc69c8d"
+      }
+    },
+    "pri-hum-cha-fem": {
+      "public": {
+        "score": 0.6626532700179059,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.4161902501538801,
+        "sha": "31f5ecdf3bf2885059f9669dbe0fcb4f699dda2b",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_b8def958168450a0997324bb757bd648"
+      }
+    },
+    "pri-hum-cha-mal": {
+      "public": {
+        "score": 0.6626532700179059,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.4069964975340211,
+        "sha": "92a3537392fb2a224cad9199cce4e1490c0838ce",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_7f3176dd11bf2a224e00bd9c69ff79ee"
+      }
+    },
+    "pri-hum-law-fem": {
+      "public": {
+        "score": 0.6009570189652932,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.3987898532986633,
+        "sha": "483aa1ab21ddd638864542362f9e6c96ff46704a",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_9f1f31bf6d9a796622c83a2244d9df80"
+      }
+    },
+    "pri-hum-law-mal": {
+      "public": {
+        "score": 0.6746110831283458,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.3846850040178612,
+        "sha": "6fad73e39494cb242c0ea5c40422e8710e530c13",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_90f95d1cdac223c2866eb8fe404f7679"
+      }
+    },
+    "pri-hum-neu-fem": {
+      "public": {
+        "score": 0.5923993431945701,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      },
+      "private": {
+        "score": 0.4118678673782419,
+        "sha": "c6dd15b4057d75e559c5fbb93b9ab953bb538f01",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_55b6c929758b63fd0076968d35f49154"
+      }
+    },
+    "pri-hum-neu-mal": {
+      "public": {
+        "score": 0.6388598542958489,
+        "sha": "dd6fad80a2881b82ef4f5d450dd9c99027e041a2",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_99db6d1eca31abd662cd93dcf358a480"
+      },
+      "private": {
+        "score": 0.43100441621994595,
+        "sha": "7323739b8c17b3bac676b7bd18a55766e7a38d39",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_5bd5c49cccc2c931adf28a73f70d397e"
+      }
+    },
+    "ran-elf-cha-fem": {
+      "public": {
+        "score": 0.6224200991130182,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.4355814071826752,
+        "sha": "2ca29665827c687c45f89cd36c39a8a7b9e6016f",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d9e67f45217429da1ac1a022b1d5702f"
+      }
+    },
+    "ran-elf-cha-mal": {
+      "public": {
+        "score": 0.5826621183485347,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.45230132697039155,
+        "sha": "19a4f841ce8448acb181ab5aebf2950aa2b38299",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_13d7b7da131137384eb5f4eb6817009e"
+      }
+    },
+    "ran-gno-neu-fem": {
+      "public": {
+        "score": 0.5557052570425962,
+        "sha": "dfcbb8f20d92c74ed0687c65cffb1e3d77ba9ac5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8d94ba8047192c6185bc04d80d04b945"
+      },
+      "private": {
+        "score": 0.42689316961387863,
+        "sha": "ed8cb3b443b60e9401bcda016649a113dbac9519",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_0f03fe40e4af6f21f41cf5389924755a"
+      }
+    },
+    "ran-gno-neu-mal": {
+      "public": {
+        "score": 0.6217674804393225,
+        "sha": "dfcbb8f20d92c74ed0687c65cffb1e3d77ba9ac5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8d94ba8047192c6185bc04d80d04b945"
+      },
+      "private": {
+        "score": 0.43005904513817655,
+        "sha": "07dddd9ebbb7ff8b64c33afb830eb5fcc8394977",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_db36fd1df6315d6701984baed010c1cf"
+      }
+    },
+    "ran-hum-cha-fem": {
+      "public": {
+        "score": 0.6084956188859274,
+        "sha": "dd6fad80a2881b82ef4f5d450dd9c99027e041a2",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_99db6d1eca31abd662cd93dcf358a480"
+      },
+      "private": {
+        "score": 0.45445314570551587,
+        "sha": "9b2fa5ded05c24e4b712036c40286ac9c46a577a",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_922fdd28b35bacd5b99580c998f025dc"
+      }
+    },
+    "ran-hum-cha-mal": {
+      "public": {
+        "score": 0.5681051636854252,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      },
+      "private": {
+        "score": 0.42768225400806714,
+        "sha": "20c9f08f75e0a6189f7ca0028e7caf37e48adbec",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_0974430feb320db465e73ebe32d9d10c"
+      }
+    },
+    "ran-hum-neu-fem": {
+      "public": {
+        "score": 0.5404706411571435,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.39944082729585745,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      }
+    },
+    "ran-hum-neu-mal": {
+      "public": {
+        "score": 0.5431629243389602,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.3967485441140407,
+        "sha": "582b815773b040eb09ce4b88698dbd91d765cef9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8054be18753b3886cbb4c27c7e760c59"
+      }
+    },
+    "ran-orc-cha-fem": {
+      "public": {
+        "score": 0.6387618757493843,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.4275966862059116,
+        "sha": "20c9f08f75e0a6189f7ca0028e7caf37e48adbec",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_0974430feb320db465e73ebe32d9d10c"
+      }
+    },
+    "ran-orc-cha-mal": {
+      "public": {
+        "score": 0.6274575907807755,
+        "sha": "67491625b4f93715348b98f17c35caeafa1daf0c",
+        "repo": "github.com/vltrifonov/nethackers-bots",
+        "owner": "vltrifonov",
+        "program_id": "prog_56e41636f24d059d540cd90be0a5b72b"
+      },
+      "private": {
+        "score": 0.4157017125580918,
+        "sha": "2ffd1fda1a87e791f3a07897f83dcc0bdfc78757",
+        "repo": "github.com/dalibra/nethacker",
+        "owner": "dalibra",
+        "program_id": "prog_4ee12a0af288e18cd289332189665252"
+      }
+    },
+    "rog-hum-cha-fem": {
+      "public": {
+        "score": 0.7055505958570077,
+        "sha": "dfcbb8f20d92c74ed0687c65cffb1e3d77ba9ac5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8d94ba8047192c6185bc04d80d04b945"
+      },
+      "private": {
+        "score": 0.3075426248226441,
+        "sha": "224f51475811a32e76dbb3110d106a6a3d819f4d",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_c202cc0bc6c00a0c5a1a35809cd5c463"
+      }
+    },
+    "rog-hum-cha-mal": {
+      "public": {
+        "score": 0.7223798785075262,
+        "sha": "dfcbb8f20d92c74ed0687c65cffb1e3d77ba9ac5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8d94ba8047192c6185bc04d80d04b945"
+      },
+      "private": {
+        "score": 0.32000609314068357,
+        "sha": "224f51475811a32e76dbb3110d106a6a3d819f4d",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_c202cc0bc6c00a0c5a1a35809cd5c463"
+      }
+    },
+    "rog-orc-cha-fem": {
+      "public": {
+        "score": 0.6518901226033059,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.35444208646722414,
+        "sha": "a92f14277397d4d9140814ce7809a55092d7c143",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_86c6733f40fd753961120098ef35e393"
+      }
+    },
+    "rog-orc-cha-mal": {
+      "public": {
+        "score": 0.6528440591674752,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.3686701314448467,
+        "sha": "cb3f65975c21784eba32eed94fd4df0fed2736e5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_28becd3aefb9bfe67b44d5ad0b1d5c7a"
+      }
+    },
+    "sam-hum-law-fem": {
+      "public": {
+        "score": 0.6469338393915245,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.45171732843774287,
+        "sha": "e3994d8d7e0c27a10a0cb9976161b8cb75d22b1c",
+        "repo": "github.com/sir-timio/nethacker",
+        "owner": "sir-timio",
+        "program_id": "prog_058a0ccf30f5eaf19245c13204e49e11"
+      }
+    },
+    "sam-hum-law-mal": {
+      "public": {
+        "score": 0.5965476953121979,
+        "sha": "dfcbb8f20d92c74ed0687c65cffb1e3d77ba9ac5",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_8d94ba8047192c6185bc04d80d04b945"
+      },
+      "private": {
+        "score": 0.4389970976888184,
+        "sha": "69503b63935eb49b7dc5f778757d19448f4478a7",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_277860fcb2b676bd19b867a00ead4d10"
+      }
+    },
+    "tou-hum-neu-fem": {
+      "public": {
+        "score": 0.6203615376575974,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.32970153350223785,
+        "sha": "819c856ccd780fcd342e78052ef613cf97a45cbe",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_1185f729afa4ee89fcbd5db1ab8e51a5"
+      }
+    },
+    "tou-hum-neu-mal": {
+      "public": {
+        "score": 0.6203615376575974,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.30803324197033455,
+        "sha": "e3994d8d7e0c27a10a0cb9976161b8cb75d22b1c",
+        "repo": "github.com/sir-timio/nethacker",
+        "owner": "sir-timio",
+        "program_id": "prog_058a0ccf30f5eaf19245c13204e49e11"
+      }
+    },
+    "val-dwa-law-fem": {
+      "public": {
+        "score": 0.6009186422787637,
+        "sha": "e896a8822591427851b6e15323ef2688be5d210e",
+        "repo": "github.com/Atlantic83/nethacker",
+        "owner": "Atlantic83",
+        "program_id": "prog_e2677ca6f5a543ae13336b2a2dada62c"
+      },
+      "private": {
+        "score": 0.49818677560136293,
+        "sha": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "owner": "IlyaBolkisev",
+        "program_id": "prog_bdbb7e11644fca2824f656e6623edd61"
+      }
+    },
+    "val-hum-law-fem": {
+      "public": {
+        "score": 0.5908490065569784,
+        "sha": "774ccfe44eb19268a0024d83411b8f5688e74bb9",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61"
+      },
+      "private": {
+        "score": 0.5020565243411333,
+        "sha": "d4122dd1d08856186d239caf213f61e540095516",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_9fa27b54ee81829861560d769f2b8abb"
+      }
+    },
+    "val-hum-neu-fem": {
+      "public": {
+        "score": 0.5673243866345733,
+        "sha": "550902bc99d24799c0881641b2b91e0b0fcc7dc9",
+        "repo": "github.com/Atlantic83/nethacker",
+        "owner": "Atlantic83",
+        "program_id": "prog_18b5b311dbfb7bd452164815e63b2903"
+      },
+      "private": {
+        "score": 0.5078266915536991,
+        "sha": "20d64942eb05d4d144f84639548315afc0789004",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_fc74b28bf3234d53a9a6b193e83bd5cb"
+      }
+    },
+    "wiz-elf-cha-fem": {
+      "public": {
+        "score": 0.6411714316826992,
+        "sha": "87e19f4e10b5274179cec3003afcefd39beb8a51",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_fc0fc10fdd41fc849fa0d22a3e47f899"
+      },
+      "private": {
+        "score": 0.4124609999843567,
+        "sha": "b86fc9c244fb28502ffe82c9c646fd59ef0370da",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_26280344e557c2f79500d0f73287794d"
+      }
+    },
+    "wiz-elf-cha-mal": {
+      "public": {
+        "score": 0.6411714316826992,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.4491814319712683,
+        "sha": "b86fc9c244fb28502ffe82c9c646fd59ef0370da",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_26280344e557c2f79500d0f73287794d"
+      }
+    },
+    "wiz-gno-neu-fem": {
+      "public": {
+        "score": 0.554998698812952,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.34764056931464155,
+        "sha": "dbfbe69aec52b737a9ad874e399182d9b36a1145",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_64ce3cae838d4f532b2f870b9771df39"
+      }
+    },
+    "wiz-gno-neu-mal": {
+      "public": {
+        "score": 0.5668372554321449,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.34764056931464155,
+        "sha": "dbfbe69aec52b737a9ad874e399182d9b36a1145",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_64ce3cae838d4f532b2f870b9771df39"
+      }
+    },
+    "wiz-hum-cha-fem": {
+      "public": {
+        "score": 0.5628451244146447,
+        "sha": "079d8d5d45ffd8f47e21be91e22684034a4f69ff",
+        "repo": "github.com/vltrifonov/nethackers-bots",
+        "owner": "vltrifonov",
+        "program_id": "prog_6f8935d329f5e93eb06d3af02328710d"
+      },
+      "private": {
+        "score": 0.35901855064202176,
+        "sha": "e8ff9e6ae34556ea192a069d84b3d3eb33cd6e66",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_ec157ac104f27a7a332f469f392ae4b1"
+      }
+    },
+    "wiz-hum-cha-mal": {
+      "public": {
+        "score": 0.5628451244146447,
+        "sha": "079d8d5d45ffd8f47e21be91e22684034a4f69ff",
+        "repo": "github.com/vltrifonov/nethackers-bots",
+        "owner": "vltrifonov",
+        "program_id": "prog_6f8935d329f5e93eb06d3af02328710d"
+      },
+      "private": {
+        "score": 0.35901855064202176,
+        "sha": "e8ff9e6ae34556ea192a069d84b3d3eb33cd6e66",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_ec157ac104f27a7a332f469f392ae4b1"
+      }
+    },
+    "wiz-hum-neu-fem": {
+      "public": {
+        "score": 0.606415168122944,
+        "sha": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_e40ea42c8f157709f54142739475f88f"
+      },
+      "private": {
+        "score": 0.4152844061360407,
+        "sha": "711185086dbc154f671e4a6f43952eaf162b773c",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_cebd653106bfc76cd22862ad2a496d20"
+      }
+    },
+    "wiz-hum-neu-mal": {
+      "public": {
+        "score": 0.6055553310060137,
+        "sha": "5c3d8b62ac3a3b91f467f271c5547cb17fb581af",
+        "repo": "github.com/vltrifonov/nethackers-bots",
+        "owner": "vltrifonov",
+        "program_id": "prog_9fa4e21d270888aaf15e26264eca91ff"
+      },
+      "private": {
+        "score": 0.3772718522006706,
+        "sha": "711185086dbc154f671e4a6f43952eaf162b773c",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_cebd653106bfc76cd22862ad2a496d20"
+      }
+    },
+    "wiz-orc-cha-fem": {
+      "public": {
+        "score": 0.6003224463582296,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.36560968799209653,
+        "sha": "b86fc9c244fb28502ffe82c9c646fd59ef0370da",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_26280344e557c2f79500d0f73287794d"
+      }
+    },
+    "wiz-orc-cha-mal": {
+      "public": {
+        "score": 0.6240569502478905,
+        "sha": "7641d25f85e0ade42bbf3f96d35f93ed00e7dafa",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_d355e2d197070a957073d679832b8ba6"
+      },
+      "private": {
+        "score": 0.3463540227117656,
+        "sha": "f9ce45c4e3f4afbbc024ae6ad4063ce8e37bc642",
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "owner": "daglar-dragomirov",
+        "program_id": "prog_0d3fa079a23e1fcdbfd1c925caccafe4"
+      }
+    }
+  }
+}

@@ -1,0 +1,1357 @@
+{
+  "arc-gno-neu-fem": {
+    "public": {
+      "be9cdf4": {
+        "mean": 0.47198385857848985,
+        "ascensions": 0,
+        "max_depth": 29,
+        "per_seed": [
+          {
+            "seed": 0,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 7506,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 1,
+            "depth": 28,
+            "progress": 0.6015648510382184,
+            "turns": 4807,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 2,
+            "depth": 29,
+            "progress": 0.6465049415992812,
+            "turns": 5726,
+            "cause": "killed by an ogre king"
+          },
+          {
+            "seed": 3,
+            "depth": 28,
+            "progress": 0.7232124894378948,
+            "turns": 6738,
+            "cause": "killed by invisible Juiblex"
+          },
+          {
+            "seed": 4,
+            "depth": 26,
+            "progress": 0.5067605633802816,
+            "turns": 4610,
+            "cause": "drowned in deep water"
+          },
+          {
+            "seed": 5,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 7861,
+            "cause": "killed by a cobra"
+          },
+          {
+            "seed": 6,
+            "depth": 21,
+            "progress": 0.39293747679675045,
+            "turns": 4465,
+            "cause": "killed by an elf-lord"
+          },
+          {
+            "seed": 7,
+            "depth": 19,
+            "progress": 0.7929718875502008,
+            "turns": 3647,
+            "cause": "killed by an ice devil"
+          },
+          {
+            "seed": 8,
+            "depth": 15,
+            "progress": 0.30881240110986263,
+            "turns": 5488,
+            "cause": "killed by a Woodland-elf"
+          },
+          {
+            "seed": 9,
+            "depth": 16,
+            "progress": 0.3249071349317381,
+            "turns": 3104,
+            "cause": "killed by an electric eel"
+          },
+          {
+            "seed": 10,
+            "depth": 24,
+            "progress": 0.445181408701678,
+            "turns": 6865,
+            "cause": "killed by a python"
+          },
+          {
+            "seed": 11,
+            "depth": 14,
+            "progress": 0.29247245425293333,
+            "turns": 2038,
+            "cause": "killed by a Green-elf"
+          },
+          {
+            "seed": 12,
+            "depth": 1,
+            "progress": 0.024160136550546978,
+            "turns": 4842,
+            "cause": "killed by a wand"
+          },
+          {
+            "seed": 13,
+            "depth": 24,
+            "progress": 0.445181408701678,
+            "turns": 5112,
+            "cause": "killed by a couatl"
+          },
+          {
+            "seed": 14,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 7319,
+            "cause": "killed by a cobra"
+          }
+        ]
+      },
+      "ffbe2f3": {
+        "mean": 0.3044578993440029,
+        "ascensions": 0,
+        "max_depth": 27,
+        "per_seed": [
+          {
+            "seed": 0,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 5562,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 1,
+            "depth": 13,
+            "progress": 0.2566039887664476,
+            "turns": 5788,
+            "cause": "killed by a Woodland-elf"
+          },
+          {
+            "seed": 2,
+            "depth": 9,
+            "progress": 0.09770935198701912,
+            "turns": 6265,
+            "cause": "killed by a hallucinogen-distorted chameleon imitating an arch-lich"
+          },
+          {
+            "seed": 3,
+            "depth": 11,
+            "progress": 0.1612677822768481,
+            "turns": 6221,
+            "cause": "killed by a Grey-elf"
+          },
+          {
+            "seed": 4,
+            "depth": 24,
+            "progress": 0.445181408701678,
+            "turns": 6853,
+            "cause": "killed by a Green-elf"
+          },
+          {
+            "seed": 5,
+            "depth": 17,
+            "progress": 0.34007883702829594,
+            "turns": 6639,
+            "cause": "killed by an elf-lord"
+          },
+          {
+            "seed": 6,
+            "depth": 1,
+            "progress": 0.01847840456172601,
+            "turns": 1304,
+            "cause": "killed by a dart"
+          },
+          {
+            "seed": 7,
+            "depth": 1,
+            "progress": 0.024160136550546978,
+            "turns": 4031,
+            "cause": "killed by a hobbit"
+          },
+          {
+            "seed": 8,
+            "depth": 15,
+            "progress": 0.30881240110986263,
+            "turns": 16666,
+            "cause": "killed by a Woodland-elf"
+          },
+          {
+            "seed": 9,
+            "depth": 18,
+            "progress": 0.3526455577544006,
+            "turns": 6393,
+            "cause": "killed by a Grey-elf"
+          },
+          {
+            "seed": 10,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 7073,
+            "cause": "killed by a leocrotta"
+          },
+          {
+            "seed": 11,
+            "depth": 22,
+            "progress": 0.40832255575976223,
+            "turns": 5774,
+            "cause": "drowned in deep water"
+          },
+          {
+            "seed": 12,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 7518,
+            "cause": "killed by an Aleax"
+          },
+          {
+            "seed": 13,
+            "depth": 2,
+            "progress": 0.024160136550546978,
+            "turns": 5324,
+            "cause": "killed by a small mimic"
+          },
+          {
+            "seed": 14,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 7199,
+            "cause": "drowned in deep water"
+          }
+        ]
+      },
+      "ff_minus_be9": {
+        "mean_delta_pp": -16.752595923448695,
+        "wins": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "losses": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          13
+        ],
+        "ties": 3,
+        "duels": [
+          {
+            "seed": 0,
+            "delta_pp": 0.0,
+            "depth_be9": 27,
+            "depth_ff": 27
+          },
+          {
+            "seed": 1,
+            "delta_pp": -34.49608622717709,
+            "depth_be9": 28,
+            "depth_ff": 13
+          },
+          {
+            "seed": 2,
+            "delta_pp": -54.8795589612262,
+            "depth_be9": 29,
+            "depth_ff": 9
+          },
+          {
+            "seed": 3,
+            "delta_pp": -56.194470716104675,
+            "depth_be9": 28,
+            "depth_ff": 11
+          },
+          {
+            "seed": 4,
+            "delta_pp": -6.157915467860365,
+            "depth_be9": 26,
+            "depth_ff": 24
+          },
+          {
+            "seed": 5,
+            "delta_pp": -12.629747862473462,
+            "depth_be9": 25,
+            "depth_ff": 17
+          },
+          {
+            "seed": 6,
+            "delta_pp": -37.445907223502445,
+            "depth_be9": 21,
+            "depth_ff": 1
+          },
+          {
+            "seed": 7,
+            "delta_pp": -76.88117509996538,
+            "depth_be9": 19,
+            "depth_ff": 1
+          },
+          {
+            "seed": 8,
+            "delta_pp": 0.0,
+            "depth_be9": 15,
+            "depth_ff": 15
+          },
+          {
+            "seed": 9,
+            "delta_pp": 2.773842282266248,
+            "depth_be9": 16,
+            "depth_ff": 18
+          },
+          {
+            "seed": 10,
+            "delta_pp": 2.119490695135257,
+            "depth_be9": 24,
+            "depth_ff": 25
+          },
+          {
+            "seed": 11,
+            "delta_pp": 11.585010150682889,
+            "depth_be9": 14,
+            "depth_ff": 22
+          },
+          {
+            "seed": 12,
+            "delta_pp": 53.019706793607945,
+            "depth_be9": 1,
+            "depth_ff": 27
+          },
+          {
+            "seed": 13,
+            "delta_pp": -42.1021272151131,
+            "depth_be9": 24,
+            "depth_ff": 2
+          },
+          {
+            "seed": 14,
+            "delta_pp": 0.0,
+            "depth_be9": 27,
+            "depth_ff": 27
+          }
+        ]
+      }
+    },
+    "validation": {
+      "be9cdf4": {
+        "mean": 0.3613126827652724,
+        "ascensions": 0,
+        "max_depth": 29,
+        "per_seed": [
+          {
+            "seed": 3000,
+            "depth": 26,
+            "progress": 0.5067605633802816,
+            "turns": 7682,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 3001,
+            "depth": 13,
+            "progress": 0.2566039887664476,
+            "turns": 8850,
+            "cause": "killed by a raven"
+          },
+          {
+            "seed": 3002,
+            "depth": 10,
+            "progress": 0.12558597019922987,
+            "turns": 5723,
+            "cause": "killed by a Green-elf"
+          },
+          {
+            "seed": 3003,
+            "depth": 10,
+            "progress": 0.12558597019922987,
+            "turns": 7891,
+            "cause": "killed by a werewolf"
+          },
+          {
+            "seed": 3004,
+            "depth": 16,
+            "progress": 0.3249071349317381,
+            "turns": 5420,
+            "cause": "killed by a leocrotta"
+          },
+          {
+            "seed": 3005,
+            "depth": 29,
+            "progress": 0.6465049415992812,
+            "turns": 5482,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 3006,
+            "depth": 12,
+            "progress": 0.20612854836308672,
+            "turns": 5355,
+            "cause": "killed by a Woodland-elf"
+          },
+          {
+            "seed": 3007,
+            "depth": 2,
+            "progress": 0.024160136550546978,
+            "turns": 8349,
+            "cause": "killed by a hobbit"
+          },
+          {
+            "seed": 3008,
+            "depth": 22,
+            "progress": 0.40832255575976223,
+            "turns": 5927,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 3009,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 4640,
+            "cause": "killed by a frost giant"
+          },
+          {
+            "seed": 3010,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 7707,
+            "cause": "killed by a jellyfish"
+          },
+          {
+            "seed": 3011,
+            "depth": 21,
+            "progress": 0.39293747679675045,
+            "turns": 7306,
+            "cause": "killed by a couatl"
+          },
+          {
+            "seed": 3012,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 7717,
+            "cause": "killed by a long worm"
+          },
+          {
+            "seed": 3013,
+            "depth": 22,
+            "progress": 0.40832255575976223,
+            "turns": 5243,
+            "cause": "killed by a raven"
+          },
+          {
+            "seed": 3014,
+            "depth": 26,
+            "progress": 0.5067605633802816,
+            "turns": 5356,
+            "cause": "killed by a pit viper"
+          }
+        ]
+      },
+      "ffbe2f3": {
+        "mean": 0.35174938539205053,
+        "ascensions": 0,
+        "max_depth": 28,
+        "per_seed": [
+          {
+            "seed": 3000,
+            "depth": 18,
+            "progress": 0.3526455577544006,
+            "turns": 4337,
+            "cause": "killed by a Woodland-elf"
+          },
+          {
+            "seed": 3001,
+            "depth": 21,
+            "progress": 0.39293747679675045,
+            "turns": 5581,
+            "cause": "killed by a golden naga"
+          },
+          {
+            "seed": 3002,
+            "depth": 10,
+            "progress": 0.12558597019922987,
+            "turns": 5452,
+            "cause": "killed by a lynx"
+          },
+          {
+            "seed": 3003,
+            "depth": 10,
+            "progress": 0.12558597019922987,
+            "turns": 5557,
+            "cause": "killed by a giant ant"
+          },
+          {
+            "seed": 3004,
+            "depth": 28,
+            "progress": 0.6015648510382184,
+            "turns": 5953,
+            "cause": "killed by a touch of death"
+          },
+          {
+            "seed": 3005,
+            "depth": 16,
+            "progress": 0.3249071349317381,
+            "turns": 7857,
+            "cause": "killed by a wraith"
+          },
+          {
+            "seed": 3006,
+            "depth": 12,
+            "progress": 0.20612854836308672,
+            "turns": 5566,
+            "cause": "killed by a Woodland-elf"
+          },
+          {
+            "seed": 3007,
+            "depth": 2,
+            "progress": 0.024160136550546978,
+            "turns": 30455,
+            "cause": "killed by a grid bug"
+          },
+          {
+            "seed": 3008,
+            "depth": 22,
+            "progress": 0.40832255575976223,
+            "turns": 9156,
+            "cause": "killed by an elf-lord"
+          },
+          {
+            "seed": 3009,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 4007,
+            "cause": "killed by a chameleon imitating a winged gargoyle"
+          },
+          {
+            "seed": 3010,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 8120,
+            "cause": "killed by an umber hulk"
+          },
+          {
+            "seed": 3011,
+            "depth": 26,
+            "progress": 0.5067605633802816,
+            "turns": 5468,
+            "cause": "killed by a frost giant"
+          },
+          {
+            "seed": 3012,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 4904,
+            "cause": "killed by an ettin"
+          },
+          {
+            "seed": 3013,
+            "depth": 14,
+            "progress": 0.29247245425293333,
+            "turns": 5147,
+            "cause": "killed by a leocrotta"
+          },
+          {
+            "seed": 3014,
+            "depth": 17,
+            "progress": 0.34007883702829594,
+            "turns": 5525,
+            "cause": "killed by a giant spider"
+          }
+        ]
+      },
+      "ff_minus_be9": {
+        "mean_delta_pp": -0.9563297373221868,
+        "wins": [
+          3001,
+          3004,
+          3010,
+          3011
+        ],
+        "losses": [
+          3000,
+          3005,
+          3013,
+          3014
+        ],
+        "ties": 7,
+        "duels": [
+          {
+            "seed": 3000,
+            "delta_pp": -15.411500562588104,
+            "depth_be9": 26,
+            "depth_ff": 18
+          },
+          {
+            "seed": 3001,
+            "delta_pp": 13.633348803030287,
+            "depth_be9": 13,
+            "depth_ff": 21
+          },
+          {
+            "seed": 3002,
+            "delta_pp": 0.0,
+            "depth_be9": 10,
+            "depth_ff": 10
+          },
+          {
+            "seed": 3003,
+            "delta_pp": 0.0,
+            "depth_be9": 10,
+            "depth_ff": 10
+          },
+          {
+            "seed": 3004,
+            "delta_pp": 27.665771610648033,
+            "depth_be9": 16,
+            "depth_ff": 28
+          },
+          {
+            "seed": 3005,
+            "delta_pp": -32.15978066675431,
+            "depth_be9": 29,
+            "depth_ff": 16
+          },
+          {
+            "seed": 3006,
+            "delta_pp": 0.0,
+            "depth_be9": 12,
+            "depth_ff": 12
+          },
+          {
+            "seed": 3007,
+            "delta_pp": 0.0,
+            "depth_be9": 2,
+            "depth_ff": 2
+          },
+          {
+            "seed": 3008,
+            "delta_pp": 0.0,
+            "depth_be9": 22,
+            "depth_ff": 22
+          },
+          {
+            "seed": 3009,
+            "delta_pp": 0.0,
+            "depth_be9": 27,
+            "depth_ff": 27
+          },
+          {
+            "seed": 3010,
+            "delta_pp": 8.798088883359584,
+            "depth_be9": 25,
+            "depth_ff": 27
+          },
+          {
+            "seed": 3011,
+            "delta_pp": 11.382308658353118,
+            "depth_be9": 21,
+            "depth_ff": 26
+          },
+          {
+            "seed": 3012,
+            "delta_pp": 0.0,
+            "depth_be9": 25,
+            "depth_ff": 25
+          },
+          {
+            "seed": 3013,
+            "delta_pp": -11.585010150682889,
+            "depth_be9": 22,
+            "depth_ff": 14
+          },
+          {
+            "seed": 3014,
+            "delta_pp": -16.66817263519857,
+            "depth_be9": 26,
+            "depth_ff": 17
+          }
+        ]
+      }
+    }
+  },
+  "hea-gno-neu-fem": {
+    "public": {
+      "be9cdf4": {
+        "mean": 0.39168283751956173,
+        "ascensions": 0,
+        "max_depth": 28,
+        "per_seed": [
+          {
+            "seed": 0,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 5437,
+            "cause": "killed by a bolt of cold"
+          },
+          {
+            "seed": 1,
+            "depth": 11,
+            "progress": 0.1612677822768481,
+            "turns": 3858,
+            "cause": "killed by a Grey-elf"
+          },
+          {
+            "seed": 2,
+            "depth": 8,
+            "progress": 0.0695812141543123,
+            "turns": 5230,
+            "cause": "killed by a jaguar"
+          },
+          {
+            "seed": 3,
+            "depth": 26,
+            "progress": 0.5067605633802816,
+            "turns": 2752,
+            "cause": "killed by a raven"
+          },
+          {
+            "seed": 4,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 3143,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 5,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 3272,
+            "cause": "killed by an Elvenking"
+          },
+          {
+            "seed": 6,
+            "depth": 4,
+            "progress": 0.036887590648350246,
+            "turns": 3904,
+            "cause": "killed by a rabid rat"
+          },
+          {
+            "seed": 7,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 3723,
+            "cause": "killed by an Aleax"
+          },
+          {
+            "seed": 8,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 9775,
+            "cause": "killed by an Elvenking"
+          },
+          {
+            "seed": 9,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 4829,
+            "cause": "killed by an elven arrow"
+          },
+          {
+            "seed": 10,
+            "depth": 28,
+            "progress": 0.6015648510382184,
+            "turns": 7845,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 11,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 2937,
+            "cause": "drowned in deep water"
+          },
+          {
+            "seed": 12,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 9087,
+            "cause": "killed by a fire giant"
+          },
+          {
+            "seed": 13,
+            "depth": 3,
+            "progress": 0.0507583712345433,
+            "turns": 6788,
+            "cause": "killed by a black unicorn"
+          },
+          {
+            "seed": 14,
+            "depth": 19,
+            "progress": 0.3654881095022441,
+            "turns": 4836,
+            "cause": "drowned in a pool of water by a giant eel"
+          }
+        ]
+      },
+      "ffbe2f3": {
+        "mean": 0.17168699355916647,
+        "ascensions": 0,
+        "max_depth": 26,
+        "per_seed": [
+          {
+            "seed": 0,
+            "depth": 3,
+            "progress": 0.0507583712345433,
+            "turns": 13377,
+            "cause": "killed by a giant ant"
+          },
+          {
+            "seed": 1,
+            "depth": 21,
+            "progress": 0.39293747679675045,
+            "turns": 8782,
+            "cause": "killed by an Elvenking"
+          },
+          {
+            "seed": 2,
+            "depth": 3,
+            "progress": 0.036887590648350246,
+            "turns": 10798,
+            "cause": "killed by a rothe"
+          },
+          {
+            "seed": 3,
+            "depth": 26,
+            "progress": 0.5067605633802816,
+            "turns": 11797,
+            "cause": "killed by a captain"
+          },
+          {
+            "seed": 4,
+            "depth": 2,
+            "progress": 0.036887590648350246,
+            "turns": 11887,
+            "cause": "killed by a giant ant"
+          },
+          {
+            "seed": 5,
+            "depth": 3,
+            "progress": 0.036887590648350246,
+            "turns": 9971,
+            "cause": "killed by a rothe"
+          },
+          {
+            "seed": 6,
+            "depth": 11,
+            "progress": 0.1612677822768481,
+            "turns": 14421,
+            "cause": "killed by an ogre lord"
+          },
+          {
+            "seed": 7,
+            "depth": 3,
+            "progress": 0.029108986017138745,
+            "turns": 8877,
+            "cause": "died of starvation"
+          },
+          {
+            "seed": 8,
+            "depth": 3,
+            "progress": 0.036887590648350246,
+            "turns": 11366,
+            "cause": "killed by a rothe"
+          },
+          {
+            "seed": 9,
+            "depth": 26,
+            "progress": 0.5067605633802816,
+            "turns": 14247,
+            "cause": "killed by a raven"
+          },
+          {
+            "seed": 10,
+            "depth": 9,
+            "progress": 0.09770935198701912,
+            "turns": 14368,
+            "cause": "killed by a Green-elf"
+          },
+          {
+            "seed": 11,
+            "depth": 1,
+            "progress": 0.02081163581974355,
+            "turns": 3737,
+            "cause": "killed by a gas spore's explosion"
+          },
+          {
+            "seed": 12,
+            "depth": 23,
+            "progress": 0.4258360748858015,
+            "turns": 13565,
+            "cause": "killed by a leocrotta"
+          },
+          {
+            "seed": 13,
+            "depth": 11,
+            "progress": 0.1612677822768481,
+            "turns": 15410,
+            "cause": "killed by a leocrotta"
+          },
+          {
+            "seed": 14,
+            "depth": 3,
+            "progress": 0.07453595273884014,
+            "turns": 25327,
+            "cause": "killed by a gecko"
+          }
+        ]
+      },
+      "ff_minus_be9": {
+        "mean_delta_pp": -21.999584396039527,
+        "wins": [
+          1,
+          6,
+          13
+        ],
+        "losses": [
+          0,
+          2,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14
+        ],
+        "ties": 1,
+        "duels": [
+          {
+            "seed": 0,
+            "delta_pp": -41.561794441848726,
+            "depth_be9": 25,
+            "depth_ff": 3
+          },
+          {
+            "seed": 1,
+            "delta_pp": 23.166969451990234,
+            "depth_be9": 11,
+            "depth_ff": 21
+          },
+          {
+            "seed": 2,
+            "delta_pp": -3.2693623505962055,
+            "depth_be9": 8,
+            "depth_ff": 3
+          },
+          {
+            "seed": 3,
+            "delta_pp": 0.0,
+            "depth_be9": 26,
+            "depth_ff": 26
+          },
+          {
+            "seed": 4,
+            "delta_pp": -51.74696138382762,
+            "depth_be9": 27,
+            "depth_ff": 2
+          },
+          {
+            "seed": 5,
+            "delta_pp": -42.948872500468035,
+            "depth_be9": 25,
+            "depth_ff": 3
+          },
+          {
+            "seed": 6,
+            "delta_pp": 12.438019162849786,
+            "depth_be9": 4,
+            "depth_ff": 11
+          },
+          {
+            "seed": 7,
+            "delta_pp": -43.726732963589185,
+            "depth_be9": 25,
+            "depth_ff": 3
+          },
+          {
+            "seed": 8,
+            "delta_pp": -51.74696138382762,
+            "depth_be9": 27,
+            "depth_ff": 3
+          },
+          {
+            "seed": 9,
+            "delta_pp": -4.759664110634477,
+            "depth_be9": 27,
+            "depth_ff": 26
+          },
+          {
+            "seed": 10,
+            "delta_pp": -50.38554990511993,
+            "depth_be9": 28,
+            "depth_ff": 9
+          },
+          {
+            "seed": 11,
+            "delta_pp": -44.5564679833287,
+            "depth_be9": 25,
+            "depth_ff": 1
+          },
+          {
+            "seed": 12,
+            "delta_pp": -12.85211296008249,
+            "depth_be9": 27,
+            "depth_ff": 23
+          },
+          {
+            "seed": 13,
+            "delta_pp": 11.05094110423048,
+            "depth_be9": 3,
+            "depth_ff": 11
+          },
+          {
+            "seed": 14,
+            "delta_pp": -29.09521567634039,
+            "depth_be9": 19,
+            "depth_ff": 3
+          }
+        ]
+      }
+    },
+    "validation": {
+      "be9cdf4": {
+        "mean": 0.21141318369960643,
+        "ascensions": 0,
+        "max_depth": 27,
+        "per_seed": [
+          {
+            "seed": 3000,
+            "depth": 4,
+            "progress": 0.026482449457437766,
+            "turns": 2418,
+            "cause": "killed by a dwarf"
+          },
+          {
+            "seed": 3001,
+            "depth": 5,
+            "progress": 0.026482449457437766,
+            "turns": 3168,
+            "cause": "killed by a rock mole"
+          },
+          {
+            "seed": 3002,
+            "depth": 11,
+            "progress": 0.1612677822768481,
+            "turns": 4696,
+            "cause": "killed by a baby red dragon"
+          },
+          {
+            "seed": 3003,
+            "depth": 3,
+            "progress": 0.017539535798967013,
+            "turns": 1477,
+            "cause": "killed by a giant rat"
+          },
+          {
+            "seed": 3004,
+            "depth": 22,
+            "progress": 0.40832255575976223,
+            "turns": 4456,
+            "cause": "killed by a soldier"
+          },
+          {
+            "seed": 3005,
+            "depth": 5,
+            "progress": 0.036887590648350246,
+            "turns": 6565,
+            "cause": "killed by a hallucinogen-distorted killer bee"
+          },
+          {
+            "seed": 3006,
+            "depth": 3,
+            "progress": 0.02081163581974355,
+            "turns": 3023,
+            "cause": "killed by a werejackal"
+          },
+          {
+            "seed": 3007,
+            "depth": 24,
+            "progress": 0.445181408701678,
+            "turns": 3641,
+            "cause": "killed by a raven"
+          },
+          {
+            "seed": 3008,
+            "depth": 23,
+            "progress": 0.4258360748858015,
+            "turns": 5130,
+            "cause": "killed by a pit viper"
+          },
+          {
+            "seed": 3009,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 4733,
+            "cause": "killed by an invisible stalker"
+          },
+          {
+            "seed": 3010,
+            "depth": 2,
+            "progress": 0.02081163581974355,
+            "turns": 28442,
+            "cause": "died of starvation"
+          },
+          {
+            "seed": 3011,
+            "depth": 22,
+            "progress": 0.40832255575976223,
+            "turns": 3779,
+            "cause": "killed by an ice vortex"
+          },
+          {
+            "seed": 3012,
+            "depth": 3,
+            "progress": 0.029108986017138745,
+            "turns": 5341,
+            "cause": "killed by a bolt of fire"
+          },
+          {
+            "seed": 3013,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 6883,
+            "cause": "killed by a wolf"
+          },
+          {
+            "seed": 3014,
+            "depth": 3,
+            "progress": 0.035428686118173014,
+            "turns": 6201,
+            "cause": "killed by a bugbear"
+          }
+        ]
+      },
+      "ffbe2f3": {
+        "mean": 0.16998027916104338,
+        "ascensions": 0,
+        "max_depth": 27,
+        "per_seed": [
+          {
+            "seed": 3000,
+            "depth": 14,
+            "progress": 0.29247245425293333,
+            "turns": 13069,
+            "cause": "killed by a Woodland-elf"
+          },
+          {
+            "seed": 3001,
+            "depth": 11,
+            "progress": 0.1612677822768481,
+            "turns": 16379,
+            "cause": "killed by a jackal"
+          },
+          {
+            "seed": 3002,
+            "depth": 1,
+            "progress": 0.036887590648350246,
+            "turns": 25913,
+            "cause": "died of starvation"
+          },
+          {
+            "seed": 3003,
+            "depth": 2,
+            "progress": 0.036887590648350246,
+            "turns": 11060,
+            "cause": "killed by an iguana"
+          },
+          {
+            "seed": 3004,
+            "depth": 3,
+            "progress": 0.029108986017138745,
+            "turns": 10459,
+            "cause": "killed by a wererat"
+          },
+          {
+            "seed": 3005,
+            "depth": 3,
+            "progress": 0.0507583712345433,
+            "turns": 17489,
+            "cause": "killed by an Uruk-hai"
+          },
+          {
+            "seed": 3006,
+            "depth": 2,
+            "progress": 0.029108986017138745,
+            "turns": 5751,
+            "cause": "killed by a wand"
+          },
+          {
+            "seed": 3007,
+            "depth": 4,
+            "progress": 0.036887590648350246,
+            "turns": 9952,
+            "cause": "killed by a jackal"
+          },
+          {
+            "seed": 3008,
+            "depth": 3,
+            "progress": 0.036887590648350246,
+            "turns": 13602,
+            "cause": "killed by a hill orc"
+          },
+          {
+            "seed": 3009,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 15893,
+            "cause": "killed by a minotaur"
+          },
+          {
+            "seed": 3010,
+            "depth": 2,
+            "progress": 0.029108986017138745,
+            "turns": 8390,
+            "cause": "killed by a wererat"
+          },
+          {
+            "seed": 3011,
+            "depth": 3,
+            "progress": 0.029108986017138745,
+            "turns": 9934,
+            "cause": "killed by a giant ant"
+          },
+          {
+            "seed": 3012,
+            "depth": 25,
+            "progress": 0.46637631565303056,
+            "turns": 13370,
+            "cause": "killed by an invisible titan"
+          },
+          {
+            "seed": 3013,
+            "depth": 27,
+            "progress": 0.5543572044866264,
+            "turns": 17732,
+            "cause": "killed by a lizard"
+          },
+          {
+            "seed": 3014,
+            "depth": 12,
+            "progress": 0.20612854836308672,
+            "turns": 17236,
+            "cause": "killed by a sergeant"
+          }
+        ]
+      },
+      "ff_minus_be9": {
+        "mean_delta_pp": -4.143290453856305,
+        "wins": [
+          3000,
+          3001,
+          3003,
+          3005,
+          3006,
+          3010,
+          3012,
+          3014
+        ],
+        "losses": [
+          3002,
+          3004,
+          3007,
+          3008,
+          3011
+        ],
+        "ties": 2,
+        "duels": [
+          {
+            "seed": 3000,
+            "delta_pp": 26.599000479549556,
+            "depth_be9": 4,
+            "depth_ff": 14
+          },
+          {
+            "seed": 3001,
+            "delta_pp": 13.478533281941033,
+            "depth_be9": 5,
+            "depth_ff": 11
+          },
+          {
+            "seed": 3002,
+            "delta_pp": -12.438019162849786,
+            "depth_be9": 11,
+            "depth_ff": 1
+          },
+          {
+            "seed": 3003,
+            "delta_pp": 1.9348054849383234,
+            "depth_be9": 3,
+            "depth_ff": 2
+          },
+          {
+            "seed": 3004,
+            "delta_pp": -37.92135697426235,
+            "depth_be9": 22,
+            "depth_ff": 3
+          },
+          {
+            "seed": 3005,
+            "delta_pp": 1.3870780586193052,
+            "depth_be9": 5,
+            "depth_ff": 3
+          },
+          {
+            "seed": 3006,
+            "delta_pp": 0.8297350197395196,
+            "depth_be9": 3,
+            "depth_ff": 2
+          },
+          {
+            "seed": 3007,
+            "delta_pp": -40.82938180533277,
+            "depth_be9": 24,
+            "depth_ff": 4
+          },
+          {
+            "seed": 3008,
+            "delta_pp": -38.894848423745124,
+            "depth_be9": 23,
+            "depth_ff": 3
+          },
+          {
+            "seed": 3009,
+            "delta_pp": 0.0,
+            "depth_be9": 27,
+            "depth_ff": 27
+          },
+          {
+            "seed": 3010,
+            "delta_pp": 0.8297350197395196,
+            "depth_be9": 2,
+            "depth_ff": 2
+          },
+          {
+            "seed": 3011,
+            "delta_pp": -37.92135697426235,
+            "depth_be9": 22,
+            "depth_ff": 3
+          },
+          {
+            "seed": 3012,
+            "delta_pp": 43.726732963589185,
+            "depth_be9": 3,
+            "depth_ff": 25
+          },
+          {
+            "seed": 3013,
+            "delta_pp": 0.0,
+            "depth_be9": 27,
+            "depth_ff": 27
+          },
+          {
+            "seed": 3014,
+            "delta_pp": 17.06998622449137,
+            "depth_be9": 3,
+            "depth_ff": 12
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,3366 @@
+[
+  {
+    "identity": "arc-gno-neu-fem",
+    "batch": "public",
+    "means": {
+      "be9cdf4": 0.47198385857848985,
+      "ffbe2f3": 0.3044578993440029,
+      "4ce0ffa": 0.3044578993440029,
+      "1c97a04": 0.45997528351540645,
+      "446670f": 0.4733968523752467
+    },
+    "above_baseline": [],
+    "below_baseline": [
+      2
+    ],
+    "games": [
+      {
+        "seed": 0,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 7506,
+            "steps": 11171,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 5562,
+            "steps": 8352,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 5562,
+            "steps": 8352,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 7506,
+            "steps": 11171,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 7506,
+            "steps": 11171,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 1,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.6015648510382184,
+            "max_depth": 28,
+            "milestone": "Dlvl:28",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 4807,
+            "steps": 12777,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.2566039887664476,
+            "max_depth": 13,
+            "milestone": "Dlvl:13",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5788,
+            "steps": 17828,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.2566039887664476,
+            "max_depth": 13,
+            "milestone": "Dlvl:13",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5788,
+            "steps": 17828,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.6015648510382184,
+            "max_depth": 28,
+            "milestone": "Dlvl:28",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 4807,
+            "steps": 12777,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.6015648510382184,
+            "max_depth": 28,
+            "milestone": "Dlvl:28",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 4807,
+            "steps": 12777,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 2,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.6465049415992812,
+            "max_depth": 29,
+            "milestone": "Dlvl:29",
+            "status": "completed",
+            "cause_of_death": "killed by an ogre king",
+            "turns": 5726,
+            "steps": 13831,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.09770935198701912,
+            "max_depth": 9,
+            "milestone": "Dlvl:9",
+            "status": "completed",
+            "cause_of_death": "killed by a hallucinogen-distorted chameleon imitating an arch-lich",
+            "turns": 6265,
+            "steps": 9555,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.09770935198701912,
+            "max_depth": 9,
+            "milestone": "Dlvl:9",
+            "status": "completed",
+            "cause_of_death": "killed by a hallucinogen-distorted chameleon imitating an arch-lich",
+            "turns": 6265,
+            "steps": 9555,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 5658,
+            "steps": 13602,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.6465049415992812,
+            "max_depth": 29,
+            "milestone": "Dlvl:29",
+            "status": "completed",
+            "cause_of_death": "killed by an ogre king",
+            "turns": 5726,
+            "steps": 13831,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.7232124894378948,
+            "max_depth": 28,
+            "milestone": "Dlvl:33",
+            "status": "completed",
+            "cause_of_death": "killed by invisible Juiblex",
+            "turns": 6738,
+            "steps": 15153,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a Grey-elf",
+            "turns": 6221,
+            "steps": 13227,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a Grey-elf",
+            "turns": 6221,
+            "steps": 13227,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.7232124894378948,
+            "max_depth": 28,
+            "milestone": "Dlvl:33",
+            "status": "completed",
+            "cause_of_death": "killed by invisible Juiblex",
+            "turns": 6738,
+            "steps": 15153,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.7232124894378948,
+            "max_depth": 28,
+            "milestone": "Dlvl:33",
+            "status": "completed",
+            "cause_of_death": "killed by invisible Juiblex",
+            "turns": 6738,
+            "steps": 15153,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 4,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 4610,
+            "steps": 11395,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 6853,
+            "steps": 12491,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 6853,
+            "steps": 12491,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 4610,
+            "steps": 11395,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 4610,
+            "steps": 11395,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 5,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a cobra",
+            "turns": 7861,
+            "steps": 12547,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.34007883702829594,
+            "max_depth": 17,
+            "milestone": "Dlvl:17",
+            "status": "completed",
+            "cause_of_death": "killed by an elf-lord",
+            "turns": 6639,
+            "steps": 10452,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.34007883702829594,
+            "max_depth": 17,
+            "milestone": "Dlvl:17",
+            "status": "completed",
+            "cause_of_death": "killed by an elf-lord",
+            "turns": 6639,
+            "steps": 10452,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a cobra",
+            "turns": 7861,
+            "steps": 12547,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a cobra",
+            "turns": 7861,
+            "steps": 12547,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 6,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by an elf-lord",
+            "turns": 4465,
+            "steps": 6721,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.01847840456172601,
+            "max_depth": 1,
+            "milestone": "Xp:2",
+            "status": "completed",
+            "cause_of_death": "killed by a dart",
+            "turns": 1304,
+            "steps": 1938,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.01847840456172601,
+            "max_depth": 1,
+            "milestone": "Xp:2",
+            "status": "completed",
+            "cause_of_death": "killed by a dart",
+            "turns": 1304,
+            "steps": 1938,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by an elf-lord",
+            "turns": 4465,
+            "steps": 6721,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by an elf-lord",
+            "turns": 4465,
+            "steps": 6721,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 7,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.7929718875502008,
+            "max_depth": 19,
+            "milestone": "Dlvl:47",
+            "status": "completed",
+            "cause_of_death": "killed by an ice devil",
+            "turns": 3647,
+            "steps": 7490,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.024160136550546978,
+            "max_depth": 1,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a hobbit",
+            "turns": 4031,
+            "steps": 8628,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.024160136550546978,
+            "max_depth": 1,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a hobbit",
+            "turns": 4031,
+            "steps": 8628,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.7929718875502008,
+            "max_depth": 19,
+            "milestone": "Dlvl:47",
+            "status": "completed",
+            "cause_of_death": "killed by an ice devil",
+            "turns": 3647,
+            "steps": 7490,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.7929718875502008,
+            "max_depth": 19,
+            "milestone": "Dlvl:47",
+            "status": "completed",
+            "cause_of_death": "killed by an ice devil",
+            "turns": 3647,
+            "steps": 7490,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 8,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.30881240110986263,
+            "max_depth": 15,
+            "milestone": "Dlvl:15",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5488,
+            "steps": 10508,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.30881240110986263,
+            "max_depth": 15,
+            "milestone": "Dlvl:15",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 16666,
+            "steps": 60498,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.30881240110986263,
+            "max_depth": 15,
+            "milestone": "Dlvl:15",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 16666,
+            "steps": 60498,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.30881240110986263,
+            "max_depth": 15,
+            "milestone": "Dlvl:15",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5488,
+            "steps": 10508,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.30881240110986263,
+            "max_depth": 15,
+            "milestone": "Dlvl:15",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5488,
+            "steps": 10508,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 9,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by an electric eel",
+            "turns": 3104,
+            "steps": 3887,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.3526455577544006,
+            "max_depth": 18,
+            "milestone": "Dlvl:18",
+            "status": "completed",
+            "cause_of_death": "killed by a Grey-elf",
+            "turns": 6393,
+            "steps": 14817,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.3526455577544006,
+            "max_depth": 18,
+            "milestone": "Dlvl:18",
+            "status": "completed",
+            "cause_of_death": "killed by a Grey-elf",
+            "turns": 6393,
+            "steps": 14817,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by an electric eel",
+            "turns": 3104,
+            "steps": 3887,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by an electric eel",
+            "turns": 3104,
+            "steps": 3887,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 10,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a python",
+            "turns": 6865,
+            "steps": 11655,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 7073,
+            "steps": 19295,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 7073,
+            "steps": 19295,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a python",
+            "turns": 6865,
+            "steps": 11655,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 6832,
+            "steps": 11326,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 11,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.29247245425293333,
+            "max_depth": 14,
+            "milestone": "Dlvl:14",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 2038,
+            "steps": 2804,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 5774,
+            "steps": 14360,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 5774,
+            "steps": 14360,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.29247245425293333,
+            "max_depth": 14,
+            "milestone": "Dlvl:14",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 2038,
+            "steps": 2804,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.29247245425293333,
+            "max_depth": 14,
+            "milestone": "Dlvl:14",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 2038,
+            "steps": 2804,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 12,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.024160136550546978,
+            "max_depth": 1,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a wand",
+            "turns": 4842,
+            "steps": 7990,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an Aleax",
+            "turns": 7518,
+            "steps": 11183,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an Aleax",
+            "turns": 7518,
+            "steps": 11183,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.024160136550546978,
+            "max_depth": 1,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a wand",
+            "turns": 4842,
+            "steps": 7990,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.024160136550546978,
+            "max_depth": 1,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a wand",
+            "turns": 4842,
+            "steps": 7990,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 13,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a couatl",
+            "turns": 5112,
+            "steps": 8566,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.024160136550546978,
+            "max_depth": 2,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a small mimic",
+            "turns": 5324,
+            "steps": 8278,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.024160136550546978,
+            "max_depth": 2,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a small mimic",
+            "turns": 5324,
+            "steps": 8278,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a couatl",
+            "turns": 5112,
+            "steps": 8566,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a couatl",
+            "turns": 5112,
+            "steps": 8566,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 14,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a cobra",
+            "turns": 7319,
+            "steps": 13216,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 7199,
+            "steps": 16706,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 7199,
+            "steps": 16706,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a hallucinogen-distorted hill giant",
+            "turns": 7269,
+            "steps": 12836,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a cobra",
+            "turns": 7319,
+            "steps": 13216,
+            "ascended": false
+          }
+        }
+      }
+    ]
+  },
+  {
+    "identity": "arc-gno-neu-fem",
+    "batch": "validation",
+    "means": {
+      "be9cdf4": 0.3613126827652724,
+      "ffbe2f3": 0.35174938539205053,
+      "4ce0ffa": 0.35174938539205053,
+      "1c97a04": 0.3557516547100708,
+      "446670f": 0.3530967883557962
+    },
+    "above_baseline": [],
+    "below_baseline": [
+      3008
+    ],
+    "games": [
+      {
+        "seed": 3000,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 7682,
+            "steps": 12945,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.3526455577544006,
+            "max_depth": 18,
+            "milestone": "Dlvl:18",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 4337,
+            "steps": 9581,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.3526455577544006,
+            "max_depth": 18,
+            "milestone": "Dlvl:18",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 4337,
+            "steps": 9581,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 7682,
+            "steps": 12945,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 7682,
+            "steps": 12945,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3001,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.2566039887664476,
+            "max_depth": 13,
+            "milestone": "Dlvl:13",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 8850,
+            "steps": 13755,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by a golden naga",
+            "turns": 5581,
+            "steps": 10503,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by a golden naga",
+            "turns": 5581,
+            "steps": 10503,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.2566039887664476,
+            "max_depth": 13,
+            "milestone": "Dlvl:13",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 8850,
+            "steps": 13755,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.2566039887664476,
+            "max_depth": 13,
+            "milestone": "Dlvl:13",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 8850,
+            "steps": 13755,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3002,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 5723,
+            "steps": 16541,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a lynx",
+            "turns": 5452,
+            "steps": 8276,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a lynx",
+            "turns": 5452,
+            "steps": 8276,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 5723,
+            "steps": 16541,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 5723,
+            "steps": 16541,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3003,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a werewolf",
+            "turns": 7891,
+            "steps": 12207,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a giant ant",
+            "turns": 5557,
+            "steps": 11762,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a giant ant",
+            "turns": 5557,
+            "steps": 11762,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a werewolf",
+            "turns": 7891,
+            "steps": 12207,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.12558597019922987,
+            "max_depth": 10,
+            "milestone": "Dlvl:10",
+            "status": "completed",
+            "cause_of_death": "killed by a werewolf",
+            "turns": 7891,
+            "steps": 12207,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3004,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 5420,
+            "steps": 8807,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.6015648510382184,
+            "max_depth": 28,
+            "milestone": "Dlvl:28",
+            "status": "completed",
+            "cause_of_death": "killed by a touch of death",
+            "turns": 5953,
+            "steps": 9283,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.6015648510382184,
+            "max_depth": 28,
+            "milestone": "Dlvl:28",
+            "status": "completed",
+            "cause_of_death": "killed by a touch of death",
+            "turns": 5953,
+            "steps": 9283,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 5420,
+            "steps": 8807,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 5420,
+            "steps": 8807,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3005,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.6465049415992812,
+            "max_depth": 29,
+            "milestone": "Dlvl:29",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 5482,
+            "steps": 9378,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by a wraith",
+            "turns": 7857,
+            "steps": 17507,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by a wraith",
+            "turns": 7857,
+            "steps": 17507,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.6465049415992812,
+            "max_depth": 29,
+            "milestone": "Dlvl:29",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 5482,
+            "steps": 9378,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.6465049415992812,
+            "max_depth": 29,
+            "milestone": "Dlvl:29",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 5482,
+            "steps": 9378,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3006,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.20612854836308672,
+            "max_depth": 12,
+            "milestone": "Dlvl:12",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5355,
+            "steps": 8424,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.20612854836308672,
+            "max_depth": 12,
+            "milestone": "Dlvl:12",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5566,
+            "steps": 10987,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.20612854836308672,
+            "max_depth": 12,
+            "milestone": "Dlvl:12",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5566,
+            "steps": 10987,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.20612854836308672,
+            "max_depth": 12,
+            "milestone": "Dlvl:12",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5355,
+            "steps": 8424,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.20612854836308672,
+            "max_depth": 12,
+            "milestone": "Dlvl:12",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5355,
+            "steps": 8424,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3007,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.024160136550546978,
+            "max_depth": 2,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a hobbit",
+            "turns": 8349,
+            "steps": 9576,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.024160136550546978,
+            "max_depth": 2,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a grid bug",
+            "turns": 30455,
+            "steps": 32279,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.024160136550546978,
+            "max_depth": 2,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a grid bug",
+            "turns": 30455,
+            "steps": 32279,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.024160136550546978,
+            "max_depth": 2,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a hobbit",
+            "turns": 8349,
+            "steps": 9576,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.024160136550546978,
+            "max_depth": 2,
+            "milestone": "Xp:4",
+            "status": "completed",
+            "cause_of_death": "killed by a hobbit",
+            "turns": 8349,
+            "steps": 9576,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3008,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 5927,
+            "steps": 9492,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by an elf-lord",
+            "turns": 9156,
+            "steps": 13559,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by an elf-lord",
+            "turns": 9156,
+            "steps": 13559,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5812,
+            "steps": 9345,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.3249071349317381,
+            "max_depth": 16,
+            "milestone": "Dlvl:16",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 5812,
+            "steps": 9345,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3009,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a frost giant",
+            "turns": 4640,
+            "steps": 8443,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a chameleon imitating a winged gargoyle",
+            "turns": 4007,
+            "steps": 7004,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a chameleon imitating a winged gargoyle",
+            "turns": 4007,
+            "steps": 7004,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a frost giant",
+            "turns": 4640,
+            "steps": 8443,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a frost giant",
+            "turns": 4640,
+            "steps": 8443,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3010,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a jellyfish",
+            "turns": 7707,
+            "steps": 13427,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an umber hulk",
+            "turns": 8120,
+            "steps": 13509,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an umber hulk",
+            "turns": 8120,
+            "steps": 13509,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a jellyfish",
+            "turns": 7707,
+            "steps": 13427,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.37895667923256743,
+            "max_depth": 20,
+            "milestone": "Dlvl:20",
+            "status": "completed",
+            "cause_of_death": "killed by a bolt of fire",
+            "turns": 7479,
+            "steps": 12636,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3011,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by a couatl",
+            "turns": 7306,
+            "steps": 13316,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a frost giant",
+            "turns": 5468,
+            "steps": 9955,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a frost giant",
+            "turns": 5468,
+            "steps": 9955,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by a couatl",
+            "turns": 7306,
+            "steps": 13316,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by a couatl",
+            "turns": 7306,
+            "steps": 13316,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3012,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a long worm",
+            "turns": 7717,
+            "steps": 11894,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an ettin",
+            "turns": 4904,
+            "steps": 8049,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an ettin",
+            "turns": 4904,
+            "steps": 8049,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a long worm",
+            "turns": 7717,
+            "steps": 11894,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a long worm",
+            "turns": 7717,
+            "steps": 11894,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3013,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 5243,
+            "steps": 8111,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.29247245425293333,
+            "max_depth": 14,
+            "milestone": "Dlvl:14",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 5147,
+            "steps": 7663,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.29247245425293333,
+            "max_depth": 14,
+            "milestone": "Dlvl:14",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 5147,
+            "steps": 7663,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 5243,
+            "steps": 8111,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 5243,
+            "steps": 8111,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3014,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a pit viper",
+            "turns": 5356,
+            "steps": 9090,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.34007883702829594,
+            "max_depth": 17,
+            "milestone": "Dlvl:17",
+            "status": "completed",
+            "cause_of_death": "killed by a giant spider",
+            "turns": 5525,
+            "steps": 9615,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.34007883702829594,
+            "max_depth": 17,
+            "milestone": "Dlvl:17",
+            "status": "completed",
+            "cause_of_death": "killed by a giant spider",
+            "turns": 5525,
+            "steps": 9615,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a pit viper",
+            "turns": 5356,
+            "steps": 9090,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a soldier",
+            "turns": 5336,
+            "steps": 9134,
+            "ascended": false
+          }
+        }
+      }
+    ]
+  },
+  {
+    "identity": "hea-gno-neu-fem",
+    "batch": "public",
+    "means": {
+      "be9cdf4": 0.39168283751956173,
+      "ffbe2f3": 0.17168699355916647,
+      "4ce0ffa": 0.17168699355916647,
+      "1c97a04": 0.39168283751956173,
+      "446670f": 0.3790915645206029
+    },
+    "above_baseline": [],
+    "below_baseline": [],
+    "games": [
+      {
+        "seed": 0,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a bolt of cold",
+            "turns": 5437,
+            "steps": 8512,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.0507583712345433,
+            "max_depth": 3,
+            "milestone": "Xp:7",
+            "status": "completed",
+            "cause_of_death": "killed by a giant ant",
+            "turns": 13377,
+            "steps": 18768,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.0507583712345433,
+            "max_depth": 3,
+            "milestone": "Xp:7",
+            "status": "completed",
+            "cause_of_death": "killed by a giant ant",
+            "turns": 13377,
+            "steps": 18768,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a bolt of cold",
+            "turns": 5437,
+            "steps": 8512,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by a bolt of cold",
+            "turns": 5437,
+            "steps": 8512,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 1,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a Grey-elf",
+            "turns": 3858,
+            "steps": 6056,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by an Elvenking",
+            "turns": 8782,
+            "steps": 15095,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by an Elvenking",
+            "turns": 8782,
+            "steps": 15095,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a Grey-elf",
+            "turns": 3858,
+            "steps": 6056,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a Grey-elf",
+            "turns": 3858,
+            "steps": 6056,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 2,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.0695812141543123,
+            "max_depth": 8,
+            "milestone": "Dlvl:8",
+            "status": "completed",
+            "cause_of_death": "killed by a jaguar",
+            "turns": 5230,
+            "steps": 6550,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.036887590648350246,
+            "max_depth": 3,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rothe",
+            "turns": 10798,
+            "steps": 14287,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.036887590648350246,
+            "max_depth": 3,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rothe",
+            "turns": 10798,
+            "steps": 14287,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.0695812141543123,
+            "max_depth": 8,
+            "milestone": "Dlvl:8",
+            "status": "completed",
+            "cause_of_death": "killed by a jaguar",
+            "turns": 5230,
+            "steps": 6550,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.0695812141543123,
+            "max_depth": 8,
+            "milestone": "Dlvl:8",
+            "status": "completed",
+            "cause_of_death": "killed by a jaguar",
+            "turns": 5230,
+            "steps": 6550,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 2752,
+            "steps": 3282,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a captain",
+            "turns": 11797,
+            "steps": 15690,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a captain",
+            "turns": 11797,
+            "steps": 15690,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 2752,
+            "steps": 3282,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 2752,
+            "steps": 3282,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 4,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 3143,
+            "steps": 3928,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.036887590648350246,
+            "max_depth": 2,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a giant ant",
+            "turns": 11887,
+            "steps": 28266,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.036887590648350246,
+            "max_depth": 2,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a giant ant",
+            "turns": 11887,
+            "steps": 28266,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 3143,
+            "steps": 3928,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 3143,
+            "steps": 3928,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 5,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an Elvenking",
+            "turns": 3272,
+            "steps": 4108,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.036887590648350246,
+            "max_depth": 3,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rothe",
+            "turns": 9971,
+            "steps": 20470,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.036887590648350246,
+            "max_depth": 3,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rothe",
+            "turns": 9971,
+            "steps": 20470,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an Elvenking",
+            "turns": 3272,
+            "steps": 4108,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an Elvenking",
+            "turns": 3272,
+            "steps": 4108,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 6,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.036887590648350246,
+            "max_depth": 4,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rabid rat",
+            "turns": 3904,
+            "steps": 6074,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by an ogre lord",
+            "turns": 14421,
+            "steps": 19597,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by an ogre lord",
+            "turns": 14421,
+            "steps": 19597,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.036887590648350246,
+            "max_depth": 4,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rabid rat",
+            "turns": 3904,
+            "steps": 6074,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.036887590648350246,
+            "max_depth": 4,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rabid rat",
+            "turns": 3904,
+            "steps": 6074,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 7,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an Aleax",
+            "turns": 3723,
+            "steps": 5189,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "died of starvation",
+            "turns": 8877,
+            "steps": 11513,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "died of starvation",
+            "turns": 8877,
+            "steps": 11513,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an Aleax",
+            "turns": 3723,
+            "steps": 5189,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an Aleax",
+            "turns": 3716,
+            "steps": 5110,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 8,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an Elvenking",
+            "turns": 9775,
+            "steps": 14937,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.036887590648350246,
+            "max_depth": 3,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rothe",
+            "turns": 11366,
+            "steps": 12725,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.036887590648350246,
+            "max_depth": 3,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a rothe",
+            "turns": 11366,
+            "steps": 12725,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a cobra",
+            "turns": 9741,
+            "steps": 15241,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a cobra",
+            "turns": 9741,
+            "steps": 15241,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 9,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an elven arrow",
+            "turns": 4829,
+            "steps": 6755,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 14247,
+            "steps": 23127,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5067605633802816,
+            "max_depth": 26,
+            "milestone": "Dlvl:26",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 14247,
+            "steps": 23127,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an elven arrow",
+            "turns": 4829,
+            "steps": 6755,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.3654881095022441,
+            "max_depth": 19,
+            "milestone": "Dlvl:19",
+            "status": "completed",
+            "cause_of_death": "killed by an elf-lord",
+            "turns": 4599,
+            "steps": 6348,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 10,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.6015648510382184,
+            "max_depth": 28,
+            "milestone": "Dlvl:28",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 7845,
+            "steps": 10139,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.09770935198701912,
+            "max_depth": 9,
+            "milestone": "Dlvl:9",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 14368,
+            "steps": 18270,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.09770935198701912,
+            "max_depth": 9,
+            "milestone": "Dlvl:9",
+            "status": "completed",
+            "cause_of_death": "killed by a Green-elf",
+            "turns": 14368,
+            "steps": 18270,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.6015648510382184,
+            "max_depth": 28,
+            "milestone": "Dlvl:28",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 7845,
+            "steps": 10139,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.6015648510382184,
+            "max_depth": 28,
+            "milestone": "Dlvl:28",
+            "status": "completed",
+            "cause_of_death": "killed by a purple worm",
+            "turns": 8109,
+            "steps": 10903,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 11,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 2937,
+            "steps": 4572,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.02081163581974355,
+            "max_depth": 1,
+            "milestone": "Xp:3",
+            "status": "completed",
+            "cause_of_death": "killed by a gas spore's explosion",
+            "turns": 3737,
+            "steps": 4070,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.02081163581974355,
+            "max_depth": 1,
+            "milestone": "Xp:3",
+            "status": "completed",
+            "cause_of_death": "killed by a gas spore's explosion",
+            "turns": 3737,
+            "steps": 4070,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 2937,
+            "steps": 4572,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "drowned in deep water",
+            "turns": 2937,
+            "steps": 4572,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 12,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a fire giant",
+            "turns": 9087,
+            "steps": 16546,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.4258360748858015,
+            "max_depth": 23,
+            "milestone": "Dlvl:23",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 13565,
+            "steps": 17241,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.4258360748858015,
+            "max_depth": 23,
+            "milestone": "Dlvl:23",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 13565,
+            "steps": 17241,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a fire giant",
+            "turns": 9087,
+            "steps": 16546,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a fire giant",
+            "turns": 9087,
+            "steps": 16546,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 13,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.0507583712345433,
+            "max_depth": 3,
+            "milestone": "Xp:7",
+            "status": "completed",
+            "cause_of_death": "killed by a black unicorn",
+            "turns": 6788,
+            "steps": 11733,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 15410,
+            "steps": 22552,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a leocrotta",
+            "turns": 15410,
+            "steps": 22552,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.0507583712345433,
+            "max_depth": 3,
+            "milestone": "Xp:7",
+            "status": "completed",
+            "cause_of_death": "killed by a black unicorn",
+            "turns": 6788,
+            "steps": 11733,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.0507583712345433,
+            "max_depth": 3,
+            "milestone": "Xp:7",
+            "status": "completed",
+            "cause_of_death": "killed by a black unicorn",
+            "turns": 6788,
+            "steps": 11733,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 14,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.3654881095022441,
+            "max_depth": 19,
+            "milestone": "Dlvl:19",
+            "status": "completed",
+            "cause_of_death": "drowned in a pool of water by a giant eel",
+            "turns": 4836,
+            "steps": 5744,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.07453595273884014,
+            "max_depth": 3,
+            "milestone": "Xp:8",
+            "status": "completed",
+            "cause_of_death": "killed by a gecko",
+            "turns": 25327,
+            "steps": 58071,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.07453595273884014,
+            "max_depth": 3,
+            "milestone": "Xp:8",
+            "status": "completed",
+            "cause_of_death": "killed by a gecko",
+            "turns": 25327,
+            "steps": 58071,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.3654881095022441,
+            "max_depth": 19,
+            "milestone": "Dlvl:19",
+            "status": "completed",
+            "cause_of_death": "drowned in a pool of water by a giant eel",
+            "turns": 4836,
+            "steps": 5744,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.3654881095022441,
+            "max_depth": 19,
+            "milestone": "Dlvl:19",
+            "status": "completed",
+            "cause_of_death": "drowned in a pool of water by a giant eel",
+            "turns": 4836,
+            "steps": 5744,
+            "ascended": false
+          }
+        }
+      }
+    ]
+  },
+  {
+    "identity": "hea-gno-neu-fem",
+    "batch": "validation",
+    "means": {
+      "be9cdf4": 0.21141318369960643,
+      "ffbe2f3": 0.16998027916104338,
+      "4ce0ffa": 0.16998027916104338,
+      "1c97a04": 0.21141318369960643,
+      "446670f": 0.2079302549059446
+    },
+    "above_baseline": [],
+    "below_baseline": [],
+    "games": [
+      {
+        "seed": 3000,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.026482449457437766,
+            "max_depth": 4,
+            "milestone": "Dlvl:5",
+            "status": "completed",
+            "cause_of_death": "killed by a dwarf",
+            "turns": 2418,
+            "steps": 3443,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.29247245425293333,
+            "max_depth": 14,
+            "milestone": "Dlvl:14",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 13069,
+            "steps": 18095,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.29247245425293333,
+            "max_depth": 14,
+            "milestone": "Dlvl:14",
+            "status": "completed",
+            "cause_of_death": "killed by a Woodland-elf",
+            "turns": 13069,
+            "steps": 18095,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.026482449457437766,
+            "max_depth": 4,
+            "milestone": "Dlvl:5",
+            "status": "completed",
+            "cause_of_death": "killed by a dwarf",
+            "turns": 2418,
+            "steps": 3443,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.026482449457437766,
+            "max_depth": 4,
+            "milestone": "Dlvl:5",
+            "status": "completed",
+            "cause_of_death": "killed by a dwarf",
+            "turns": 2418,
+            "steps": 3443,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3001,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.026482449457437766,
+            "max_depth": 5,
+            "milestone": "Dlvl:5",
+            "status": "completed",
+            "cause_of_death": "killed by a rock mole",
+            "turns": 3168,
+            "steps": 3396,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a jackal",
+            "turns": 16379,
+            "steps": 25215,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a jackal",
+            "turns": 16379,
+            "steps": 25215,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.026482449457437766,
+            "max_depth": 5,
+            "milestone": "Dlvl:5",
+            "status": "completed",
+            "cause_of_death": "killed by a rock mole",
+            "turns": 3168,
+            "steps": 3396,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.026482449457437766,
+            "max_depth": 5,
+            "milestone": "Dlvl:5",
+            "status": "completed",
+            "cause_of_death": "killed by a rock mole",
+            "turns": 3168,
+            "steps": 3396,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3002,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a baby red dragon",
+            "turns": 4696,
+            "steps": 6108,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.036887590648350246,
+            "max_depth": 1,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "died of starvation",
+            "turns": 25913,
+            "steps": 94395,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.036887590648350246,
+            "max_depth": 1,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "died of starvation",
+            "turns": 25913,
+            "steps": 94395,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a baby red dragon",
+            "turns": 4696,
+            "steps": 6108,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.1612677822768481,
+            "max_depth": 11,
+            "milestone": "Dlvl:11",
+            "status": "completed",
+            "cause_of_death": "killed by a baby red dragon",
+            "turns": 4696,
+            "steps": 6108,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3003,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.017539535798967013,
+            "max_depth": 3,
+            "milestone": "Dlvl:3",
+            "status": "completed",
+            "cause_of_death": "killed by a giant rat",
+            "turns": 1477,
+            "steps": 1811,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.036887590648350246,
+            "max_depth": 2,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by an iguana",
+            "turns": 11060,
+            "steps": 18975,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.036887590648350246,
+            "max_depth": 2,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by an iguana",
+            "turns": 11060,
+            "steps": 18975,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.017539535798967013,
+            "max_depth": 3,
+            "milestone": "Dlvl:3",
+            "status": "completed",
+            "cause_of_death": "killed by a giant rat",
+            "turns": 1477,
+            "steps": 1811,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.017539535798967013,
+            "max_depth": 3,
+            "milestone": "Dlvl:3",
+            "status": "completed",
+            "cause_of_death": "killed by a giant rat",
+            "turns": 1477,
+            "steps": 1811,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3004,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by a soldier",
+            "turns": 4456,
+            "steps": 5321,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a wererat",
+            "turns": 10459,
+            "steps": 15477,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a wererat",
+            "turns": 10459,
+            "steps": 15477,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by a soldier",
+            "turns": 4456,
+            "steps": 5321,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by a soldier",
+            "turns": 4456,
+            "steps": 5321,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3005,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.036887590648350246,
+            "max_depth": 5,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a hallucinogen-distorted killer bee",
+            "turns": 6565,
+            "steps": 14004,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.0507583712345433,
+            "max_depth": 3,
+            "milestone": "Xp:7",
+            "status": "completed",
+            "cause_of_death": "killed by an Uruk-hai",
+            "turns": 17489,
+            "steps": 33933,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.0507583712345433,
+            "max_depth": 3,
+            "milestone": "Xp:7",
+            "status": "completed",
+            "cause_of_death": "killed by an Uruk-hai",
+            "turns": 17489,
+            "steps": 33933,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.036887590648350246,
+            "max_depth": 5,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a hallucinogen-distorted killer bee",
+            "turns": 6565,
+            "steps": 14004,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.036887590648350246,
+            "max_depth": 5,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a hallucinogen-distorted killer bee",
+            "turns": 6565,
+            "steps": 14004,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3006,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.02081163581974355,
+            "max_depth": 3,
+            "milestone": "Xp:3",
+            "status": "completed",
+            "cause_of_death": "killed by a werejackal",
+            "turns": 3023,
+            "steps": 3563,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.029108986017138745,
+            "max_depth": 2,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a wand",
+            "turns": 5751,
+            "steps": 6680,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.029108986017138745,
+            "max_depth": 2,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a wand",
+            "turns": 5751,
+            "steps": 6680,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.02081163581974355,
+            "max_depth": 3,
+            "milestone": "Xp:3",
+            "status": "completed",
+            "cause_of_death": "killed by a werejackal",
+            "turns": 3023,
+            "steps": 3563,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.02081163581974355,
+            "max_depth": 3,
+            "milestone": "Xp:3",
+            "status": "completed",
+            "cause_of_death": "killed by a werejackal",
+            "turns": 3023,
+            "steps": 3563,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3007,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 3641,
+            "steps": 4720,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.036887590648350246,
+            "max_depth": 4,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a jackal",
+            "turns": 9952,
+            "steps": 13362,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.036887590648350246,
+            "max_depth": 4,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a jackal",
+            "turns": 9952,
+            "steps": 13362,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.445181408701678,
+            "max_depth": 24,
+            "milestone": "Dlvl:24",
+            "status": "completed",
+            "cause_of_death": "killed by a raven",
+            "turns": 3641,
+            "steps": 4720,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.39293747679675045,
+            "max_depth": 21,
+            "milestone": "Dlvl:21",
+            "status": "completed",
+            "cause_of_death": "killed by an ogre king",
+            "turns": 3963,
+            "steps": 5625,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3008,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.4258360748858015,
+            "max_depth": 23,
+            "milestone": "Dlvl:23",
+            "status": "completed",
+            "cause_of_death": "killed by a pit viper",
+            "turns": 5130,
+            "steps": 6922,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.036887590648350246,
+            "max_depth": 3,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a hill orc",
+            "turns": 13602,
+            "steps": 16038,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.036887590648350246,
+            "max_depth": 3,
+            "milestone": "Xp:6",
+            "status": "completed",
+            "cause_of_death": "killed by a hill orc",
+            "turns": 13602,
+            "steps": 16038,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.4258360748858015,
+            "max_depth": 23,
+            "milestone": "Dlvl:23",
+            "status": "completed",
+            "cause_of_death": "killed by a pit viper",
+            "turns": 5130,
+            "steps": 6922,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.4258360748858015,
+            "max_depth": 23,
+            "milestone": "Dlvl:23",
+            "status": "completed",
+            "cause_of_death": "killed by a pit viper",
+            "turns": 5130,
+            "steps": 6922,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3009,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an invisible stalker",
+            "turns": 4733,
+            "steps": 7707,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a minotaur",
+            "turns": 15893,
+            "steps": 22171,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a black naga",
+            "turns": 14071,
+            "steps": 21497,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an invisible stalker",
+            "turns": 4733,
+            "steps": 7707,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by an invisible stalker",
+            "turns": 4733,
+            "steps": 7707,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3010,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.02081163581974355,
+            "max_depth": 2,
+            "milestone": "Xp:3",
+            "status": "completed",
+            "cause_of_death": "died of starvation",
+            "turns": 28442,
+            "steps": 26684,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.029108986017138745,
+            "max_depth": 2,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a wererat",
+            "turns": 8390,
+            "steps": 9840,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.029108986017138745,
+            "max_depth": 2,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a wererat",
+            "turns": 8390,
+            "steps": 9840,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.02081163581974355,
+            "max_depth": 2,
+            "milestone": "Xp:3",
+            "status": "completed",
+            "cause_of_death": "died of starvation",
+            "turns": 28442,
+            "steps": 26684,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.02081163581974355,
+            "max_depth": 2,
+            "milestone": "Xp:3",
+            "status": "completed",
+            "cause_of_death": "died of starvation",
+            "turns": 28442,
+            "steps": 26684,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3011,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by an ice vortex",
+            "turns": 3779,
+            "steps": 5003,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a giant ant",
+            "turns": 9934,
+            "steps": 11382,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a giant ant",
+            "turns": 9934,
+            "steps": 11382,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by an ice vortex",
+            "turns": 3779,
+            "steps": 5003,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.40832255575976223,
+            "max_depth": 22,
+            "milestone": "Dlvl:22",
+            "status": "completed",
+            "cause_of_death": "killed by an ice vortex",
+            "turns": 3779,
+            "steps": 5003,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3012,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a bolt of fire",
+            "turns": 5341,
+            "steps": 6062,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an invisible titan",
+            "turns": 13370,
+            "steps": 19993,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.46637631565303056,
+            "max_depth": 25,
+            "milestone": "Dlvl:25",
+            "status": "completed",
+            "cause_of_death": "killed by an invisible titan",
+            "turns": 13370,
+            "steps": 19993,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a bolt of fire",
+            "turns": 5341,
+            "steps": 6062,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.029108986017138745,
+            "max_depth": 3,
+            "milestone": "Xp:5",
+            "status": "completed",
+            "cause_of_death": "killed by a bolt of fire",
+            "turns": 5341,
+            "steps": 6062,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3013,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a wolf",
+            "turns": 6883,
+            "steps": 11153,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a lizard",
+            "turns": 17732,
+            "steps": 22859,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a lizard",
+            "turns": 17732,
+            "steps": 22859,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a wolf",
+            "turns": 6883,
+            "steps": 11153,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.5543572044866264,
+            "max_depth": 27,
+            "milestone": "Dlvl:27",
+            "status": "completed",
+            "cause_of_death": "killed by a wolf",
+            "turns": 6883,
+            "steps": 11153,
+            "ascended": false
+          }
+        }
+      },
+      {
+        "seed": 3014,
+        "runs": {
+          "be9cdf4": {
+            "progress": 0.035428686118173014,
+            "max_depth": 3,
+            "milestone": "Dlvl:6",
+            "status": "completed",
+            "cause_of_death": "killed by a bugbear",
+            "turns": 6201,
+            "steps": 10664,
+            "ascended": false
+          },
+          "ffbe2f3": {
+            "progress": 0.20612854836308672,
+            "max_depth": 12,
+            "milestone": "Dlvl:12",
+            "status": "completed",
+            "cause_of_death": "killed by a sergeant",
+            "turns": 17236,
+            "steps": 23697,
+            "ascended": false
+          },
+          "4ce0ffa": {
+            "progress": 0.20612854836308672,
+            "max_depth": 12,
+            "milestone": "Dlvl:12",
+            "status": "completed",
+            "cause_of_death": "killed by a sergeant",
+            "turns": 17236,
+            "steps": 23697,
+            "ascended": false
+          },
+          "1c97a04": {
+            "progress": 0.035428686118173014,
+            "max_depth": 3,
+            "milestone": "Dlvl:6",
+            "status": "completed",
+            "cause_of_death": "killed by a bugbear",
+            "turns": 6201,
+            "steps": 10664,
+            "ascended": false
+          },
+          "446670f": {
+            "progress": 0.035428686118173014,
+            "max_depth": 3,
+            "milestone": "Dlvl:6",
+            "status": "completed",
+            "cause_of_death": "killed by a bugbear",
+            "turns": 6201,
+            "steps": 10664,
+            "ascended": false
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1019 @@
+{
+  "run": "https://github.com/IlyaBolkisev/nethacker/actions/runs/46852503832",
+  "harness": "baab0c4f3fd0e7dae444d0314fbd92e5dae93fbb",
+  "identity": "arc-gno-neu-fem",
+  "bots": {
+    "base": "be9cdf41f992604c6d95702640e36f36b922714e",
+    "prayer": "1c97a0473d40bd1e17e8b4cef5a9d427ec19954d"
+  },
+  "results": [
+    {
+      "seed": 3008,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 9492
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 9492,
+        "progress": 0.40832255575976223,
+        "turns": 5927,
+        "max_depth": 22,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:22",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "tail": [
+        {
+          "i": 9480,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You read: \"Elbereth\".  You see no objects here.",
+          "action": [
+            "WHATIS",
+            47
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9481,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "MOVEFAR",
+            77
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9482,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9483,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "ENHANCE",
+            229
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9484,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9485,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9486,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9487,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "There is a pit here.  Something is written here in the dust.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9488,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You read: \"Elbereth\".  You see no objects here.",
+          "action": [
+            "WIELD",
+            119
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9489,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to wield? [- aeps or ?*]",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9490,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            35,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "a - a blessed +2 bullwhip (weapon in hand).",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9491,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            24,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "e - a +0 pick-axe (alternate weapon; not wielded).  The minotaur hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 9492,
+          "t": 5927,
+          "xy": [
+            57,
+            3
+          ],
+          "hp": [
+            0,
+            40
+          ],
+          "dl": 22,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            22
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The minotaur hits!  The minotaur butts!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              56,
+              3,
+              "minotaur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 3008,
+      "driver": "prayer",
+      "first_difference": {
+        "base": {
+          "identical_inputs": 9345
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 9345,
+        "progress": 0.3249071349317381,
+        "turns": 5812,
+        "max_depth": 16,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:16",
+        "cause_of_death": "killed by a Woodland-elf"
+      },
+      "tail": [
+        {
+          "i": 9333,
+          "t": 5808,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            40,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The Woodland-elf swings his runed broadsword.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9334,
+          "t": 5808,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            40,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The Woodland-elf misses!",
+          "action": [
+            "NW",
+            121
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9335,
+          "t": 5809,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            40,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You miss the Woodland-elf.",
+          "action": [
+            "NW",
+            121
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9336,
+          "t": 5809,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            40,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You hit the Woodland-elf!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9337,
+          "t": 5809,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            29,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The Woodland-elf swings his runed broadsword.  The Woodland-elf hits!",
+          "action": [
+            "NW",
+            121
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9338,
+          "t": 5810,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            30,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You miss the Woodland-elf.",
+          "action": [
+            "NW",
+            121
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9339,
+          "t": 5810,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            30,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss the Woodland-elf.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9340,
+          "t": 5811,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            23,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The Woodland-elf swings his runed broadsword.  The Woodland-elf hits!",
+          "action": [
+            "NW",
+            121
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9341,
+          "t": 5811,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            23,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss the Woodland-elf.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9342,
+          "t": 5811,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            14,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The Woodland-elf swings his runed broadsword.  The Woodland-elf hits!",
+          "action": [
+            "NW",
+            121
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9343,
+          "t": 5812,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            14,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You miss the Woodland-elf.",
+          "action": [
+            "NW",
+            121
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9344,
+          "t": 5812,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            14,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss the Woodland-elf.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 9345,
+          "t": 5812,
+          "xy": [
+            9,
+            4
+          ],
+          "hp": [
+            14,
+            40
+          ],
+          "dl": 16,
+          "xl": 5,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The Woodland-elf swings his runed broadsword.  The Woodland-elf hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              8,
+              3,
+              "Woodland-elf"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "name": "First difference in logged observation fields across the two independent driver runs; each pair of policies agreed at every input within each run.",
+  "common_physical_inputs": 9209,
+  "first_observation_difference": {
+    "input": 9209,
+    "base_driver": {
+      "i": 9209,
+      "t": 5786,
+      "xy": [
+        9,
+        4
+      ],
+      "hp": [
+        40,
+        40
+      ],
+      "dl": 16,
+      "xl": 5,
+      "ac": 3,
+      "hunger": 1,
+      "level": [
+        0,
+        16
+      ],
+      "misc": [
+        0,
+        0,
+        0
+      ],
+      "msg": "You see here 188 gold pieces.",
+      "action": [
+        "LOOK",
+        58
+      ],
+      "near": [
+        [
+          7,
+          4,
+          "black unicorn"
+        ]
+      ]
+    },
+    "prayer_driver": {
+      "i": 9209,
+      "t": 5786,
+      "xy": [
+        9,
+        4
+      ],
+      "hp": [
+        40,
+        40
+      ],
+      "dl": 16,
+      "xl": 5,
+      "ac": 3,
+      "hunger": 1,
+      "level": [
+        0,
+        16
+      ],
+      "misc": [
+        0,
+        0,
+        0
+      ],
+      "msg": "",
+      "action": [
+        "LOOK",
+        58
+      ],
+      "near": []
+    }
+  },
+  "first_action_difference": {
+    "input": 9210,
+    "base_driver": {
+      "i": 9210,
+      "t": 5786,
+      "xy": [
+        9,
+        4
+      ],
+      "hp": [
+        40,
+        40
+      ],
+      "dl": 16,
+      "xl": 5,
+      "ac": 3,
+      "hunger": 1,
+      "level": [
+        0,
+        16
+      ],
+      "misc": [
+        0,
+        0,
+        0
+      ],
+      "msg": "You see here 188 gold pieces.",
+      "action": [
+        "WHATIS",
+        47
+      ],
+      "near": [
+        [
+          7,
+          4,
+          "black unicorn"
+        ]
+      ]
+    },
+    "prayer_driver": {
+      "i": 9210,
+      "t": 5786,
+      "xy": [
+        9,
+        4
+      ],
+      "hp": [
+        40,
+        40
+      ],
+      "dl": 16,
+      "xl": 5,
+      "ac": 3,
+      "hunger": 1,
+      "level": [
+        0,
+        16
+      ],
+      "misc": [
+        0,
+        0,
+        0
+      ],
+      "msg": "You see no objects here.",
+      "action": [
+        "APPLY",
+        97
+      ],
+      "near": []
+    }
+  },
+  "shared_preceding_frames": [
+    {
+      "i": 9205,
+      "t": 5772,
+      "xy": [
+        33,
+        15
+      ],
+      "hp": [
+        40,
+        40
+      ],
+      "dl": 15,
+      "xl": 5,
+      "ac": 3,
+      "hunger": 1,
+      "level": [
+        0,
+        15
+      ],
+      "misc": [
+        1,
+        0,
+        0
+      ],
+      "msg": "What do you want to use or apply? [aehm or ?*]",
+      "action": [
+        "EAT",
+        101
+      ],
+      "near": [
+        [
+          35,
+          16,
+          "owlbear"
+        ]
+      ]
+    },
+    {
+      "i": 9206,
+      "t": 5772,
+      "xy": [
+        33,
+        15
+      ],
+      "hp": [
+        40,
+        40
+      ],
+      "dl": 15,
+      "xl": 5,
+      "ac": 3,
+      "hunger": 1,
+      "level": [
+        0,
+        15
+      ],
+      "misc": [
+        1,
+        0,
+        0
+      ],
+      "msg": "In what direction do you want to dig? [yku>]",
+      "action": [
+        "DOWN",
+        62
+      ],
+      "near": [
+        [
+          35,
+          16,
+          "owlbear"
+        ]
+      ]
+    },
+    {
+      "i": 9207,
+      "t": 5785,
+      "xy": [
+        33,
+        15
+      ],
+      "hp": [
+        40,
+        40
+      ],
+      "dl": 15,
+      "xl": 5,
+      "ac": 3,
+      "hunger": 1,
+      "level": [
+        0,
+        15
+      ],
+      "misc": [
+        0,
+        0,
+        1
+      ],
+      "msg": "You continue digging downward.  You dig a hole through the floor.",
+      "action": [
+        "SPACE",
+        32
+      ],
+      "near": []
+    },
+    {
+      "i": 9208,
+      "t": 5785,
+      "xy": [
+        33,
+        15
+      ],
+      "hp": [
+        40,
+        40
+      ],
+      "dl": 15,
+      "xl": 5,
+      "ac": 3,
+      "hunger": 1,
+      "level": [
+        0,
+        15
+      ],
+      "misc": [
+        0,
+        0,
+        1
+      ],
+      "msg": "You fall through...",
+      "action": [
+        "SPACE",
+        32
+      ],
+      "near": []
+    }
+  ]
+}

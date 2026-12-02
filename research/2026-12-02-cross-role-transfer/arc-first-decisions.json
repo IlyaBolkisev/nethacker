@@ -1,0 +1,8329 @@
+{
+  "run": "https://github.com/IlyaBolkisev/nethacker/actions/runs/46851838329",
+  "harness": "3b6cae6155b9cf8378c523b5815dba1b281ac120",
+  "identity": "arc-gno-neu-fem",
+  "bots": {
+    "base": "be9cdf41f992604c6d95702640e36f36b922714e",
+    "prayer": "1c97a0473d40bd1e17e8b4cef5a9d427ec19954d"
+  },
+  "results": [
+    {
+      "seed": 0,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 11171
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 11171,
+        "progress": 0.5543572044866264,
+        "turns": 7506,
+        "max_depth": 27,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:27",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "tail": [
+        {
+          "i": 11159,
+          "t": 7505,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            30,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elber",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11160,
+          "t": 7505,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            30,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elbere",
+          "action": [
+            "THROW",
+            116
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11161,
+          "t": 7505,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            30,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elberet",
+          "action": [
+            "W",
+            104
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11162,
+          "t": 7505,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            30,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elbereth",
+          "action": [
+            "MORE",
+            13
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11163,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            31,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11164,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            31,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Something is written here in the dust.  You read: \"Elbereth\".",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11165,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            31,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You see no objects here.",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11166,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            31,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Something is written here in the dust.  You read: \"Elbereth\".",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11167,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            31,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You see no objects here.",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11168,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            31,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to use or apply? [aefhimnuvBGI or ?*]",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11169,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            31,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction do you want to dig? [ykunb>]",
+          "action": [
+            "DOWN",
+            62
+          ],
+          "near": [
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11170,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            31,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You start digging downward.  You stop digging.  You hear a door open.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              4,
+              4,
+              "minotaur"
+            ],
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        },
+        {
+          "i": 11171,
+          "t": 7506,
+          "xy": [
+            4,
+            3
+          ],
+          "hp": [
+            0,
+            43
+          ],
+          "dl": 27,
+          "xl": 6,
+          "ac": 3,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The minotaur hits!  The minotaur hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              4,
+              4,
+              "minotaur"
+            ],
+            [
+              4,
+              5,
+              "incubus"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 12777
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 12777,
+        "progress": 0.6015648510382184,
+        "turns": 4807,
+        "max_depth": 28,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:28",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "tail": [
+        {
+          "i": 12765,
+          "t": 4806,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              22,
+              12,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12766,
+          "t": 4806,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              22,
+              12,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12767,
+          "t": 4806,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Something is written here in the dust.  You read: \"Elbereth\".",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              22,
+              12,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12768,
+          "t": 4806,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You see no objects here.",
+          "action": [
+            "SEARCH",
+            115
+          ],
+          "near": [
+            [
+              22,
+              12,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12769,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              22,
+              12,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12770,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Something is written here in the dust.  You read: \"Elbereth\".",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              22,
+              12,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12771,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You see no objects here.",
+          "action": [
+            "SEARCH",
+            115
+          ],
+          "near": [
+            [
+              22,
+              12,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12772,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              22,
+              11,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12773,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Something is written here in the dust.  You read: \"Elbereth\".",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              22,
+              11,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12774,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You see no objects here.",
+          "action": [
+            "WIELD",
+            119
+          ],
+          "near": [
+            [
+              22,
+              11,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12775,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to wield? [- ae or ?*]",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              22,
+              11,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12776,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            13,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "a - a +2 bullwhip (weapon in hand).",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              22,
+              11,
+              "minotaur"
+            ]
+          ]
+        },
+        {
+          "i": 12777,
+          "t": 4807,
+          "xy": [
+            22,
+            10
+          ],
+          "hp": [
+            0,
+            40
+          ],
+          "dl": 28,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            28
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "e - a +0 pick-axe (alternate weapon; not wielded).  The minotaur hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              22,
+              11,
+              "minotaur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 13602
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 13602,
+        "progress": 0.46637631565303056,
+        "turns": 5658,
+        "max_depth": 25,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:25",
+        "cause_of_death": "killed by a raven"
+      },
+      "tail": [
+        {
+          "i": 13590,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "It bites!  It bites!  It bites!  It bites!",
+          "action": [
+            "ENGRAVE",
+            69
+          ],
+          "near": []
+        },
+        {
+          "i": 13591,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to write with? [- ai or ?*]",
+          "action": [
+            "MINUS",
+            45
+          ],
+          "near": []
+        },
+        {
+          "i": 13592,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            1
+          ],
+          "msg": "You write in the dust with your fingertip.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        },
+        {
+          "i": 13593,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here?",
+          "action": [
+            "ENGRAVE",
+            69
+          ],
+          "near": []
+        },
+        {
+          "i": 13594,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? E",
+          "action": [
+            "E",
+            108
+          ],
+          "near": []
+        },
+        {
+          "i": 13595,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? El",
+          "action": [
+            "SW",
+            98
+          ],
+          "near": []
+        },
+        {
+          "i": 13596,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elb",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": []
+        },
+        {
+          "i": 13597,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elbe",
+          "action": [
+            "READ",
+            114
+          ],
+          "near": []
+        },
+        {
+          "i": 13598,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elber",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": []
+        },
+        {
+          "i": 13599,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elbere",
+          "action": [
+            "THROW",
+            116
+          ],
+          "near": []
+        },
+        {
+          "i": 13600,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elberet",
+          "action": [
+            "W",
+            104
+          ],
+          "near": []
+        },
+        {
+          "i": 13601,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            9,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elbereth",
+          "action": [
+            "MORE",
+            13
+          ],
+          "near": []
+        },
+        {
+          "i": 13602,
+          "t": 5658,
+          "xy": [
+            37,
+            4
+          ],
+          "hp": [
+            0,
+            42
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 6,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "It bites!  It bites!  It bites!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 15153
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 15153,
+        "progress": 0.7232124894378948,
+        "turns": 6738,
+        "max_depth": 28,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:33",
+        "cause_of_death": "killed by invisible Juiblex"
+      },
+      "tail": [
+        {
+          "i": 15141,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            10,
+            35
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": -2,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "NE",
+            117
+          ],
+          "near": [
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15142,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            10,
+            35
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": -2,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss it.  You hit it.  You hit it.  You miss it.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15143,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            3,
+            35
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": -2,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The wolf misses it.  The wolf bites!  The giant mummy hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15144,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            26,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The giant mummy hits!  You return to gnomish form!",
+          "action": [
+            "WHATIS",
+            47
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15145,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            26,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "MOVEFAR",
+            77
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15146,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            26,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15147,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            26,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WIELD",
+            119
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15148,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            26,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to wield? [- ae or ?*]",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15149,
+          "t": 6737,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            26,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "a - a +2 bullwhip (weapon in hand).",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15150,
+          "t": 6738,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            26,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "e - a +0 pick-axe (alternate weapon; not wielded).",
+          "action": [
+            "NE",
+            117
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15151,
+          "t": 6738,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss it.  The wolf misses it.  The wolf bites!  It engulfs you!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15152,
+          "t": 6738,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You are released from the trap!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              16,
+              "elf-lord"
+            ],
+            [
+              72,
+              16,
+              "wolf"
+            ],
+            [
+              70,
+              17,
+              "giant mummy"
+            ]
+          ]
+        },
+        {
+          "i": 15153,
+          "t": 6738,
+          "xy": [
+            71,
+            16
+          ],
+          "hp": [
+            0,
+            29
+          ],
+          "dl": 33,
+          "xl": 5,
+          "ac": 10,
+          "hunger": 1,
+          "level": [
+            1,
+            5
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You feel deathly sick.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 11395
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 11395,
+        "progress": 0.5067605633802816,
+        "turns": 4610,
+        "max_depth": 26,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:26",
+        "cause_of_death": "drowned in deep water"
+      },
+      "tail": [
+        {
+          "i": 11383,
+          "t": 4605,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            20,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11384,
+          "t": 4606,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You can see again.",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "black naga"
+            ],
+            [
+              64,
+              16,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "snake"
+            ],
+            [
+              64,
+              19,
+              "pit viper"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11385,
+          "t": 4606,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Something is written here in the dust.  You read: \"Elbereth\".",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "black naga"
+            ],
+            [
+              64,
+              16,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "snake"
+            ],
+            [
+              64,
+              19,
+              "pit viper"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11386,
+          "t": 4606,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You see no objects here.",
+          "action": [
+            "WHATIS",
+            47
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "black naga"
+            ],
+            [
+              64,
+              16,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "snake"
+            ],
+            [
+              64,
+              19,
+              "pit viper"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11387,
+          "t": 4606,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "MOVEFAR",
+            77
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "black naga"
+            ],
+            [
+              64,
+              16,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "snake"
+            ],
+            [
+              64,
+              19,
+              "pit viper"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11388,
+          "t": 4606,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "black naga"
+            ],
+            [
+              64,
+              16,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "snake"
+            ],
+            [
+              64,
+              19,
+              "pit viper"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11389,
+          "t": 4606,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "black naga"
+            ],
+            [
+              64,
+              16,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "snake"
+            ],
+            [
+              64,
+              19,
+              "pit viper"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11390,
+          "t": 4606,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to use or apply? [aefhiq or ?*]",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "black naga"
+            ],
+            [
+              64,
+              16,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "snake"
+            ],
+            [
+              64,
+              19,
+              "pit viper"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11391,
+          "t": 4606,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction do you want to dig? [>]",
+          "action": [
+            "DOWN",
+            62
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "black naga"
+            ],
+            [
+              64,
+              16,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "snake"
+            ],
+            [
+              64,
+              19,
+              "pit viper"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11392,
+          "t": 4609,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You start digging downward.  The snake turns to flee.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              63,
+              14,
+              "snake"
+            ],
+            [
+              65,
+              17,
+              "cobra"
+            ],
+            [
+              68,
+              17,
+              "cobra"
+            ],
+            [
+              63,
+              18,
+              "pit viper"
+            ],
+            [
+              63,
+              20,
+              "snake"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11393,
+          "t": 4610,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The cobra turns to flee.  As you dig, the hole fills with water!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              65,
+              17,
+              "cobra"
+            ],
+            [
+              68,
+              17,
+              "cobra"
+            ],
+            [
+              63,
+              18,
+              "pit viper"
+            ],
+            [
+              63,
+              20,
+              "snake"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11394,
+          "t": 4610,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You fall into the water!  You sink like a rock.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              65,
+              17,
+              "cobra"
+            ],
+            [
+              68,
+              17,
+              "cobra"
+            ],
+            [
+              63,
+              18,
+              "pit viper"
+            ],
+            [
+              63,
+              20,
+              "snake"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 11395,
+          "t": 4610,
+          "xy": [
+            66,
+            17
+          ],
+          "hp": [
+            21,
+            34
+          ],
+          "dl": 26,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            26
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Water gets into your sack named #0!  Your iron skull cap rusts!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              65,
+              17,
+              "cobra"
+            ],
+            [
+              68,
+              17,
+              "cobra"
+            ],
+            [
+              63,
+              18,
+              "pit viper"
+            ],
+            [
+              63,
+              20,
+              "snake"
+            ],
+            [
+              69,
+              20,
+              "python"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 12547
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 12547,
+        "progress": 0.46637631565303056,
+        "turns": 7861,
+        "max_depth": 25,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:25",
+        "cause_of_death": "killed by a cobra"
+      },
+      "tail": [
+        {
+          "i": 12535,
+          "t": 7857,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            12,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              74,
+              12,
+              "cobra"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              68,
+              15,
+              "python"
+            ],
+            [
+              73,
+              15,
+              "garter snake"
+            ],
+            [
+              70,
+              16,
+              "pit viper"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 12536,
+          "t": 7857,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            12,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "Something is written here in the dust.  You read: \"Elbereth\".",
+          "action": [
+            "PICKUP",
+            44
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              74,
+              12,
+              "cobra"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              68,
+              15,
+              "python"
+            ],
+            [
+              73,
+              15,
+              "garter snake"
+            ],
+            [
+              70,
+              16,
+              "pit viper"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 12537,
+          "t": 7857,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            12,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              74,
+              12,
+              "cobra"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              68,
+              15,
+              "python"
+            ],
+            [
+              73,
+              15,
+              "garter snake"
+            ],
+            [
+              70,
+              16,
+              "pit viper"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 12538,
+          "t": 7857,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            12,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              74,
+              12,
+              "cobra"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              68,
+              15,
+              "python"
+            ],
+            [
+              73,
+              15,
+              "garter snake"
+            ],
+            [
+              70,
+              16,
+              "pit viper"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 12539,
+          "t": 7857,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            12,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to use or apply? [aefhp or ?*]",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              74,
+              12,
+              "cobra"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              68,
+              15,
+              "python"
+            ],
+            [
+              73,
+              15,
+              "garter snake"
+            ],
+            [
+              70,
+              16,
+              "pit viper"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 12540,
+          "t": 7857,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            12,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction do you want to dig? [>]",
+          "action": [
+            "DOWN",
+            62
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              74,
+              12,
+              "cobra"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              68,
+              15,
+              "python"
+            ],
+            [
+              73,
+              15,
+              "garter snake"
+            ],
+            [
+              70,
+              16,
+              "pit viper"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ]
+          ]
+        },
+        {
+          "i": 12541,
+          "t": 7859,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            12,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You start digging downward.  The pit viper turns to flee.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              74,
+              14,
+              "garter snake"
+            ],
+            [
+              70,
+              15,
+              "python"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ],
+            [
+              68,
+              18,
+              "pit viper"
+            ]
+          ]
+        },
+        {
+          "i": 12542,
+          "t": 7861,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            13,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The python turns to flee.  The pit viper is caught in a bear trap!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              73,
+              15,
+              "cobra"
+            ],
+            [
+              69,
+              16,
+              "python"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ],
+            [
+              74,
+              16,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 12543,
+          "t": 7861,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            13,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "As you dig, the hole fills with water!  You fall into the water!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              73,
+              15,
+              "cobra"
+            ],
+            [
+              69,
+              16,
+              "python"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ],
+            [
+              74,
+              16,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 12544,
+          "t": 7861,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            13,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You sink like a rock.  Your pick-axe rusts completely!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              73,
+              15,
+              "cobra"
+            ],
+            [
+              69,
+              16,
+              "python"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ],
+            [
+              74,
+              16,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 12545,
+          "t": 7861,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            13,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Water gets into your sack named #0!  Your darts rust completely!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              73,
+              15,
+              "cobra"
+            ],
+            [
+              69,
+              16,
+              "python"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ],
+            [
+              74,
+              16,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 12546,
+          "t": 7861,
+          "xy": [
+            71,
+            15
+          ],
+          "hp": [
+            13,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You try to crawl out of the water.  Pheew!  That was close.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              72,
+              15,
+              "archeologist"
+            ],
+            [
+              73,
+              15,
+              "cobra"
+            ],
+            [
+              69,
+              16,
+              "python"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ],
+            [
+              74,
+              16,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 12547,
+          "t": 7861,
+          "xy": [
+            72,
+            15
+          ],
+          "hp": [
+            0,
+            38
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The cobra bites!  The cobra bites!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              70,
+              12,
+              "snake"
+            ],
+            [
+              71,
+              13,
+              "black naga hatchling"
+            ],
+            [
+              73,
+              15,
+              "cobra"
+            ],
+            [
+              69,
+              16,
+              "python"
+            ],
+            [
+              71,
+              16,
+              "python"
+            ],
+            [
+              73,
+              16,
+              "snake"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 6721
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 6721,
+        "progress": 0.39293747679675045,
+        "turns": 4465,
+        "max_depth": 21,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:21",
+        "cause_of_death": "killed by an elf-lord"
+      },
+      "tail": [
+        {
+          "i": 6709,
+          "t": 4462,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            36,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WIELD",
+            119
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6710,
+          "t": 4462,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            36,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to wield? [- ae or ?*]",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6711,
+          "t": 4462,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            36,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "a - a +2 bullwhip (weapon in hand).",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6712,
+          "t": 4463,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            36,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "e - a +0 pick-axe (alternate weapon; not wielded).",
+          "action": [
+            "S",
+            106
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6713,
+          "t": 4463,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            36,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You hit the elf-lord!  The elf-lord wields a runed short sword!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6714,
+          "t": 4463,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            26,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The elf-lord thrusts his runed short sword.  The elf-lord hits!",
+          "action": [
+            "S",
+            106
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6715,
+          "t": 4464,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            26,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You miss the elf-lord.",
+          "action": [
+            "S",
+            106
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6716,
+          "t": 4464,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            26,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You hit the elf-lord.  The elf-lord thrusts his runed short sword.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6717,
+          "t": 4464,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            21,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The elf-lord hits!  The elf-lord thrusts his runed short sword.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6718,
+          "t": 4464,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            12,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The elf-lord hits!",
+          "action": [
+            "S",
+            106
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6719,
+          "t": 4465,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            12,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You miss the elf-lord.",
+          "action": [
+            "S",
+            106
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6720,
+          "t": 4465,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            12,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You hit the elf-lord!  The elf-lord thrusts his runed short sword.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        },
+        {
+          "i": 6721,
+          "t": 4465,
+          "xy": [
+            39,
+            3
+          ],
+          "hp": [
+            0,
+            36
+          ],
+          "dl": 21,
+          "xl": 5,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            21
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The elf-lord hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              39,
+              4,
+              "elf-lord"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 7490
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 7490,
+        "progress": 0.7929718875502008,
+        "turns": 3647,
+        "max_depth": 19,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:47",
+        "cause_of_death": "killed by an ice devil"
+      },
+      "tail": [
+        {
+          "i": 7478,
+          "t": 3644,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "Call a scroll labeled STRC PRST SKRZ KRK:",
+          "action": [
+            "ESC",
+            27
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7479,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7480,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to use or apply? [efhiqr or ?*]",
+          "action": [
+            "W",
+            104
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7481,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7482,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The sack is empty.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7483,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7484,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "ENHANCE",
+            229
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7485,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7486,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7487,
+          "t": 3645,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7488,
+          "t": 3646,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You miss the ice devil.",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7489,
+          "t": 3647,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You miss the ice devil.",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        },
+        {
+          "i": 7490,
+          "t": 3647,
+          "xy": [
+            36,
+            15
+          ],
+          "hp": [
+            1,
+            26
+          ],
+          "dl": 47,
+          "xl": 4,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            1,
+            19
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss the ice devil.  The ice devil hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              37,
+              15,
+              "ice devil"
+            ],
+            [
+              36,
+              16,
+              "ice devil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 10508
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 10508,
+        "progress": 0.30881240110986263,
+        "turns": 5488,
+        "max_depth": 15,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:15",
+        "cause_of_death": "killed by a Woodland-elf"
+      },
+      "tail": [
+        {
+          "i": 10496,
+          "t": 5487,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            6,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The Woodland-elf swings her runed broadsword.  The Woodland-elf hits!",
+          "action": [
+            "ZAP",
+            122
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10497,
+          "t": 5487,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            6,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to zap? [j or ?*]",
+          "action": [
+            "S",
+            106
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10498,
+          "t": 5487,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            6,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction?",
+          "action": [
+            "S",
+            106
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10499,
+          "t": 5487,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            6,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Status of the Woodland-elf (chaotic):  Level 6  HP 24(32)  AC 3.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10500,
+          "t": 5487,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            6,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10501,
+          "t": 5488,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            7,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "ENHANCE",
+            229
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10502,
+          "t": 5488,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            7,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10503,
+          "t": 5488,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            7,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10504,
+          "t": 5488,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            7,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "QUAFF",
+            113
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10505,
+          "t": 5488,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            7,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to drink? [mt or ?*]",
+          "action": [
+            "MOVE",
+            109
+          ],
+          "near": [
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10506,
+          "t": 5488,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            7,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "As you open the bottle, an enormous ghost emerges!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              46,
+              5,
+              "ghost"
+            ],
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10507,
+          "t": 5488,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            7,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You are frightened to death, and unable to move.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              46,
+              5,
+              "ghost"
+            ],
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        },
+        {
+          "i": 10508,
+          "t": 5488,
+          "xy": [
+            45,
+            5
+          ],
+          "hp": [
+            0,
+            36
+          ],
+          "dl": 15,
+          "xl": 5,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The Woodland-elf swings her runed broadsword.  The Woodland-elf hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              46,
+              5,
+              "ghost"
+            ],
+            [
+              45,
+              6,
+              "Woodland-elf"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 3887
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 3887,
+        "progress": 0.3249071349317381,
+        "turns": 3104,
+        "max_depth": 16,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:16",
+        "cause_of_death": "killed by an electric eel"
+      },
+      "tail": [
+        {
+          "i": 3875,
+          "t": 3086,
+          "xy": [
+            55,
+            3
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 15,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": []
+        },
+        {
+          "i": 3876,
+          "t": 3086,
+          "xy": [
+            55,
+            3
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 15,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to use or apply? [aefhikn or ?*]",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": []
+        },
+        {
+          "i": 3877,
+          "t": 3086,
+          "xy": [
+            55,
+            3
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 15,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction do you want to dig? [yku>]",
+          "action": [
+            "DOWN",
+            62
+          ],
+          "near": []
+        },
+        {
+          "i": 3878,
+          "t": 3088,
+          "xy": [
+            55,
+            3
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 15,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You start digging downward.  You dig a pit in the floor.",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": []
+        },
+        {
+          "i": 3879,
+          "t": 3088,
+          "xy": [
+            55,
+            3
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 15,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to use or apply? [aefhikn or ?*]",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": []
+        },
+        {
+          "i": 3880,
+          "t": 3088,
+          "xy": [
+            55,
+            3
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 15,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction do you want to dig? [yku>]",
+          "action": [
+            "DOWN",
+            62
+          ],
+          "near": []
+        },
+        {
+          "i": 3881,
+          "t": 3103,
+          "xy": [
+            55,
+            3
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 15,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You start digging downward.  You dig a hole through the floor.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        },
+        {
+          "i": 3882,
+          "t": 3103,
+          "xy": [
+            55,
+            3
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 15,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            15
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You fall through...",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        },
+        {
+          "i": 3883,
+          "t": 3104,
+          "xy": [
+            17,
+            4
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 16,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "It looks rather muddy down here.",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": []
+        },
+        {
+          "i": 3884,
+          "t": 3104,
+          "xy": [
+            17,
+            4
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 16,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to use or apply? [aefhikn or ?*]",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": []
+        },
+        {
+          "i": 3885,
+          "t": 3104,
+          "xy": [
+            17,
+            4
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 16,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction do you want to dig? [yku>]",
+          "action": [
+            "DOWN",
+            62
+          ],
+          "near": []
+        },
+        {
+          "i": 3886,
+          "t": 3104,
+          "xy": [
+            17,
+            4
+          ],
+          "hp": [
+            17,
+            17
+          ],
+          "dl": 16,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You start digging downward.  The electric eel bites!  You get zapped!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              18,
+              4,
+              "electric eel"
+            ]
+          ]
+        },
+        {
+          "i": 3887,
+          "t": 3104,
+          "xy": [
+            17,
+            4
+          ],
+          "hp": [
+            0,
+            17
+          ],
+          "dl": 16,
+          "xl": 2,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            16
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "Your bronze ring turns to dust and vanishes!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              18,
+              4,
+              "electric eel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 11326
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 11326,
+        "progress": 0.46637631565303056,
+        "turns": 6832,
+        "max_depth": 25,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:25",
+        "cause_of_death": "killed by a minotaur"
+      },
+      "tail": [
+        {
+          "i": 11314,
+          "t": 6824,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            20,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "A wave of psychic energy pours over you!  It locks on to your mind!",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11315,
+          "t": 6824,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            20,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11316,
+          "t": 6825,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11317,
+          "t": 6825,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You feel that monsters are aware of your presence.",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11318,
+          "t": 6826,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11319,
+          "t": 6827,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11320,
+          "t": 6828,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11321,
+          "t": 6829,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11322,
+          "t": 6830,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11323,
+          "t": 6830,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11324,
+          "t": 6831,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            21,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11325,
+          "t": 6832,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            22,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "Monsters appear from nowhere!",
+          "action": [
+            "WAIT",
+            46
+          ],
+          "near": []
+        },
+        {
+          "i": 11326,
+          "t": 6832,
+          "xy": [
+            6,
+            14
+          ],
+          "hp": [
+            0,
+            29
+          ],
+          "dl": 25,
+          "xl": 5,
+          "ac": 1,
+          "hunger": 1,
+          "level": [
+            0,
+            25
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "It hits!  It hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 2804
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 2804,
+        "progress": 0.29247245425293333,
+        "turns": 2038,
+        "max_depth": 14,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:14",
+        "cause_of_death": "killed by a Green-elf"
+      },
+      "tail": [
+        {
+          "i": 2792,
+          "t": 2035,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            13,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "KNOWN",
+            92
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2793,
+          "t": 2035,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            13,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2794,
+          "t": 2035,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            13,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "WIELD",
+            119
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2795,
+          "t": 2035,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            13,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to wield? [- ae or ?*]",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2796,
+          "t": 2035,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            13,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "a - a blessed +2 bullwhip (weapon in hand).",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2797,
+          "t": 2036,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            13,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "e - a +0 pick-axe (alternate weapon; not wielded).",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2798,
+          "t": 2036,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            13,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss the Green-elf.  The Green-elf swings her runed bow.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2799,
+          "t": 2036,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            8,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The Green-elf hits!",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2800,
+          "t": 2037,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            8,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You miss the Green-elf.",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2801,
+          "t": 2037,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            8,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss the Green-elf.  The Green-elf swings her runed bow.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2802,
+          "t": 2038,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            2,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The Green-elf hits!",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2803,
+          "t": 2038,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            2,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You miss the Green-elf.  The Green-elf swings her runed bow.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        },
+        {
+          "i": 2804,
+          "t": 2038,
+          "xy": [
+            42,
+            5
+          ],
+          "hp": [
+            0,
+            15
+          ],
+          "dl": 14,
+          "xl": 1,
+          "ac": 9,
+          "hunger": 1,
+          "level": [
+            0,
+            14
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The Green-elf hits!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              43,
+              5,
+              "Green-elf"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 12,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 7990
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 7990,
+        "progress": 0.024160136550546978,
+        "turns": 4842,
+        "max_depth": 1,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Xp:4",
+        "cause_of_death": "killed by a wand"
+      },
+      "tail": [
+        {
+          "i": 7978,
+          "t": 4841,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "THROW",
+            116
+          ],
+          "near": []
+        },
+        {
+          "i": 7979,
+          "t": 4841,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to throw? [$anq or ?*]",
+          "action": [
+            "SE",
+            110
+          ],
+          "near": []
+        },
+        {
+          "i": 7980,
+          "t": 4841,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction?",
+          "action": [
+            "W",
+            104
+          ],
+          "near": []
+        },
+        {
+          "i": 7981,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The crude dagger misses the hobbit.",
+          "action": [
+            "APPLY",
+            97
+          ],
+          "near": []
+        },
+        {
+          "i": 7982,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to use or apply? [aehi or ?*]",
+          "action": [
+            "W",
+            104
+          ],
+          "near": []
+        },
+        {
+          "i": 7983,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": []
+        },
+        {
+          "i": 7984,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The sack is empty.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        },
+        {
+          "i": 7985,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        },
+        {
+          "i": 7986,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "THROW",
+            116
+          ],
+          "near": []
+        },
+        {
+          "i": 7987,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to throw? [$anq or ?*]",
+          "action": [
+            "SE",
+            110
+          ],
+          "near": []
+        },
+        {
+          "i": 7988,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction?",
+          "action": [
+            "W",
+            104
+          ],
+          "near": []
+        },
+        {
+          "i": 7989,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The crude dagger hits the hobbit.  The hobbit zaps a wand of striking!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        },
+        {
+          "i": 7990,
+          "t": 4842,
+          "xy": [
+            52,
+            10
+          ],
+          "hp": [
+            12,
+            28
+          ],
+          "dl": 1,
+          "xl": 4,
+          "ac": 4,
+          "hunger": 1,
+          "level": [
+            0,
+            1
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The wand hits you!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": []
+        }
+      ]
+    },
+    {
+      "seed": 13,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 8566
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 8566,
+        "progress": 0.445181408701678,
+        "turns": 5112,
+        "max_depth": 24,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:24",
+        "cause_of_death": "killed by a couatl"
+      },
+      "tail": [
+        {
+          "i": 8554,
+          "t": 5110,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            41,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "There is a pit here.  Something is written here in the dust.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              5,
+              9,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8555,
+          "t": 5110,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            41,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You read: \"Elbereth\".  You see no objects here.",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              5,
+              9,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8556,
+          "t": 5110,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            32,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You hit the couatl.  The couatl bites!  The couatl bites!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              5,
+              9,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8557,
+          "t": 5111,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            32,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The couatl brushes against your leg.",
+          "action": [
+            "LOOK",
+            58
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8558,
+          "t": 5111,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            32,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "There is a pit here.  Something is written here in the dust.",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8559,
+          "t": 5111,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            32,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "You read: \"?lb?rcth\".  You see no objects here.",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8560,
+          "t": 5111,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            23,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You hit the couatl.  The couatl bites!  The couatl bites!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8561,
+          "t": 5111,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            16,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The couatl brushes against your leg.  The couatl bites!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8562,
+          "t": 5112,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            14,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The couatl bites!  The couatl brushes against your leg.",
+          "action": [
+            "ZAP",
+            122
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ],
+            [
+              5,
+              10,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8563,
+          "t": 5112,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            14,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "What do you want to zap? [uy or ?*]",
+          "action": [
+            "NE",
+            117
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ],
+            [
+              5,
+              10,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8564,
+          "t": 5112,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            14,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "In what direction?",
+          "action": [
+            "E",
+            108
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ],
+            [
+              5,
+              10,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8565,
+          "t": 5112,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            7,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The wand misses the couatl.  The couatl bites!  The couatl bites!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ],
+            [
+              5,
+              10,
+              "couatl"
+            ]
+          ]
+        },
+        {
+          "i": 8566,
+          "t": 5112,
+          "xy": [
+            4,
+            9
+          ],
+          "hp": [
+            7,
+            41
+          ],
+          "dl": 24,
+          "xl": 5,
+          "ac": 8,
+          "hunger": 1,
+          "level": [
+            0,
+            24
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "The couatl brushes against your leg.  The couatl bites!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              5,
+              8,
+              "couatl"
+            ],
+            [
+              5,
+              9,
+              "couatl"
+            ],
+            [
+              5,
+              10,
+              "couatl"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 14,
+      "driver": "base",
+      "first_difference": {
+        "prayer": {
+          "identical_inputs": 13216
+        }
+      },
+      "after": {},
+      "pythonhashseed": "0",
+      "end": {
+        "steps": 13216,
+        "progress": 0.5543572044866264,
+        "turns": 7319,
+        "max_depth": 27,
+        "ascended": false,
+        "end_status": "1",
+        "milestone": "Dlvl:27",
+        "cause_of_death": "killed by a cobra"
+      },
+      "tail": [
+        {
+          "i": 13204,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            16,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elb",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": [
+            [
+              77,
+              7,
+              "pit viper"
+            ],
+            [
+              72,
+              8,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              73,
+              11,
+              "garter snake"
+            ]
+          ]
+        },
+        {
+          "i": 13205,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            16,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elbe",
+          "action": [
+            "READ",
+            114
+          ],
+          "near": [
+            [
+              77,
+              7,
+              "pit viper"
+            ],
+            [
+              72,
+              8,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              73,
+              11,
+              "garter snake"
+            ]
+          ]
+        },
+        {
+          "i": 13206,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            16,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elber",
+          "action": [
+            "EAT",
+            101
+          ],
+          "near": [
+            [
+              77,
+              7,
+              "pit viper"
+            ],
+            [
+              72,
+              8,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              73,
+              11,
+              "garter snake"
+            ]
+          ]
+        },
+        {
+          "i": 13207,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            16,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elbere",
+          "action": [
+            "THROW",
+            116
+          ],
+          "near": [
+            [
+              77,
+              7,
+              "pit viper"
+            ],
+            [
+              72,
+              8,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              73,
+              11,
+              "garter snake"
+            ]
+          ]
+        },
+        {
+          "i": 13208,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            16,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elberet",
+          "action": [
+            "W",
+            104
+          ],
+          "near": [
+            [
+              77,
+              7,
+              "pit viper"
+            ],
+            [
+              72,
+              8,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              73,
+              11,
+              "garter snake"
+            ]
+          ]
+        },
+        {
+          "i": 13209,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            16,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            1,
+            0
+          ],
+          "msg": "What do you want to write in the dust here? Elbereth",
+          "action": [
+            "MORE",
+            13
+          ],
+          "near": [
+            [
+              77,
+              7,
+              "pit viper"
+            ],
+            [
+              72,
+              8,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              73,
+              11,
+              "garter snake"
+            ]
+          ]
+        },
+        {
+          "i": 13210,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            1,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "The cobra bites!  The cobra's bite was poisoned!",
+          "action": [
+            "WHATIS",
+            47
+          ],
+          "near": [
+            [
+              77,
+              6,
+              "pit viper"
+            ],
+            [
+              73,
+              7,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              74,
+              11,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 13211,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            1,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "MOVEFAR",
+            77
+          ],
+          "near": [
+            [
+              77,
+              6,
+              "pit viper"
+            ],
+            [
+              73,
+              7,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              74,
+              11,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 13212,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            1,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              77,
+              6,
+              "pit viper"
+            ],
+            [
+              73,
+              7,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              74,
+              11,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 13213,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            1,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              77,
+              6,
+              "pit viper"
+            ],
+            [
+              73,
+              7,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              74,
+              11,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 13214,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            1,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            0
+          ],
+          "msg": "",
+          "action": [
+            "PRAY",
+            240
+          ],
+          "near": [
+            [
+              77,
+              6,
+              "pit viper"
+            ],
+            [
+              73,
+              7,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              74,
+              11,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 13215,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            1,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            1,
+            0,
+            0
+          ],
+          "msg": "Are you sure you want to pray? [yn] (n)",
+          "action": [
+            "NW",
+            121
+          ],
+          "near": [
+            [
+              77,
+              6,
+              "pit viper"
+            ],
+            [
+              73,
+              7,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              74,
+              11,
+              "snake"
+            ]
+          ]
+        },
+        {
+          "i": 13216,
+          "t": 7319,
+          "xy": [
+            74,
+            8
+          ],
+          "hp": [
+            0,
+            39
+          ],
+          "dl": 27,
+          "xl": 5,
+          "ac": 7,
+          "hunger": 1,
+          "level": [
+            0,
+            27
+          ],
+          "misc": [
+            0,
+            0,
+            1
+          ],
+          "msg": "You begin praying to Camaxtli.  The cobra bites!",
+          "action": [
+            "SPACE",
+            32
+          ],
+          "near": [
+            [
+              77,
+              6,
+              "pit viper"
+            ],
+            [
+              73,
+              7,
+              "pit viper"
+            ],
+            [
+              73,
+              8,
+              "cobra"
+            ],
+            [
+              74,
+              11,
+              "snake"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

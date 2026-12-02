@@ -1,0 +1,503 @@
+{
+  "runs": [
+    {
+      "id": 46846995345,
+      "html": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345",
+      "status": "completed",
+      "conclusion": "failure",
+      "groups": [
+        "pair-20",
+        "pair-4",
+        "pair-21",
+        "pair-19",
+        "pair-17",
+        "pair-7",
+        "pair-11",
+        "pair-10",
+        "pair-23",
+        "pair-16",
+        "pair-24",
+        "pair-18",
+        "pair-14",
+        "pair-8",
+        "pair-0",
+        "pair-9",
+        "pair-22",
+        "pair-1",
+        "pair-15",
+        "pair-2",
+        "pair-6",
+        "pair-3",
+        "pair-5",
+        "pair-13",
+        "pair-25",
+        "pair-12"
+      ],
+      "sources": {
+        "baseline": {
+          "commit": "a4d0e8f1a55b25dab15ee61b283d88e546dc9a78",
+          "tree": "2b36a3fb714dd4ac87b8d48cc3b256063f204395",
+          "digest": "sha256:a03fccf5a340e9fd11ab6ae7a33ef428a37b66d36f298a6ca40fac4f6e5891b0"
+        },
+        "candidate": {
+          "commit": "ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94",
+          "tree": "fc3bbf493d8e35241aa108f6b3f36faa3cae7c9f",
+          "digest": "sha256:d2c1a186b3abf377e5ab9ad45b06e55875e15a600d89569df94e30b1f5ba22a9"
+        }
+      }
+    },
+    {
+      "id": 46850183070,
+      "html": "https://github.com/IlyaBolkisev/nethacker/actions/runs/46850183070",
+      "status": "completed",
+      "conclusion": "success",
+      "groups": [
+        "pair-3",
+        "pair-1",
+        "pair-2",
+        "pair-0"
+      ],
+      "sources": {
+        "baseline": {
+          "commit": "a4d0e8f1a55b25dab15ee61b283d88e546dc9a78",
+          "tree": "2b36a3fb714dd4ac87b8d48cc3b256063f204395",
+          "digest": "sha256:a03fccf5a340e9fd11ab6ae7a33ef428a37b66d36f298a6ca40fac4f6e5891b0"
+        },
+        "candidate": {
+          "commit": "ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94",
+          "tree": "fc3bbf493d8e35241aa108f6b3f36faa3cae7c9f",
+          "digest": "sha256:d2c1a186b3abf377e5ab9ad45b06e55875e15a600d89569df94e30b1f5ba22a9"
+        }
+      }
+    }
+  ],
+  "roles": {
+    "arc-dwa-law-fem": {
+      "public": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.4884631587281185,
+          "candidate": 0.4884631587281185
+        },
+        "delta": 0.0,
+        "changes": [],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345"
+        ]
+      },
+      "validation": {
+        "seeds": [
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.45342439392564476,
+          "candidate": 0.45342439392564476
+        },
+        "delta": 0.0,
+        "changes": [],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345",
+          "https://github.com/IlyaBolkisev/nethacker/actions/runs/46850183070"
+        ]
+      }
+    },
+    "cav-dwa-law-fem": {
+      "validation": {
+        "seeds": [
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026,
+          2027,
+          2028,
+          2029
+        ],
+        "n": 30,
+        "full": true,
+        "mean": {
+          "baseline": 0.31029480075498495,
+          "candidate": 0.323476010844156
+        },
+        "delta": 0.013181210089171058,
+        "changes": [
+          {
+            "seed": 2001,
+            "delta": 0.39543630267513175,
+            "base_depth": 12,
+            "cand_depth": 28
+          }
+        ],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345",
+          "https://github.com/IlyaBolkisev/nethacker/actions/runs/46850183070"
+        ]
+      }
+    },
+    "cav-dwa-law-mal": {
+      "public": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.4712865263608938,
+          "candidate": 0.48297989471116437
+        },
+        "delta": 0.011693368350270572,
+        "changes": [
+          {
+            "seed": 14,
+            "delta": 0.17540052525405897,
+            "base_depth": 20,
+            "cand_depth": 27
+          }
+        ],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345"
+        ]
+      },
+      "validation": {
+        "seeds": [
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.35509705686055004,
+          "candidate": 0.35509705686055004
+        },
+        "delta": 0.0,
+        "changes": [],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345",
+          "https://github.com/IlyaBolkisev/nethacker/actions/runs/46850183070"
+        ]
+      }
+    },
+    "sam-hum-law-fem": {
+      "public": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.3483426393996824,
+          "candidate": 0.3483426393996824
+        },
+        "delta": 0.0,
+        "changes": [],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345"
+        ]
+      },
+      "validation": {
+        "seeds": [
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.30494374209804326,
+          "candidate": 0.30494374209804326
+        },
+        "delta": 0.0,
+        "changes": [],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345",
+          "https://github.com/IlyaBolkisev/nethacker/actions/runs/46850183070"
+        ]
+      }
+    },
+    "val-dwa-law-fem": {
+      "public": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.3622529332579236,
+          "candidate": 0.3622529332579236
+        },
+        "delta": 0.0,
+        "changes": [],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345"
+        ]
+      },
+      "validation": {
+        "seeds": [
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.4631357798156831,
+          "candidate": 0.4631357798156831
+        },
+        "delta": 0.0,
+        "changes": [],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345",
+          "https://github.com/IlyaBolkisev/nethacker/actions/runs/46850183070"
+        ]
+      }
+    },
+    "wiz-elf-cha-fem": {
+      "public": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.22354425694506772,
+          "candidate": 0.24289516792823973
+        },
+        "delta": 0.019350910983172015,
+        "changes": [
+          {
+            "seed": 1,
+            "delta": -0.023777581504296846,
+            "base_depth": 3,
+            "cand_depth": 3
+          },
+          {
+            "seed": 4,
+            "delta": 0.3090923967852851,
+            "base_depth": 14,
+            "cand_depth": 28
+          },
+          {
+            "seed": 5,
+            "delta": 0.004948849466591767,
+            "base_depth": 1,
+            "cand_depth": 2
+          }
+        ],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345"
+        ]
+      },
+      "validation": {
+        "seeds": [
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "n": 15,
+        "full": true,
+        "mean": {
+          "baseline": 0.280358066003375,
+          "candidate": 0.26855285244208504
+        },
+        "delta": -0.01180521356128994,
+        "changes": [
+          {
+            "seed": 2005,
+            "delta": -0.15537017712854342,
+            "base_depth": 12,
+            "cand_depth": 3
+          },
+          {
+            "seed": 2006,
+            "delta": -0.15270895444874466,
+            "base_depth": 24,
+            "cand_depth": 14
+          },
+          {
+            "seed": 2007,
+            "delta": -0.16924095771473646,
+            "base_depth": 12,
+            "cand_depth": 3
+          },
+          {
+            "seed": 2009,
+            "delta": -0.30937546507825514,
+            "base_depth": 20,
+            "cand_depth": 8
+          },
+          {
+            "seed": 2010,
+            "delta": 0.609617350950931,
+            "base_depth": 3,
+            "cand_depth": 29
+          }
+        ],
+        "runs": [
+          "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46846995345",
+          "https://github.com/IlyaBolkisev/nethacker/actions/runs/46850183070"
+        ]
+      }
+    }
+  }
+}

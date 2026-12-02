@@ -1,0 +1,505 @@
+[
+  {
+    "scope": "arc-gno-neu-fem",
+    "tier": "self-reported",
+    "url": "https://nethackers.dunnolab.ai/board?scope=arc-gno-neu-fem&tier=self-reported",
+    "checked_at": "2026-12-02T09:38:13.320608+00:00",
+    "count": 838,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_a3c35f07c7b90169d696d5917056096f",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "fb25f2f3a9426a2b7a22596a09ff7f5326288c49"
+      },
+      "registered_at": "2026-11-29T01:21:53.052048+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.46637631565303056,
+      "mean_progression": 0.4786671170546357,
+      "deepest": "Dlvl:28"
+    },
+    "ours": {
+      "rank": 3,
+      "program_id": "prog_bb00848a765ff4e4a3f4568f704c46fd",
+      "reference": {
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "commit": "446670fa008302063a84a51824673a160978d210"
+      },
+      "registered_at": "2026-12-02T09:37:43.432618+00:00",
+      "owner": "IlyaBolkisev",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.46637631565303056,
+      "mean_progression": 0.4733968523752467,
+      "deepest": "Dlvl:47"
+    },
+    "parents": [
+      {
+        "rank": 4,
+        "program_id": "prog_2688fd41e3169c9887e9c168b1573fd5",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "be9cdf41f992604c6d95702640e36f36b922714e"
+        },
+        "registered_at": "2026-12-02T09:33:26.696534+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.46637631565303056,
+        "mean_progression": 0.47198385857848985,
+        "deepest": "Dlvl:47"
+      }
+    ]
+  },
+  {
+    "scope": "hea-gno-neu-fem",
+    "tier": "self-reported",
+    "url": "https://nethackers.dunnolab.ai/board?scope=hea-gno-neu-fem&tier=self-reported",
+    "checked_at": "2026-12-02T09:38:13.321743+00:00",
+    "count": 893,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_d2d36e95a36f837f54eebb20ce052e61",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "774ccfe44eb19268a0024d83411b8f5688e74bb9"
+      },
+      "registered_at": "2026-12-02T02:47:17.594890+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5543572044866264,
+      "mean_progression": 0.5589701620837718,
+      "deepest": "Dlvl:50"
+    },
+    "ours": {
+      "rank": 164,
+      "program_id": "prog_bb00848a765ff4e4a3f4568f704c46fd",
+      "reference": {
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "commit": "446670fa008302063a84a51824673a160978d210"
+      },
+      "registered_at": "2026-12-02T09:37:43.432618+00:00",
+      "owner": "IlyaBolkisev",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.46637631565303056,
+      "mean_progression": 0.3790915645206029,
+      "deepest": "Dlvl:28"
+    },
+    "parents": [
+      {
+        "rank": 41,
+        "program_id": "prog_2688fd41e3169c9887e9c168b1573fd5",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "be9cdf41f992604c6d95702640e36f36b922714e"
+        },
+        "registered_at": "2026-12-02T09:33:26.696534+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.46637631565303056,
+        "mean_progression": 0.39168283751956173,
+        "deepest": "Dlvl:28"
+      }
+    ]
+  },
+  {
+    "scope": "cav-dwa-law-fem",
+    "tier": "self-reported",
+    "url": "https://nethackers.dunnolab.ai/board?scope=cav-dwa-law-fem&tier=self-reported",
+    "checked_at": "2026-12-02T09:38:13.309825+00:00",
+    "count": 852,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_bd94255f9f883c549f506aefc564ab09",
+      "reference": {
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "commit": "ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94"
+      },
+      "registered_at": "2026-12-02T09:28:08.353349+00:00",
+      "owner": "IlyaBolkisev",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5543572044866264,
+      "mean_progression": 0.5207696903627985,
+      "deepest": "Dlvl:29"
+    },
+    "ours": {
+      "rank": 2,
+      "program_id": "prog_bb00848a765ff4e4a3f4568f704c46fd",
+      "reference": {
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "commit": "446670fa008302063a84a51824673a160978d210"
+      },
+      "registered_at": "2026-12-02T09:37:43.432618+00:00",
+      "owner": "IlyaBolkisev",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5543572044866264,
+      "mean_progression": 0.5176225139260257,
+      "deepest": "Dlvl:29"
+    },
+    "parents": [
+      {
+        "rank": 1,
+        "program_id": "prog_bd94255f9f883c549f506aefc564ab09",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94"
+        },
+        "registered_at": "2026-12-02T09:28:08.353349+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.5543572044866264,
+        "mean_progression": 0.5207696903627985,
+        "deepest": "Dlvl:29"
+      }
+    ]
+  },
+  {
+    "scope": "val-dwa-law-fem",
+    "tier": "self-reported",
+    "url": "https://nethackers.dunnolab.ai/board?scope=val-dwa-law-fem&tier=self-reported",
+    "checked_at": "2026-12-02T09:38:13.603485+00:00",
+    "count": 994,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_e2677ca6f5a543ae13336b2a2dada62c",
+      "reference": {
+        "repo": "github.com/Atlantic83/nethacker",
+        "commit": "e896a8822591427851b6e15323ef2688be5d210e"
+      },
+      "registered_at": "2026-11-17T20:24:45.816333+00:00",
+      "owner": "Atlantic83",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.6015648510382184,
+      "mean_progression": 0.6009186422787637,
+      "deepest": "Dlvl:50"
+    },
+    "ours": {
+      "rank": 397,
+      "program_id": "prog_bb00848a765ff4e4a3f4568f704c46fd",
+      "reference": {
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "commit": "446670fa008302063a84a51824673a160978d210"
+      },
+      "registered_at": "2026-12-02T09:37:43.432618+00:00",
+      "owner": "IlyaBolkisev",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5543572044866264,
+      "mean_progression": 0.45257974856811517,
+      "deepest": "Dlvl:29"
+    },
+    "parents": [
+      {
+        "rank": 398,
+        "program_id": "prog_2688fd41e3169c9887e9c168b1573fd5",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "be9cdf41f992604c6d95702640e36f36b922714e"
+        },
+        "registered_at": "2026-12-02T09:33:26.696534+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.5543572044866264,
+        "mean_progression": 0.4521248553131591,
+        "deepest": "Dlvl:29"
+      }
+    ]
+  },
+  {
+    "scope": "cav-dwa-law-mal",
+    "tier": "self-reported",
+    "url": "https://nethackers.dunnolab.ai/board?scope=cav-dwa-law-mal&tier=self-reported",
+    "checked_at": "2026-12-02T09:38:13.330465+00:00",
+    "count": 832,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_7e92a3bf036392a1546a21f4f731fc8a",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "7c48d836376ea0e73049257167040cfa6958453e"
+      },
+      "registered_at": "2026-11-03T19:52:13.607280+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5543572044866264,
+      "mean_progression": 0.5097290558921118,
+      "deepest": "Dlvl:29"
+    },
+    "ours": {
+      "rank": 3,
+      "program_id": "prog_bb00848a765ff4e4a3f4568f704c46fd",
+      "reference": {
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "commit": "446670fa008302063a84a51824673a160978d210"
+      },
+      "registered_at": "2026-12-02T09:37:43.432618+00:00",
+      "owner": "IlyaBolkisev",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5543572044866264,
+      "mean_progression": 0.486153004118254,
+      "deepest": "Dlvl:29"
+    },
+    "parents": [
+      {
+        "rank": 4,
+        "program_id": "prog_bd94255f9f883c549f506aefc564ab09",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94"
+        },
+        "registered_at": "2026-12-02T09:28:08.353349+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.5543572044866264,
+        "mean_progression": 0.48297989471116437,
+        "deepest": "Dlvl:29"
+      }
+    ]
+  },
+  {
+    "scope": "arc-gno-neu-fem",
+    "tier": "verified",
+    "url": "https://nethackers.dunnolab.ai/board?scope=arc-gno-neu-fem&tier=verified",
+    "checked_at": "2026-12-02T09:38:18.170495+00:00",
+    "count": 2202,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_4421ab8e1d5d4a07c11c5484fcc7272e",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "b95ef4080a0b18ab4957cb393c310c594c544204"
+      },
+      "registered_at": "2026-11-23T19:25:31.488025+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.445181408701678,
+      "mean_progression": 0.44346228263671433,
+      "deepest": "Dlvl:29"
+    },
+    "ours": null,
+    "parents": [
+      {
+        "rank": 77,
+        "program_id": "prog_2688fd41e3169c9887e9c168b1573fd5",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "be9cdf41f992604c6d95702640e36f36b922714e"
+        },
+        "registered_at": "2026-12-02T09:33:26.696534+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.39293747679675045,
+        "mean_progression": 0.41049504505276246,
+        "deepest": "Dlvl:29"
+      }
+    ]
+  },
+  {
+    "scope": "hea-gno-neu-fem",
+    "tier": "verified",
+    "url": "https://nethackers.dunnolab.ai/board?scope=hea-gno-neu-fem&tier=verified",
+    "checked_at": "2026-12-02T09:38:18.148080+00:00",
+    "count": 2162,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_a613fecbf51ca0c96312318c251eaac0",
+      "reference": {
+        "repo": "github.com/zarutskiysy/nethack",
+        "commit": "bb7def3548dcb618066c2c92b8bc3335631aaee1"
+      },
+      "registered_at": "2026-10-02T15:08:00.171862+00:00",
+      "owner": "zarutskiysy",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.20612854836308672,
+      "mean_progression": 0.2617228970568608,
+      "deepest": "Dlvl:28"
+    },
+    "ours": null,
+    "parents": []
+  },
+  {
+    "scope": "cav-dwa-law-fem",
+    "tier": "verified",
+    "url": "https://nethackers.dunnolab.ai/board?scope=cav-dwa-law-fem&tier=verified",
+    "checked_at": "2026-12-02T09:38:18.147985+00:00",
+    "count": 2199,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_1932d132d2c54d1bed6032fa757aa251",
+      "reference": {
+        "repo": "github.com/sir-timio/nethacker",
+        "commit": "0f8ea2af2d55d400078886ffe204834ccc47f72e"
+      },
+      "registered_at": "2026-12-02T09:18:06.617721+00:00",
+      "owner": "sir-timio",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5067605633802816,
+      "mean_progression": 0.4824365116998339,
+      "deepest": "Dlvl:29"
+    },
+    "ours": null,
+    "parents": [
+      {
+        "rank": 1468,
+        "program_id": "prog_2688fd41e3169c9887e9c168b1573fd5",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "be9cdf41f992604c6d95702640e36f36b922714e"
+        },
+        "registered_at": "2026-12-02T09:33:26.696534+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.12558597019922987,
+        "mean_progression": 0.27422977066226345,
+        "deepest": "Dlvl:29"
+      }
+    ]
+  },
+  {
+    "scope": "val-dwa-law-fem",
+    "tier": "verified",
+    "url": "https://nethackers.dunnolab.ai/board?scope=val-dwa-law-fem&tier=verified",
+    "checked_at": "2026-12-02T09:38:18.129753+00:00",
+    "count": 1961,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_bdbb7e11644fca2824f656e6623edd61",
+      "reference": {
+        "repo": "github.com/IlyaBolkisev/nethacker",
+        "commit": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738"
+      },
+      "registered_at": "2026-12-01T19:17:47.997472+00:00",
+      "owner": "IlyaBolkisev",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5067605633802816,
+      "mean_progression": 0.49818677560136293,
+      "deepest": "Dlvl:29"
+    },
+    "ours": null,
+    "parents": []
+  },
+  {
+    "scope": "cav-dwa-law-mal",
+    "tier": "verified",
+    "url": "https://nethackers.dunnolab.ai/board?scope=cav-dwa-law-mal&tier=verified",
+    "checked_at": "2026-12-02T09:38:20.834816+00:00",
+    "count": 2198,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_45eb67a0bf0b3492d98c7c539716f280",
+      "reference": {
+        "repo": "github.com/zarutskiysy/nethack",
+        "commit": "71335bf6953b5fd3b792b5d7677ece3da5e6ae8a"
+      },
+      "registered_at": "2026-10-02T07:07:50.728763+00:00",
+      "owner": "zarutskiysy",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5067605633802816,
+      "mean_progression": 0.4854325177372381,
+      "deepest": "Dlvl:29"
+    },
+    "ours": null,
+    "parents": [
+      {
+        "rank": 1447,
+        "program_id": "prog_2688fd41e3169c9887e9c168b1573fd5",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "be9cdf41f992604c6d95702640e36f36b922714e"
+        },
+        "registered_at": "2026-12-02T09:33:26.696534+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.12558597019922987,
+        "mean_progression": 0.2676672368208955,
+        "deepest": "Dlvl:29"
+      }
+    ]
+  },
+  {
+    "scope": "arc-dwa-law-fem",
+    "tier": "verified",
+    "url": "https://nethackers.dunnolab.ai/board?scope=arc-dwa-law-fem&tier=verified",
+    "checked_at": "2026-12-02T09:38:22.363219+00:00",
+    "count": 2203,
+    "leader": {
+      "rank": 1,
+      "program_id": "prog_da91db8e8028ac396b0f4c546bac2e87",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "28c3cc63a6e30864e820c8eeb594346f0f947ed1"
+      },
+      "registered_at": "2026-11-19T04:47:42.775258+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 1,
+      "identities_total": 1,
+      "ascensions": 0,
+      "median_progression": 0.5067605633802816,
+      "mean_progression": 0.5176822070149333,
+      "deepest": "Dlvl:44"
+    },
+    "ours": null,
+    "parents": [
+      {
+        "rank": 36,
+        "program_id": "prog_2688fd41e3169c9887e9c168b1573fd5",
+        "reference": {
+          "repo": "github.com/IlyaBolkisev/nethacker",
+          "commit": "be9cdf41f992604c6d95702640e36f36b922714e"
+        },
+        "registered_at": "2026-12-02T09:33:26.696534+00:00",
+        "owner": "IlyaBolkisev",
+        "coverage": 1,
+        "identities_total": 1,
+        "ascensions": 0,
+        "median_progression": 0.46637631565303056,
+        "mean_progression": 0.4826610860708052,
+        "deepest": "Dlvl:29"
+      }
+    ]
+  }
+]
