@@ -1,0 +1,215 @@
+{
+  "sources": {
+    "baseline": {
+      "commit": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+      "tree": "0e8002934930f17a3a6dfa85984d4885480ee776",
+      "digest": "sha256:21bf45f3ec5af56bc1c15cd8b24d22dde4340904aba351cc13d68697b2fd250b"
+    },
+    "melee": {
+      "commit": "2e44c762b1ab26a61eb5a1f7ceda1b7e108556a2",
+      "tree": "43dfb56045746384cfa996d8e569241c09f9a428",
+      "digest": "sha256:3b2222339bdb5e42135f5dcfc0fdb073f50b9ec9fb77a8119817f7316cf46b57"
+    },
+    "control": {
+      "commit": "baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
+      "tree": "0e8002934930f17a3a6dfa85984d4885480ee776",
+      "digest": "sha256:21bf45f3ec5af56bc1c15cd8b24d22dde4340904aba351cc13d68697b2fd250b"
+    },
+    "sleep-eye": {
+      "commit": "c4ad369946b251de84b3ae13de92406e42103842",
+      "tree": "c8767ba375dcaf82923a67655cdd6afb4ed3c42d",
+      "digest": "sha256:7c710343d99b3ccd2f4f8b858d621bf17d24a9ef315c79424eb2ac8a1fa42d59"
+    }
+  },
+  "suite": "fresh4",
+  "groups": [
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6120
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6135
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6121
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6136
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6122
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6137
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6123
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6138
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6124
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6139
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6125
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6140
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6126
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6141
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6127
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6142
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6128
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6143
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6129
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6144
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6130
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6145
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6131
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6146
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6132
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6147
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6133
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6148
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6134
+      ],
+      [
+        "val-dwa-law-fem",
+        "validation",
+        6149
+      ]
+    ]
+  ],
+  "validation": {
+    "val-dwa-law-fem": [
+      6120,
+      30
+    ]
+  },
+  "image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+  "cli": "0.37.9"
+}
