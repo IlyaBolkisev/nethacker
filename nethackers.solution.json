@@ -1,8 +1,0 @@
-{
-  "schema": "nethackers.solution/v1",
-  "name": "autoascend-dwarven-valkyrie-descent",
-  "root": "autoascend",
-  "parents": ["sha256:8cb1b3fea78966443be85c06c26e9e3fb48148552dccd36117afa5950b191b04"],
-  "influences": [],
-  "entrypoint": "bot.py"
-}
