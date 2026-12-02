@@ -1,6 +1,6 @@
-# Cavewoman policy for Archeologists, Cavemen and Healers
+# Dwarven Cavemen and Valkyrie
 
-These three roles use the engine and role configuration from [ffbe2f3](https://github.com/IlyaBolkisev/nethacker/tree/ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94). The remaining roles use their existing routes from [be9cdf4](https://github.com/IlyaBolkisev/nethacker/tree/be9cdf41f992604c6d95702640e36f36b922714e). The router reads the welcome message and reuses the parent attributes-screen probe when the message omits the full identity.
+The lawful dwarven Cavewoman and Caveman use the engine and role configuration from [ffbe2f3](https://github.com/IlyaBolkisev/nethacker/tree/ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94). The other 71 identities use their original engines and configurations from [be9cdf4](https://github.com/IlyaBolkisev/nethacker/tree/be9cdf41f992604c6d95702640e36f36b922714e). The router reads the welcome message and uses the parent's attributes-screen probe when the message omits the full identity.
 
 ## Valkyrie parent
 
