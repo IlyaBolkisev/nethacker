@@ -1,0 +1,35 @@
+name: Compare two Valkyries on the same public observations
+on:
+  push:
+    branches: ['codex/val-decision-replay-*']
+permissions:
+  contents: read
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [9]
+    env:
+      SEED: ${{ matrix.seed }}
+      IMAGE: ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Materialize exact Git trees and compare inputs
+        run: |
+          set -euo pipefail
+          mkdir out
+          chmod 777 out
+          test "$(git rev-parse HEAD:bots/base)" = 0e8002934930f17a3a6dfa85984d4885480ee776
+          test "$(git rev-parse HEAD:bots/candidate)" = adb381fe2a02021c0e3373a2b0ce1363ece92a1f
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,size=1g --user 65534:65534 --cap-drop ALL --security-opt no-new-privileges --pids-limit 160 --memory 5g -e HOME=/tmp -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 -v "$PWD/bots:/bots:ro" -v "$PWD/record.py:/tools/record.py:ro" -v "$PWD/out:/out" --entrypoint python "$IMAGE" /tools/record.py "$SEED" base candidate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seed-${{ matrix.seed }}
+          path: out/
+          if-no-files-found: error
