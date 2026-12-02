@@ -1,8 +1,12 @@
 {
   "schema": "nethackers.solution/v1",
-  "name": "dwarven-valkyrie-interrupt-search",
+  "name": "valkyrie-food-eye-and-sleep",
   "root": ".",
   "parents": [
+    "github.com/IlyaBolkisev/nethacker@a63caca8e110df2e7767313f09218fe9781b0a53",
+    "github.com/IlyaBolkisev/nethacker@370850b369124f6a764e046b405b6fa25bedc562",
+    "github.com/IlyaBolkisev/nethacker@1d149f71e2f932c85984dd1686bc3a6132ed4601",
+    "github.com/IlyaBolkisev/nethacker@be9cdf41f992604c6d95702640e36f36b922714e",
     "github.com/IlyaBolkisev/nethacker@baf1b1ca9ea4f5f0ef8187c19024d5d635c08738",
     "github.com/tabt/nethacker@72dd9b522e45d91c4cfe28a534079ed9b90e2ea4",
     "github.com/IlyaBolkisev/nethacker@5794a6911f54b4ffa3bb146e6a919196667249f6",
