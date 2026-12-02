@@ -1,0 +1,15 @@
+{
+  "target": "370850b369124f6a764e046b405b6fa25bedc562",
+  "harness": "1131f4a0acec0d24a0ead0758bf1c7b85f8ab1ed",
+  "identity": "val-dwa-law-fem",
+  "branch": "codex/val-series-dec02-satiety-370850b36-dwa-confirm",
+  "run_id": 46844826477,
+  "status": "completed",
+  "conclusion": "success",
+  "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46844826477",
+  "downloaded": true,
+  "artifact_id": 15587615187,
+  "artifact_digest": "sha256:4fd8842a516eed58537de9ba38fcb28c5604bb91279efc9f458f2121c5f9fcaa",
+  "mean": 0.38656809821824856,
+  "solution_digest": "sha256:e41f6fac5902d38ac585d0d5f2cf8903f670079ae62f7a570f8ec3979be72812"
+}

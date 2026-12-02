@@ -1,0 +1,15 @@
+{
+  "target": "3ada15dc0f2716878de375b422424b320692f2fa",
+  "harness": "5d5b6fd154c73613840523e0cd751ae6f1253c8c",
+  "branch": "codex/val-series-dec02-combined-3ada15dc0-neu",
+  "identity": "val-hum-neu-fem",
+  "run_id": 46843657396,
+  "status": "completed",
+  "conclusion": "success",
+  "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46843657396",
+  "downloaded": true,
+  "artifact_id": 15585574909,
+  "artifact_digest": "sha256:93f1eee4ad3b00587f5248b859f554d81f1b99813c18919573523e31be292dbc",
+  "mean": 0.4105668415901627,
+  "solution_digest": "sha256:e391070e328ee5e2d885eeafff3d859be5d409f4d8b154884425bfee24dabac4"
+}

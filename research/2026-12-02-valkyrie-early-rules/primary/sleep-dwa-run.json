@@ -1,0 +1,15 @@
+{
+  "target": "be9cdf41f992604c6d95702640e36f36b922714e",
+  "harness": "6aba2192a208e8dbc53c35c41b2f30b7b3c65718",
+  "branch": "codex/val-series-dec02-sleep-be9cdf41f-dwa",
+  "identity": "val-dwa-law-fem",
+  "run_id": 46843084070,
+  "status": "completed",
+  "conclusion": "success",
+  "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46843084070",
+  "downloaded": true,
+  "artifact_id": 15586147020,
+  "artifact_digest": "sha256:857d77dff91951ed8e340efae740beceb40c939e06a3d8f3883fbe1215db7b14",
+  "mean": 0.4521248553131591,
+  "solution_digest": "sha256:a3b772ef656c6bdecee4c684a2dd3aedd8f271b4307e78dde82aabae6f5ed590"
+}

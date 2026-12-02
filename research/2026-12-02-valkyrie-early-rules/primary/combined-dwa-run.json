@@ -1,0 +1,15 @@
+{
+  "target": "3ada15dc0f2716878de375b422424b320692f2fa",
+  "harness": "5d5b6fd154c73613840523e0cd751ae6f1253c8c",
+  "branch": "codex/val-series-dec02-combined-3ada15dc0-dwa",
+  "identity": "val-dwa-law-fem",
+  "run_id": 46843615196,
+  "status": "completed",
+  "conclusion": "success",
+  "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46843615196",
+  "downloaded": true,
+  "artifact_id": 15585909487,
+  "artifact_digest": "sha256:d84fb25addc32d187f830468fe3c603582008062e903437165225fe77ff9fa16",
+  "mean": 0.3897412076253382,
+  "solution_digest": "sha256:e391070e328ee5e2d885eeafff3d859be5d409f4d8b154884425bfee24dabac4"
+}

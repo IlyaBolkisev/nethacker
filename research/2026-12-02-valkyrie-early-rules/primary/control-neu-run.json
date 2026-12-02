@@ -1,0 +1,15 @@
+{
+  "target": "a63caca8e110df2e7767313f09218fe9781b0a53",
+  "harness": "6c1829321c142831a6f728676fee9cab7b7cd72d",
+  "branch": "codex/val-series-dec02-control-a63caca8e-neu",
+  "identity": "val-hum-neu-fem",
+  "run_id": 46842775485,
+  "status": "completed",
+  "conclusion": "success",
+  "url": "https://github.com/IlyaBolkisev/nethacker-evals/actions/runs/46842775485",
+  "downloaded": true,
+  "artifact_id": 15586161295,
+  "artifact_digest": "sha256:10391431998a08a1ad2b0c7aef7cf303320bb3b3ace844ed418b8e13a792175d",
+  "mean": 0.4044122781671244,
+  "solution_digest": "sha256:00eb28233dcf31559b555fd7ad29ae4ce7271415e4d8ffe99a30e9a637884fdf"
+}
