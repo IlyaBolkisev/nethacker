@@ -1,0 +1,54 @@
+name: Wizard decision trace on validation map 2009
+on:
+  push:
+    branches: ['codex/wiz-map2009-trace-*']
+permissions: {contents: read}
+jobs:
+  trace:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Trace both unchanged solutions on the same runner
+        run: |
+          set -euo pipefail
+          IMG=ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a
+          docker pull --platform linux/amd64 "$IMG"
+          mkdir -p sync out/{baseline,candidate}
+          chmod 777 sync out/{baseline,candidate}
+          for arm in baseline candidate; do
+            if [ "$arm" = baseline ]; then
+              owner=ngushchin
+              sha=a4d0e8f1a55b25dab15ee61b283d88e546dc9a78
+            else
+              owner=IlyaBolkisev
+              sha=ffbe2f375d67ea5bd04e64f7dc0e4ccab457aa94
+            fi
+            mkdir "$arm"
+            curl --fail --location --retry 3 "https://codeload.github.com/$owner/nethacker/tar.gz/$sha" | tar -xz --strip-components=1 -C "$arm"
+            docker run --rm --platform linux/amd64 --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,size=768m --user 65534:65534 --cap-drop ALL --security-opt no-new-privileges --pids-limit 96 --memory 3g \
+              -e ARM="$arm" -e HOME=/tmp -e JF_LOG_DIR=/out -e JF_EPISODE=decisions -e PYTHONHASHSEED=0 -e PYTHONWARNINGS=ignore::RuntimeWarning \
+              -v "$PWD/$arm:/sol:ro" -v "$PWD/trace.py:/tools/trace.py:ro" -v "$PWD/out/$arm:/out" -v "$PWD/sync:/sync" \
+              --entrypoint python "$IMG" /tools/trace.py 2009 full > "out/$arm.stdout" 2>&1 &
+            if [ "$arm" = baseline ]; then base_pid=$!; else candidate_pid=$!; fi
+          done
+          timeout 160 bash -c 'until [ -e sync/ready-baseline ] && [ -e sync/ready-candidate ]; do sleep 0.1; done'
+          python - <<'PY'
+          import math, time, pathlib
+          t = math.ceil(time.time()+2)
+          if t % 257 > 249: t += 10
+          pathlib.Path("sync/target").write_text(str(t))
+          pathlib.Path("sync/target").replace("sync/go")
+          PY
+          result=0
+          wait "$base_pid" || result=1
+          wait "$candidate_pid" || result=1
+          for arm in baseline candidate; do
+            if [ -e "out/$arm/bot_decisions.log" ]; then gzip -f "out/$arm/bot_decisions.log"; fi
+            tail -c 1000 "out/$arm.stdout"
+          done
+          exit "$result"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: paired-wiz-map2009, path: out}
