@@ -1,31 +1,27 @@
-name: Evaluate NetHack bot
-
+name: Transfer of two frozen NetHack versions
 on:
   workflow_dispatch:
     inputs:
-      objective:
-        description: NetHackers starting identity
-        required: true
-        default: val-dwa-law-fem
-        type: string
       mode:
-        description: Full runs the public batch after the smoke game
+        type: string
         required: true
-        type: choice
-        default: full
-        options:
-          - full
-          - smoke
-
+      objective:
+        type: string
+        required: true
 permissions:
   contents: read
-
 jobs:
-  evaluate:
+  pair:
+    name: Paired group ${{ matrix.group }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 360
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix:
+        group: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
     env:
-      OBJECTIVE: ${{ inputs.objective }}
+      GROUP: ${{ matrix.group }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,57 +29,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install NetHackers and prepare the committed bot
+      - name: Prepare the two original source trees and pinned arena
         run: |
-          python -m pip install --no-cache-dir 'nethackers==0.37.9'
-          mkdir "$RUNNER_TEMP/solution"
-          git archive "$GITHUB_SHA" | tar -x -C "$RUNNER_TEMP/solution"
-          image=$(python -I -c 'from nethackers._image_pins import ARENA_IMAGE; print(ARENA_IMAGE)')
-          docker pull --platform linux/amd64 "$image"
-
-      - name: Play a 200-action smoke game
-        timeout-minutes: 10
-        run: |
-          python -I - <<'PY'
-          import os
-          from datetime import UTC, datetime
-          from pathlib import Path
-
-          from nethackers._image_pins import ARENA_IMAGE
-          from nethackers.eval.runner import eval_batch
-          from nethackers.harness.seeds import validation_spec
-          from nethackers.hub.objectives import CATALOG
-
-          identity = os.environ["OBJECTIVE"]
-          if identity not in CATALOG:
-              raise SystemExit(f"Unknown starting identity: {identity!r}")
-          spec = validation_spec(identity, n=1, start=90000, max_steps=200)
-          evidence = eval_batch(
-              Path(os.environ["RUNNER_TEMP"]) / "solution", spec, ARENA_IMAGE,
-              now=datetime.now(UTC).isoformat(), max_parallel_evals=1,
-          )
-          result, = evidence.results
-          print(f"Smoke game: {result.status}, {result.steps} actions, depth {result.max_depth}")
-          if result.status != "completed" or result.steps < 1:
-              raise SystemExit(result.error or "Smoke game failed")
-          PY
-
-      - name: Score the 15 public games
-        if: inputs.mode == 'full'
-        run: |
-          nethackers eval "$RUNNER_TEMP/solution" --objective "$OBJECTIVE" > "$RUNNER_TEMP/eval.json"
-          jq -e --arg objective "$OBJECTIVE" '
-            .objective.seed_set == $objective and
-            .episodes == 15 and (.results | length) == 15
-          ' "$RUNNER_TEMP/eval.json"
-          jq '{episodes, mean_progress, ascensions, evaluator_image,
-               statuses: (.results | group_by(.status) | map({status: .[0].status, count: length}))}' \
-            "$RUNNER_TEMP/eval.json"
-
-      - name: Save official evidence for this commit
-        if: inputs.mode == 'full'
-        uses: actions/upload-artifact@v4
+          python -m pip install --quiet 'nethackers==0.37.9'
+          for name in baseline candidate; do
+            tree=$(jq -r --arg name "$name" '.sources[$name].tree' manifest.json)
+            test "$(git rev-parse "HEAD:$name")" = "$tree"
+            mkdir "$RUNNER_TEMP/$name"
+            git archive "$tree" | tar -xf - -C "$RUNNER_TEMP/$name"
+          done
+          docker pull --platform linux/amd64 "$(jq -r '.image' manifest.json)"
+      - name: Play the full matched trajectories
+        run: python -I pair.py
+      - uses: actions/upload-artifact@v4
         with:
-          name: eval-${{ github.sha }}-${{ github.run_id }}
-          path: ${{ runner.temp }}/eval.json
+          name: pair-${{ matrix.group }}
+          path: pair-${{ matrix.group }}.json
           if-no-files-found: error

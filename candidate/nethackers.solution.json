@@ -1,0 +1,12 @@
+{
+  "schema": "nethackers.solution/v1",
+  "name": "cavewoman-shore-sleep-faint",
+  "root": ".",
+  "parents": [
+    "github.com/ngushchin/nethacker@a4d0e8f1a55b25dab15ee61b283d88e546dc9a78"
+  ],
+  "influences": [
+    "github.com/DT6A/nethacker@448d8d679f8eb194a26e984a85c0a81a7cf8c5d0"
+  ],
+  "entrypoint": "bot.py"
+}
