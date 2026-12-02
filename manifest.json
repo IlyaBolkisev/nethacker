@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "sleep": {
+      "commit": "5d3754797a74f41c86eacb33d485397000432d51",
+      "tree": "d1f31c1614ff036c201780e9cba61b6bc2023d87",
+      "digest": "sha256:788c20a58184740b9b87b79c6fae34ba4af9421488015edcf9d24316ba27112b"
+    }
+  },
+  "suite": "public",
+  "groups": [
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        0
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        1
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        2
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        3
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        4
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        5
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        6
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        7
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        8
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        9
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        10
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        11
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        12
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        13
+      ]
+    ],
+    [
+      [
+        "val-dwa-law-fem",
+        "public",
+        14
+      ]
+    ]
+  ],
+  "validation": {
+    "val-dwa-law-fem": [
+      6000,
+      30
+    ]
+  },
+  "image": "ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a",
+  "cli": "0.37.9"
+}
