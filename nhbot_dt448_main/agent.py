@@ -2690,6 +2690,38 @@ class Agent:
         self._fight_stall = None
         self._fight_moves = []
 
+    def _shark_escape_square(self, monsters, distances):
+        """A low-HP hero on land can leave the water's edge in one turn."""
+        bl = self.blstats
+        if bl.hitpoints * 2 > bl.max_hitpoints or not any(
+                mon.mname == 'shark' and max(abs(y - bl.y), abs(x - bl.x)) == 1
+                for _, y, x, mon, _ in monsters):
+            return None
+        prop = self.character.prop
+        level = self.current_level()
+        if (prop.stun or prop.confusion or prop.hallu or self.in_pit()
+                or getattr(self, '_beartrap_at', None) is not None
+                or level.objects[bl.y, bl.x] not in G.FLOOR):
+            return None
+        choices = []
+        height, width = distances.shape
+        for y in range(max(0, bl.y - 1), min(height, bl.y + 2)):
+            for x in range(max(0, bl.x - 1), min(width, bl.x + 2)):
+                if distances[y, x] != 1 or level.objects[y, x] not in G.FLOOR:
+                    continue
+                if self.monster_tracker.monster_mask[y, x] or self.monster_tracker.peaceful_monster_mask[y, x]:
+                    continue
+                if any(max(abs(my - y), abs(mx - x)) <= 1 for _, my, mx, _, _ in monsters):
+                    continue
+                nearby = level.objects[max(0, y - 1):y + 2, max(0, x - 1):x + 2]
+                if any(cell in self._wet_glyphs for cell in nearby.flat):
+                    continue
+                choices.append((abs(y - bl.y) + abs(x - bl.x), y, x))
+        if choices:
+            _, y, x = min(choices)
+            return y, x
+        return None
+
     @utils.debug_log('fight2')
     @Strategy.wrap
     def fight2(self):
@@ -2735,6 +2767,13 @@ class Agent:
                 yield True
                 self.character.parse_enhance_view()
                 self.character.parse_spellcast_view()
+
+            retreat = self._shark_escape_square(monsters, dis)
+            if retreat is not None:
+                self.log(f'SHARK retreat from {(self.blstats.y, self.blstats.x)} to {retreat}')
+                self.move(*retreat)
+                wait_counter = 0
+                continue
 
             move_priority_heatmap, actions = combat.fight_heur.get_priorities(self)
             actions.extend(combat.fight_heur.get_move_actions(self, dis, move_priority_heatmap))

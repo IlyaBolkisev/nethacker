@@ -563,6 +563,10 @@ class PrayerModel:
             on_elbereth = eng is not None and eng.lower() == 'elbereth'
         except Exception:
             pass
+        # On an active shelter square a faint leaves us in place. Melee monsters that
+        # respect the inscription still have to enter its reach, even from two tiles away.
+        sheltering = (helpless and on_elbereth and not dive.in_gehennom() and
+                      (agent.current_level().key(), bl.y, bl.x) in dive._hold_squares)
         msgs = ' '.join(agent._message_history[-3:])
         stuck = 'You are being crushed' in msgs or 'grabs you' in msgs or 'cannot escape from' in msgs
         mean = var = 0.0
@@ -571,7 +575,7 @@ class PrayerModel:
             d = max(abs(int(y) - bl.y), abs(int(x) - bl.x))
             if d > 3:
                 continue
-            if on_elbereth and d <= 1 and not dive._ignores_elbereth(mon):
+            if on_elbereth and (d <= 1 or sheltering) and not dive._ignores_elbereth(mon):
                 continue  # monmove.c:onscary -- it flees and does not attack (dochug 646)
             name = getattr(mon, 'mname', 'unknown')
             m1, v1, spd = monster_turn_damage(name, ac, depth, xl, stuck and d == 1, helpless)

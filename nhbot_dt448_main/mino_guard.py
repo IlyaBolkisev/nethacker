@@ -117,7 +117,20 @@ class MinoGuard:
             return False   # over the moat: the crossing's business (a minotaur can't enter water)
         return True
 
-    def _note(self):
+    def _sleep_ray_target(self, target):
+        """Identify a single possible visible target on the outgoing ray before the zap."""
+        bl = self.agent.blstats
+        dy, dx = target[1] - bl.y, target[2] - bl.x
+        targets = set()
+        for _, y, x, _ in self._minos():
+            ry, rx = y - bl.y, x - bl.x
+            if dy * rx == dx * ry and dy * ry + dx * rx > 0:
+                targets.add((y, x))
+        if targets == {(target[1], target[2])}:
+            return (target[1], target[2])
+        return None  # an unnamed hit on a shared line is ambiguous
+
+    def _note(self, ray=None):
         """Idempotent message parsing (runs on every check): our sleep ray froze a minotaur; a refused teleport."""
         agent = self.agent
         msg = agent.message or ''
@@ -128,17 +141,28 @@ class MinoGuard:
         self._last_note = stamp
         if _NOTELEPORT in msg:
             self._noteleport.add(key)
-        if _MINO_ACTS.search(msg):
-            # awake (the message of this step: a sleep ray's hit in the same message comes after its blows)
-            last = max(msg.rfind('The minotaur hits'), msg.rfind('The minotaur misses'),
-                       msg.rfind('The minotaur just misses'), msg.rfind('The minotaur butts'),
-                       msg.rfind('The minotaur bites'))
-            ray = msg.rfind('The sleep ray hits')
-            if ray < last:
-                self._asleep = {k: v for k, v in self._asleep.items() if k[0] != key}
-        if _SLEEP_HIT.search(msg):
-            for m in self._minos():
-                self._asleep[(key, (m[1], m[2]))] = agent.blstats.time
+        # Attacks do not name a particular minotaur. Invalidate this level's estimates, then
+        # only accept a sleep hit if it happened after the final attack in the message.
+        after_attack = 0
+        for attack in _MINO_ACTS.finditer(msg):
+            after_attack = attack.end()
+        if after_attack:
+            self._asleep = {k: v for k, v in self._asleep.items() if k[0] != key}
+        hit = _SLEEP_HIT.search(msg, after_attack)
+        if hit:
+            visible = {(y, x) for _, y, x, _ in self._minos()}
+            if ray is None:
+                # The guard did not aim this shot. A message without coordinates cannot
+                # distinguish multiple visible minotaurs.
+                if len(visible) == 1:
+                    self._asleep[(key, visible.pop())] = agent.blstats.time
+            else:
+                level, target = ray
+                # A ricochet can leave the outgoing line. Only trust the original target
+                # if it is still visible and the hit preceded any bounce or reflection.
+                prefix = msg[:hit.start()].lower()
+                if level == key and target in visible and 'bounce' not in prefix and 'reflect' not in prefix:
+                    self._asleep[(key, target)] = agent.blstats.time
         if jf_config.HORN_SCARE and 'The minotaur turns to flee' in msg:
             self._fled[key] = agent.blstats.time
 
@@ -674,11 +698,12 @@ class MinoGuard:
             if not wand.is_unambiguous():
                 agent._last_resort_zapped.add(wand.glyphs[0])
             agent.log(f'MINO zapping {wand.text!r} {direction} at the minotaur at {(m[1], m[2])} ({why}), {hp}')
+            ray = (key, self._sleep_ray_target(m)) if _W['sleep'] in wand.objs else None
             agent.zap(wand, direction)
             agent.log(f'MINO zap -> {(agent.message or "")[:160]!r}')
             if 'Nothing happens' in (agent.message or '') or 'You wrest' in (agent.message or ''):
                 agent.inventory.empty_wands.add(wand.text)
-            self._note()
+            self._note(ray)
             agent.inventory.items.update(force=True)
             return
         if kind == 'zapself':
