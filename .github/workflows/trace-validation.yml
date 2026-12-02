@@ -1,0 +1,35 @@
+name: Compare Valkyrie decisions on validation map 6085
+on:
+  push:
+    branches: ['codex/val-melee-6085-*']
+permissions:
+  contents: read
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [6085]
+    env:
+      SEED: ${{ matrix.seed }}
+      IMAGE: ghcr.io/dunnolab/nethackers-arena@sha256:202125426ccd8984bb4b640240ce72d3d8154fb6652eadb44719bfe3d584274a
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Materialize exact Git trees and compare inputs
+        run: |
+          set -euo pipefail
+          mkdir out
+          chmod 777 out
+          test "$(git rev-parse HEAD:bots/base)" = 0e8002934930f17a3a6dfa85984d4885480ee776
+          test "$(git rev-parse HEAD:bots/melee)" = 43dfb56045746384cfa996d8e569241c09f9a428
+          docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,size=1g --user 65534:65534 --cap-drop ALL --security-opt no-new-privileges --pids-limit 320 --memory 9g -e HOME=/tmp -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 -v "$PWD/bots:/bots:ro" -v "$PWD/record.py:/tools/record.py:ro" -v "$PWD/out:/out" --entrypoint python "$IMAGE" /tools/record.py "$SEED" melee base
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seed-${{ matrix.seed }}
+          path: out/
+          if-no-files-found: error
