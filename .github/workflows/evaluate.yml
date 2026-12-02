@@ -1,0 +1,48 @@
+name: Compare Valkyrie and Cavewoman parents on two gnome roles
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: string
+        required: true
+      objective:
+        type: string
+        required: true
+permissions:
+  contents: read
+jobs:
+  pair:
+    name: Paired group ${{ matrix.group }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix:
+        group: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+    env:
+      GROUP: ${{ matrix.group }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare the two original source trees and pinned arena
+        run: |
+          python -m pip install --quiet 'nethackers==0.37.9'
+          for name in baseline candidate; do
+            tree=$(jq -r --arg name "$name" '.sources[$name].tree' manifest.json)
+            test "$(git rev-parse "HEAD:$name")" = "$tree"
+            mkdir "$RUNNER_TEMP/$name"
+            git archive "$tree" | tar -xf - -C "$RUNNER_TEMP/$name"
+          done
+          docker pull --platform linux/amd64 "$(jq -r '.image' manifest.json)"
+      - name: Play the full matched trajectories
+        run: python -I pair.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pair-${{ matrix.group }}
+          path: pair-${{ matrix.group }}.json
+          if-no-files-found: error
