@@ -76,3 +76,7 @@ for sha in 72dd9b522e45d91c4cfe28a534079ed9b90e2ea4 54f7fa6d8eda2a4afe62e7f4a346
   nethackers eval "$sha" --objective val-dwa-law-fem --image "$image" --output json > "$sha.json"
 done
 ```
+
+## Проверка следующих гипотез
+
+[Отход от минотавра и прерывание поиска после удара, 2 декабря](followup/README.md)
